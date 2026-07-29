@@ -1,6 +1,6 @@
-# Schema trees — FXR 60/90 vs FX9600
+# API field details — FXR 60/90 vs FX9600
 
-Simple schema-only summaries (no nested dumps, no examples).
+Folder: `api_field_details/` — simple schema-only field summaries per endpoint (no nested dumps, no examples).
 
 ## DIFF (10) — need normalize / adapter
 

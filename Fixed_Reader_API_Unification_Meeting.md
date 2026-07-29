@@ -32,27 +32,39 @@ To create one common document, we analysed how close those schemes really are.
 - **41** share the **same path and method** on both — main base for a common scheme  
 - The rest are documented on **one side only**
 
-**Discussion question:** For APIs present on only one side — treat as model-only in the doc now, or first confirm with product/firmware whether the other device supports them undocumented?
+**Discussion question:** For APIs present on only one side — treat as model-only in the doc now, or first confirm with **firmware** whether the other device supports them (even if undocumented)?
 
 ---
 
 ## 3. Inventory finding
 
-### FXR 60/90 extras
-APIs appear in the FXR specification but not in the FX9600 OpenAPI. From specs alone we cannot confirm whether they are:
+### FXR 60/90 extras (path in FXR OpenAPI only)
+APIs appear in the FXR specification but **not** in the FX9600 OpenAPI. From specs alone we cannot confirm whether they are:
 
-- simply **not documented** for FX9600, or  
-- **not part of** FX9600’s supported functionality  
+- **undocumented on FX9600** (device may still support the same or similar REST/MQTT behaviour), or  
+- **not supported on FX9600**
 
-### FX9600 extras
+**Ask for firmware / product:**  
+For each FXR-only path — **confirm if FX9600 supports this (undocumented), or firmware confirms FX9600 does not support it.**
+
+Until that confirmation, document these as **Applies to: FXR 60, FXR 90 only**.
+
+Share list: `Fixed_Reader_API_Unification_Not_Matches.xlsx` (sheets: **1. Path not matches**, **2. Field not matches**).
+
+### FX9600 extras (path in FX9600 OpenAPI only)
 APIs appear in the FX9600 specification but not in the FXR 60/90 OpenAPI. From specs alone we cannot confirm whether they are:
 
-- **missing from FXR documentation**, or  
-- **features that FXR does not support**  
+- **undocumented on FXR**, or  
+- **not supported on FXR**
 
-**Conclusion:** Inventory = what is **documented** on each side. Device confirmation needs firmware/product input beyond OpenAPI.
+**Ask for firmware / product:**  
+For each FX9600-only path — **confirm if FXR 60/90 supports this (undocumented), or firmware confirms FXR does not support it.**
 
-**Decision needed:** Who confirms device support for one-side-only APIs — docs, firmware, or product?
+Until that confirmation, document these as **Applies to: FX9600 only**.
+
+**Conclusion:** Inventory = what is **documented** on each side. Live device support needs **firmware confirmation** beyond OpenAPI.
+
+**Decision needed:** Owner for firmware confirmation of one-side-only APIs (docs escalate; firmware answers support yes/no).
 
 ---
 
@@ -131,9 +143,9 @@ This lets us publish one document without pretending every field works the same 
 |---|---|---|
 | 1 | Proceed with **one unified Fixed Reader API reference**? | |
 | 2 | Mark support at **path** and **field** level? | |
-| 3 | Treat one-side-only APIs as **model-specific** until product confirms otherwise? | |
+| 3 | Treat one-side-only APIs as **model-specific** until firmware confirms otherwise? | |
 | 4 | For DIFF fields: **side-by-side** vs **one common shape + notes**? | |
-| 5 | Owner for firmware/product confirmation of undocumented support? | |
+| 5 | **Firmware owner** to confirm: for FXR-only paths — does FX9600 support (undocumented) or not? For FX9600-only paths — does FXR support (undocumented) or not? | |
 | 6 | Next deliverable: sample unified page (one MATCH + one PARTIAL + one DIFF)? Due date? | |
 
 ---
@@ -146,13 +158,14 @@ Our analysis shows we can still aim for **one Fixed Reader API reference** for F
 
 ## Spoken short version
 
-> We planned one Fixed Reader API reference for FXR 60, FXR 90, and FX9600. FXR 60 and 90 share one scheme; FX9600 is different. Comparing both OpenAPI specs, we found about 81 APIs total, with 41 common by path and method. Each side also has extras the other spec doesn’t list — we can’t yet say if those are undocumented or unsupported. Even for the common 41, fields often differ. So we propose one document with “Applies to” at method level and field level.
+> We planned one Fixed Reader API reference for FXR 60, FXR 90, and FX9600. FXR 60 and 90 share one scheme; FX9600 is different. Comparing both OpenAPI specs, we found about 81 APIs total, with 41 common by path and method. Each side also has extras the other spec doesn’t list — we need firmware to confirm whether those are undocumented-but-supported or not supported. Even for the common 41, fields often differ. So we propose one document with “Applies to” at method level and field level.
 
 ---
 
 ## Related materials
 
 - OpenAPI sources: `FXR90-rest-api.yaml`, `openapi.yaml`  
-- Detail trees: `schema_trees/`  
+- Detail trees: `api_field_details/`  
+- Not-matches (meeting share): `Fixed_Reader_API_Unification_Not_Matches.xlsx`  
 - Analysis workbooks: `REST_API_Comparison_FXR60_90_vs_FX9600.xlsx`, `REST_API_Field_Analysis_ALL_BOTH.xlsx`  
 - Deck: `Fixed_Reader_API_Unification_Meeting.pptx`

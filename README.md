@@ -12,7 +12,7 @@ REST API comparison: **FXR 60/90** vs **FX9600** toward a common scheme.
 
 ## Key folders / artifacts
 
-- `schema_trees/` — simple schema summaries for PARTIAL + DIFF endpoints
+- `api_field_details/` — simple schema summaries for PARTIAL + DIFF endpoints
 - `*.xlsx` — field analysis, work division, DIFF/PARTIAL detail sheets
 - `FXR_vs_FX9600_REST_Comparison.pptx` — project status deck
 
@@ -20,4 +20,4 @@ REST API comparison: **FXR 60/90** vs **FX9600** toward a common scheme.
 
 - **41** operations on both devices (BOTH)
 - **PARTIAL** — shared core + extras
-- **DIFF** — need normalize / adapter (see `schema_trees/README.md`)
+- **DIFF** — need normalize / adapter (see `api_field_details/README.md`)
