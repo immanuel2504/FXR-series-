@@ -1,0 +1,7 @@
+{
+  "name": "DOCK01_SERVER",
+  "type": "server",
+  "url": "https://files.example.com/certs/dock01-server.pfx",
+  "authenticationType": "NONE",
+  "pfxPassword": "CHANGE_ME_PFX_PASSWORD"
+}

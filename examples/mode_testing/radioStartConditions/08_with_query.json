@@ -1,0 +1,24 @@
+{
+  "type": "CUSTOM",
+  "antennas": [1, 2],
+  "transmitPower": [30, 30],
+  "query": {
+    "sel": "ALL",
+    "session": "S1",
+    "tagPopulation": 100,
+    "target": "A"
+  },
+  "radioStartConditions": {
+    "type": "GPI",
+    "gpis": [
+      {
+        "port": 1,
+        "signal": "HIGH"
+      }
+    ]
+  },
+  "inventoryProtocol": {
+    "mode": "GEN2"
+  },
+  "tagMetaData": ["ANTENNA", "RSSI"]
+}

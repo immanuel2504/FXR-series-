@@ -1,0 +1,21 @@
+{
+  "GPIO-LED": {
+    "GPODefaults": {
+      "1": "LOW"
+    },
+    "GPI_1_H": [
+      {
+        "type": "GPO",
+        "pin": 1,
+        "state": "HIGH"
+      }
+    ],
+    "GPI_1_L": [
+      {
+        "type": "GPO",
+        "pin": 1,
+        "state": "LOW"
+      }
+    ]
+  }
+}

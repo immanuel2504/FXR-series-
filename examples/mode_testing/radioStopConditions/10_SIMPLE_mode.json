@@ -1,0 +1,12 @@
+{
+  "type": "SIMPLE",
+  "antennas": [1, 2],
+  "transmitPower": 27,
+  "radioStopConditions": {
+    "duration": 60
+  },
+  "inventoryProtocol": {
+    "mode": "GEN2"
+  },
+  "tagMetaData": ["ANTENNA", "RSSI"]
+}

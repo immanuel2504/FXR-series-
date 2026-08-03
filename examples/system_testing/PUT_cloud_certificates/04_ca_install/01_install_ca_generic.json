@@ -1,0 +1,3 @@
+{
+  "content": "-----BEGIN CERTIFICATE-----\nREPLACE_WITH_YOUR_CA_PEM_BASE64_LINES\n-----END CERTIFICATE-----\n"
+}

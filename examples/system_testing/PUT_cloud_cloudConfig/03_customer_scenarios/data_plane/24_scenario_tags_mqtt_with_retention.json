@@ -1,0 +1,40 @@
+{
+  "endpointConfig": {
+    "data": {
+      "event": {
+        "connections": [
+          {
+            "name": "REMOTE_TAGS",
+            "description": "Remote store — buffer tags while WAN is down",
+            "type": "mqtt",
+            "options": {
+              "enableSecurity": false,
+              "endpoint": {
+                "hostName": "mqtt.hq.example.com",
+                "port": 1883,
+                "protocol": "tcp"
+              },
+              "additional": {
+                "cleanSession": false,
+                "clientId": "fxr90-store07-data",
+                "keepAlive": 60,
+                "qos": 1,
+                "reconnectDelay": 5,
+                "reconnectDelayMax": 300
+              },
+              "publishTopic": ["stores/store07/tags"],
+              "subscribeTopic": []
+            },
+            "additionalOptions": {
+              "retention": {
+                "maxEventRetentionTimeInMin": 1440,
+                "maxNumEvents": 50000,
+                "throttle": 100
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "endpointConfig": {
+    "management": {
+      "event": {
+        "connections": [
+          {
+            "name": "MGMT_MQTT",
+            "description": "Management events over standard MQTT",
+            "type": "mqtt",
+            "options": {
+              "enableSecurity": false,
+              "endpoint": {
+                "hostName": "10.0.0.50",
+                "port": 1883,
+                "protocol": "tcp"
+              },
+              "additional": {
+                "cleanSession": true,
+                "clientId": "fxr90-dock01-mevents",
+                "keepAlive": 60,
+                "qos": 0,
+                "reconnectDelay": 1,
+                "reconnectDelayMax": 30
+              },
+              "publishTopic": ["site/dock01/mevents"],
+              "subscribeTopic": []
+            }
+          }
+        ]
+      }
+    }
+  }
+}

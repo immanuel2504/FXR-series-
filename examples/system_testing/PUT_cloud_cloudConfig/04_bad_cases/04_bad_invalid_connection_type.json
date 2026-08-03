@@ -1,0 +1,24 @@
+{
+  "endpointConfig": {
+    "data": {
+      "event": {
+        "connections": [
+          {
+            "name": "BAD_TYPE",
+            "type": "not-a-real-type",
+            "options": {
+              "enableSecurity": false,
+              "endpoint": {
+                "hostName": "10.0.0.50",
+                "port": 1883,
+                "protocol": "tcp"
+              },
+              "publishTopic": ["x/tevents"],
+              "subscribeTopic": []
+            }
+          }
+        ]
+      }
+    }
+  }
+}

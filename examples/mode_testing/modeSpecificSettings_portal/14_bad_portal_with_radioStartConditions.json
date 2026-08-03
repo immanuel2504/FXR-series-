@@ -1,0 +1,25 @@
+{
+  "type": "PORTAL",
+  "antennas": [1, 2],
+  "transmitPower": 30,
+  "modeSpecificSettings": {
+    "startTrigger": {
+      "port": 1,
+      "signal": "HIGH"
+    },
+    "stopInterval": 5
+  },
+  "radioStartConditions": {
+    "type": "GPI",
+    "gpis": [
+      {
+        "port": 1,
+        "signal": "HIGH"
+      }
+    ]
+  },
+  "inventoryProtocol": {
+    "mode": "GEN2"
+  },
+  "tagMetaData": ["ANTENNA", "RSSI"]
+}

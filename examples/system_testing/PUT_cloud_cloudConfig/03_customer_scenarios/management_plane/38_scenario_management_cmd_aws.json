@@ -1,0 +1,43 @@
+{
+  "endpointConfig": {
+    "management": {
+      "commandResponse": {
+        "enableLocalRest": true,
+        "connections": [
+          {
+            "name": "MGMT_CMD_AWS",
+            "description": "Management commands through AWS IoT Core",
+            "type": "mqtt-AWS",
+            "options": {
+              "enableSecurity": true,
+              "endpoint": {
+                "hostName": "test-ats.iot.us-east-1.amazonaws.com",
+                "port": 8883,
+                "protocol": "ssl"
+              },
+              "additional": {
+                "cleanSession": true,
+                "clientId": "FXR90-DOCK01-MCMD",
+                "keepAlive": 30,
+                "qos": 1,
+                "reconnectDelay": 1,
+                "reconnectDelayMax": 30
+              },
+              "publishTopic": ["fleet/dock01/mrsp"],
+              "subscribeTopic": ["fleet/dock01/mcmd"],
+              "security": {
+                "CACertificateFileLocation": "/data/AmazonRootCA1.pem",
+                "privateKeyFileLocation": "/data/aws-pvt.key",
+                "publicKeyFileLocation": "/data/aws-pub.crt",
+                "keyAlgorithm": "RS256",
+                "keyFormat": "PEM",
+                "verifyHostName": true,
+                "verifyPeer": true
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

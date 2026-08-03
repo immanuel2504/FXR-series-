@@ -1,0 +1,14 @@
+{
+  "type": "CUSTOM",
+  "antennas": [1, 2],
+  "transmitPower": 27,
+  "reportFilter": {
+    "duration": 5,
+    "type": "PER_ANTENNA",
+    "addl_keys": ["TID"]
+  },
+  "inventoryProtocol": {
+    "mode": "GEN2"
+  },
+  "tagMetaData": ["ANTENNA", "RSSI"]
+}

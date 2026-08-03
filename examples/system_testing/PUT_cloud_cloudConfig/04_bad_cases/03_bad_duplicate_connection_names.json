@@ -1,0 +1,48 @@
+{
+  "endpointConfig": {
+    "data": {
+      "event": {
+        "connections": [
+          {
+            "name": "SAME_NAME",
+            "type": "mqtt",
+            "options": {
+              "enableSecurity": false,
+              "endpoint": {
+                "hostName": "10.0.0.50",
+                "port": 1883,
+                "protocol": "tcp"
+              },
+              "additional": {
+                "clientId": "fxr90-a",
+                "keepAlive": 60,
+                "qos": 0
+              },
+              "publishTopic": ["a/tevents"],
+              "subscribeTopic": []
+            }
+          },
+          {
+            "name": "SAME_NAME",
+            "type": "mqtt",
+            "options": {
+              "enableSecurity": false,
+              "endpoint": {
+                "hostName": "10.0.0.50",
+                "port": 1883,
+                "protocol": "tcp"
+              },
+              "additional": {
+                "clientId": "fxr90-b",
+                "keepAlive": 60,
+                "qos": 0
+              },
+              "publishTopic": ["b/tevents"],
+              "subscribeTopic": []
+            }
+          }
+        ]
+      }
+    }
+  }
+}

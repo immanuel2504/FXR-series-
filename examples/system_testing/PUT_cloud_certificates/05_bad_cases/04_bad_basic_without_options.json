@@ -1,0 +1,6 @@
+{
+  "name": "DOCK01_CLIENT",
+  "type": "client",
+  "url": "https://files.example.com/certs/dock01-client.pfx",
+  "authenticationType": "BASIC"
+}

@@ -1,0 +1,25 @@
+{
+  "READER-GATEWAY": {
+    "endpointConfig": {
+      "data": {
+        "event": {
+          "connections": [
+            {
+              "name": "WMS_WEBHOOK",
+              "description": "Send each tag event to WMS HTTPS API",
+              "type": "httpPost",
+              "options": {
+                "URL": "https://wms.example.com/api/rfid/tags",
+                "security": {
+                  "authenticationType": "BEARER",
+                  "verifyHost": true,
+                  "verifyPeer": true
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

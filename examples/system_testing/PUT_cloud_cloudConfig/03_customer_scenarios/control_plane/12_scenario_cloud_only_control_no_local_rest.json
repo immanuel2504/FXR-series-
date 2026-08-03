@@ -1,0 +1,43 @@
+{
+  "endpointConfig": {
+    "control": {
+      "commandResponse": {
+        "enableLocalRest": false,
+        "connections": [
+          {
+            "name": "CLOUD_ONLY_CTRL",
+            "description": "Locked-down reader: cloud commands only",
+            "type": "mqtt",
+            "options": {
+              "enableSecurity": true,
+              "endpoint": {
+                "hostName": "mqtt.example.com",
+                "port": 8883,
+                "protocol": "ssl"
+              },
+              "additional": {
+                "cleanSession": true,
+                "clientId": "fxr90-secure-ctrl",
+                "keepAlive": 60,
+                "qos": 1,
+                "reconnectDelay": 2,
+                "reconnectDelayMax": 60
+              },
+              "publishTopic": ["secure/reader01/rsp"],
+              "subscribeTopic": ["secure/reader01/cmd"],
+              "security": {
+                "CACertificateFileLocation": "/data/certs/ca.pem",
+                "privateKeyFileLocation": "/data/certs/client.key",
+                "publicKeyFileLocation": "/data/certs/client.crt",
+                "keyAlgorithm": "RS256",
+                "keyFormat": "PEM",
+                "verifyHostName": true,
+                "verifyPeer": true
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

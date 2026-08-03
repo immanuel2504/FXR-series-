@@ -1,0 +1,19 @@
+{
+  "type": "CUSTOM",
+  "antennas": [1],
+  "transmitPower": [30],
+  "accesses": [
+    {
+      "type": "READ",
+      "config": {
+        "membank": "TID",
+        "wordPointer": 0,
+        "wordCounter": 6
+      }
+    }
+  ],
+  "inventoryProtocol": {
+    "mode": "GEN2"
+  },
+  "tagMetaData": ["ANTENNA", "RSSI", "TID"]
+}

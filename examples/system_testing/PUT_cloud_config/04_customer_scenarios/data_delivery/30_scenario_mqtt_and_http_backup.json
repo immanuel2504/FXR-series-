@@ -1,0 +1,50 @@
+{
+  "READER-GATEWAY": {
+    "endpointConfig": {
+      "data": {
+        "event": {
+          "connections": [
+            {
+              "name": "PRIMARY_MQTT",
+              "description": "Primary real-time path",
+              "type": "mqtt",
+              "options": {
+                "enableSecurity": false,
+                "endpoint": {
+                  "hostName": "10.0.0.50",
+                  "port": 1883,
+                  "protocol": "tcp"
+                },
+                "additional": {
+                  "cleanSession": true,
+                  "clientId": "fxr90-dock-01-mqtt",
+                  "keepAlive": 60,
+                  "qos": 0,
+                  "reconnectDelay": 1,
+                  "reconnectDelayMax": 30
+                },
+                "publishTopic": [
+                  "site/dock01/tags"
+                ],
+                "subscribeTopic": []
+              }
+            },
+            {
+              "name": "BACKUP_HTTP",
+              "description": "Secondary path to IT webhook",
+              "type": "httpPost",
+              "options": {
+                "URL": "https://hooks.example.com/rfid/dock01",
+                "security": {
+                  "authenticationType": "NONE",
+                  "verifyHost": true,
+                  "verifyPeer": true
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

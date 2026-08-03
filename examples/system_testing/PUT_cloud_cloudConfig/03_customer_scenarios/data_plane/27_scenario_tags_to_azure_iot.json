@@ -1,0 +1,46 @@
+{
+  "endpointConfig": {
+    "data": {
+      "event": {
+        "connections": [
+          {
+            "name": "TAGS_AZURE",
+            "description": "Send tag events to Azure IoT Hub",
+            "type": "mqtt-Azure",
+            "options": {
+              "enableSecurity": true,
+              "endpoint": {
+                "hostName": "your-hub.azure-devices.net",
+                "port": 8883,
+                "protocol": "ssl"
+              },
+              "basicAuthentication": {
+                "username": "your-hub.azure-devices.net/DEVICE/?api-version=2018-06-30",
+                "password": "none"
+              },
+              "additional": {
+                "cleanSession": false,
+                "clientId": "FXR90-DOCK01-DATA",
+                "keepAlive": 120,
+                "qos": 1,
+                "reconnectDelay": 600,
+                "reconnectDelayMax": 86400
+              },
+              "publishTopic": ["devices/FXR90-DOCK01-DATA/messages/events/"],
+              "subscribeTopic": [],
+              "security": {
+                "CACertificateFileLocation": "/data/apps/cacertazure.pem",
+                "privateKeyFileLocation": "/data/apps/key.pem",
+                "publicKeyFileLocation": "/data/apps/csr.pem",
+                "keyAlgorithm": "RS256",
+                "keyFormat": "PEM",
+                "verifyHostName": false,
+                "verifyPeer": false
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

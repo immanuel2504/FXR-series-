@@ -1,0 +1,31 @@
+{
+  "type": "CUSTOM",
+  "antennas": [
+    1,
+    2
+  ],
+  "transmitPower": 27,
+  "filter": {
+    "value": "^E280.*",
+    "match": "regex",
+    "operation": "include"
+  },
+  "query": {
+    "sel": "ALL",
+    "session": "S1",
+    "tagPopulation": 100,
+    "target": "A"
+  },
+  "reportFilter": {
+    "duration": 5,
+    "type": "PER_ANTENNA"
+  },
+  "inventoryProtocol": {
+    "mode": "GEN2"
+  },
+  "tagMetaData": [
+    "ANTENNA",
+    "RSSI",
+    "SEEN_COUNT"
+  ]
+}

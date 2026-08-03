@@ -1,0 +1,27 @@
+{
+  "type": "INVENTORY",
+  "antennas": [
+    1,
+    2
+  ],
+  "transmitPower": 27,
+  "environment": "HIGH_INTERFERENCE",
+  "modeSpecificSettings": {
+    "interval": {
+      "unit": "seconds",
+      "value": 5
+    }
+  },
+  "filter": {
+    "value": "E280",
+    "match": "prefix",
+    "operation": "include"
+  },
+  "inventoryProtocol": {
+    "mode": "GEN2"
+  },
+  "tagMetaData": [
+    "ANTENNA",
+    "RSSI"
+  ]
+}

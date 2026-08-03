@@ -1,0 +1,25 @@
+{
+  "READER-GATEWAY": {
+    "endpointConfig": {
+      "data": {
+        "event": {
+          "connections": [
+            {
+              "name": "WMS_BASIC_AUTH",
+              "description": "Legacy WMS with basic auth",
+              "type": "httpPost",
+              "options": {
+                "URL": "https://wms.example.com/rfid/ingest",
+                "security": {
+                  "authenticationType": "BASIC",
+                  "verifyHost": true,
+                  "verifyPeer": true
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

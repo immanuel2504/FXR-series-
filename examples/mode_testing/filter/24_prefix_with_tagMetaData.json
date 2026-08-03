@@ -1,0 +1,24 @@
+{
+  "type": "CUSTOM",
+  "antennas": [
+    1,
+    2
+  ],
+  "transmitPower": 27,
+  "filter": {
+    "value": "E280",
+    "match": "prefix",
+    "operation": "include"
+  },
+  "inventoryProtocol": {
+    "mode": "GEN2"
+  },
+  "tagMetaData": [
+    "ANTENNA",
+    "RSSI",
+    "CHANNEL",
+    "PC",
+    "CRC",
+    "SEEN_COUNT"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "type": "CUSTOM",
+  "antennas": [1, 2],
+  "transmitPower": [30, 27],
+  "antennaStopCondition": [
+    {
+      "type": "DURATION",
+      "value": 150
+    },
+    {
+      "type": "INVENTORY_COUNT",
+      "value": 2
+    }
+  ],
+  "inventoryProtocol": {
+    "mode": "GEN2"
+  },
+  "tagMetaData": ["ANTENNA", "RSSI"]
+}

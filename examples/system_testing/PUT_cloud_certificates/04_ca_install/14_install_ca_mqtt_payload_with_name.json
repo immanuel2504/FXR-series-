@@ -1,0 +1,4 @@
+{
+  "name": "AmazonRootCA1",
+  "content": "-----BEGIN CERTIFICATE-----\nREPLACE_WITH_AMAZON_ROOT_CA1_PEM\n-----END CERTIFICATE-----\n"
+}

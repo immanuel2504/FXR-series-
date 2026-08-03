@@ -1,0 +1,19 @@
+{
+  "endpointConfig": {
+    "data": {
+      "event": {
+        "connections": [
+          {
+            "name": "LOCAL_APP",
+            "description": "Warehouse PC app connects to reader TCP port",
+            "type": "tcpip-server",
+            "options": {
+              "enableSecurity": false,
+              "tcpipport": "8081"
+            }
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "GPIO-LED": {
+    "LEDDefaults": {
+      "1": "GREEN"
+    },
+    "TAG_READ": [
+      {
+        "type": "LED",
+        "led": 1,
+        "color": "AMBER",
+        "postActionColor": "GREEN",
+        "blink": {
+          "ON": 80,
+          "OFF": 80,
+          "DURATION": 320
+        },
+        "conditions": [
+          "IS_RADIO_ONGOING"
+        ]
+      }
+    ]
+  }
+}

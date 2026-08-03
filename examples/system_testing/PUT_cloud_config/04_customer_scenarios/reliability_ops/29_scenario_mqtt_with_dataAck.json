@@ -1,0 +1,46 @@
+{
+  "READER-GATEWAY": {
+    "endpointConfig": {
+      "data": {
+        "event": {
+          "connections": [
+            {
+              "name": "MQTT_WITH_ACK",
+              "description": "Wait for cloud ACK before marking events delivered",
+              "type": "mqtt",
+              "options": {
+                "enableSecurity": false,
+                "endpoint": {
+                  "hostName": "10.0.0.50",
+                  "port": 1883,
+                  "protocol": "tcp"
+                },
+                "additional": {
+                  "cleanSession": true,
+                  "clientId": "fxr90-ack-01",
+                  "keepAlive": 60,
+                  "qos": 1,
+                  "reconnectDelay": 1,
+                  "reconnectDelayMax": 30
+                },
+                "publishTopic": [
+                  "site/dock01/tags"
+                ],
+                "subscribeTopic": [
+                  "site/dock01/acks"
+                ]
+              },
+              "additionalOptions": {
+                "dataAck": {
+                  "enable": true,
+                  "responseTopic": "site/dock01/acks",
+                  "correlationFieldName": "correlationId"
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "type": "CUSTOM",
+  "antennas": [1],
+  "transmitPower": 27,
+  "inventoryProtocol": {
+    "mode": "GEN2"
+  }
+}

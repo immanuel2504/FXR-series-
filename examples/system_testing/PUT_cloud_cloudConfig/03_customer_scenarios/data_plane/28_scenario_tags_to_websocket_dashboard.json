@@ -1,0 +1,20 @@
+{
+  "endpointConfig": {
+    "data": {
+      "event": {
+        "connections": [
+          {
+            "name": "TAGS_WS",
+            "description": "Live tags to operator WebSocket dashboard",
+            "type": "WEBSOCKET",
+            "options": {
+              "security": {
+                "verifyPeer": false
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "type": "CUSTOM",
+  "environment": "HIGH_INTERFERENCE",
+  "antennas": [
+    1,
+    2
+  ],
+  "transmitPower": [
+    27,
+    27
+  ],
+  "filter": {
+    "value": "^E280.*",
+    "match": "regex",
+    "operation": "include"
+  },
+  "query": {
+    "sel": "ALL",
+    "session": "S1",
+    "tagPopulation": 256,
+    "target": "A"
+  },
+  "selects": [
+    {
+      "target": "S1",
+      "action": "INVB_NOTHING",
+      "membank": "TID",
+      "pointer": 6,
+      "length": 24,
+      "mask": "800600"
+    }
+  ],
+  "delayAfterSelects": 2,
+  "reportFilter": {
+    "duration": 0,
+    "type": "PER_ANTENNA"
+  },
+  "delayBetweenAntennaCycles": {
+    "type": "DISABLED",
+    "duration": 0
+  },
+  "inventoryProtocol": {
+    "mode": "GEN2"
+  },
+  "tagMetaData": [
+    "ANTENNA",
+    "RSSI",
+    "CHANNEL",
+    "PC",
+    "CRC",
+    "SEEN_COUNT"
+  ]
+}

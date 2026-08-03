@@ -1,0 +1,14 @@
+{
+  "GPIO-LED": {
+    "LEDDefaults": {
+      "1": "GREEN"
+    },
+    "TAG_READ": [
+      {
+        "type": "LED",
+        "led": 1,
+        "color": "AMBER"
+      }
+    ]
+  }
+}

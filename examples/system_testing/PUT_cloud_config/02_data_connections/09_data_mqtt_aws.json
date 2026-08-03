@@ -1,0 +1,47 @@
+{
+  "READER-GATEWAY": {
+    "endpointConfig": {
+      "data": {
+        "event": {
+          "connections": [
+            {
+              "name": "AWS_8883",
+              "description": "AWS",
+              "type": "mqtt-AWS",
+              "options": {
+                "enableSecurity": true,
+                "endpoint": {
+                  "hostName": "test-ats.iot.us-east-1.amazonaws.com",
+                  "port": 8883,
+                  "protocol": "ssl"
+                },
+                "additional": {
+                  "cleanSession": true,
+                  "clientId": "FXR90-LAB",
+                  "debug": false,
+                  "keepAlive": 20,
+                  "qos": 0,
+                  "reconnectDelay": 1,
+                  "reconnectDelayMax": 5
+                },
+                "publishTopic": [
+                  "datacollection_aws/FXR90-LAB"
+                ],
+                "subscribeTopic": [],
+                "security": {
+                  "CACertificateFileLocation": "/data/AmazonRootCA1.pem",
+                  "keyAlgorithm": "RS256",
+                  "keyFormat": "PEM",
+                  "privateKeyFileLocation": "/data/aws-pvt.key",
+                  "publicKeyFileLocation": "/data/aws-pub.crt",
+                  "verifyHostName": true,
+                  "verifyPeer": true
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

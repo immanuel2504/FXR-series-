@@ -1,0 +1,39 @@
+{
+  "type": "CUSTOM",
+  "antennas": [1],
+  "component": "RC",
+  "linkProfile": 3,
+  "payload": "status",
+  "antennaStopCondition": {
+    "type": "DURATION",
+    "value": 100
+  },
+  "delayBetweenAntennaCycles": {
+    "type": "DISABLED",
+    "duration": 0
+  },
+  "query": {
+    "sel": "ALL",
+    "session": "S1",
+    "tagPopulation": 256,
+    "target": "A"
+  },
+  "inventoryProtocol": {
+    "mode": "GEN2"
+  },
+  "reportFilter": {
+    "duration": 0,
+    "type": "PER_ANTENNA"
+  },
+  "transmitPower": [17],
+  "tagMetaData": [
+    "RSSI",
+    "PHASE",
+    "SEEN_COUNT",
+    "ANTENNA",
+    "CHANNEL",
+    "PC",
+    "XPC",
+    "CRC"
+  ]
+}

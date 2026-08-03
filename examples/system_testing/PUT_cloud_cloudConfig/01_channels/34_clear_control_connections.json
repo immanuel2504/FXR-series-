@@ -1,0 +1,10 @@
+{
+  "endpointConfig": {
+    "control": {
+      "commandResponse": {
+        "enableLocalRest": true,
+        "connections": []
+      }
+    }
+  }
+}

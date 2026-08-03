@@ -1,0 +1,33 @@
+{
+  "endpointConfig": {
+    "management": {
+      "event": {
+        "connections": [
+          {
+            "name": "FLEET_MEVENTS",
+            "description": "Send heartbeats and mgmt events to NOC broker",
+            "type": "mqtt",
+            "options": {
+              "enableSecurity": false,
+              "endpoint": {
+                "hostName": "10.0.0.50",
+                "port": 1883,
+                "protocol": "tcp"
+              },
+              "additional": {
+                "cleanSession": true,
+                "clientId": "fxr90-dock01-mevents",
+                "keepAlive": 60,
+                "qos": 0,
+                "reconnectDelay": 1,
+                "reconnectDelayMax": 30
+              },
+              "publishTopic": ["fleet/dock01/mevents"],
+              "subscribeTopic": []
+            }
+          }
+        ]
+      }
+    }
+  }
+}

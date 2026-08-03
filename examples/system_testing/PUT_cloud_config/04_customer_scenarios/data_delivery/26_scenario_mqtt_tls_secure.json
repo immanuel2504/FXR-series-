@@ -1,0 +1,47 @@
+{
+  "READER-GATEWAY": {
+    "endpointConfig": {
+      "data": {
+        "event": {
+          "connections": [
+            {
+              "name": "SECURE_MQTT",
+              "description": "Production MQTT over TLS",
+              "type": "mqtt",
+              "options": {
+                "enableSecurity": true,
+                "endpoint": {
+                  "hostName": "mqtt.example.com",
+                  "port": 8883,
+                  "protocol": "ssl"
+                },
+                "additional": {
+                  "cleanSession": true,
+                  "clientId": "fxr90-prod-01",
+                  "debug": false,
+                  "keepAlive": 60,
+                  "qos": 1,
+                  "reconnectDelay": 2,
+                  "reconnectDelayMax": 60
+                },
+                "publishTopic": [
+                  "factory/line1/tags"
+                ],
+                "subscribeTopic": [],
+                "security": {
+                  "CACertificateFileLocation": "/data/certs/ca.pem",
+                  "keyAlgorithm": "RS256",
+                  "keyFormat": "PEM",
+                  "privateKeyFileLocation": "/data/certs/client.key",
+                  "publicKeyFileLocation": "/data/certs/client.crt",
+                  "verifyHostName": true,
+                  "verifyPeer": true
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

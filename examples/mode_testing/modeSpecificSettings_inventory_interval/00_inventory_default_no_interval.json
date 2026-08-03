@@ -1,0 +1,9 @@
+{
+  "type": "INVENTORY",
+  "antennas": [1, 2],
+  "transmitPower": 27,
+  "inventoryProtocol": {
+    "mode": "GEN2"
+  },
+  "tagMetaData": ["ANTENNA", "RSSI", "SEEN_COUNT"]
+}

@@ -1,0 +1,9 @@
+{
+  "type": "CUSTOM",
+  "antennas": [1, 2, 3, 4],
+  "transmitPower": 27,
+  "delayBetweenAntennaCycles": {
+    "type": "NO_UNIQUE_TAGS",
+    "duration": 75
+  }
+}

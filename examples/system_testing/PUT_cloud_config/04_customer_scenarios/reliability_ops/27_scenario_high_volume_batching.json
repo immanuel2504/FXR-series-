@@ -1,0 +1,47 @@
+{
+  "READER-GATEWAY": {
+    "batching": {
+      "maxPayloadSizePerReport": 65536,
+      "reportingInterval": 500
+    },
+    "endpointConfig": {
+      "data": {
+        "event": {
+          "connections": [
+            {
+              "name": "CONVEYOR_MQTT",
+              "description": "High tag rate conveyor — batch to reduce message flood",
+              "type": "mqtt",
+              "options": {
+                "enableSecurity": false,
+                "endpoint": {
+                  "hostName": "10.0.0.50",
+                  "port": 1883,
+                  "protocol": "tcp"
+                },
+                "additional": {
+                  "cleanSession": true,
+                  "clientId": "fxr90-conveyor-01",
+                  "keepAlive": 30,
+                  "qos": 0,
+                  "reconnectDelay": 1,
+                  "reconnectDelayMax": 10
+                },
+                "publishTopic": [
+                  "site/conveyor01/tags"
+                ],
+                "subscribeTopic": []
+              },
+              "additionalOptions": {
+                "batching": {
+                  "maxPayloadSizePerReport": 32768,
+                  "reportingInterval": 250
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

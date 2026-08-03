@@ -1,0 +1,29 @@
+{
+  "READER-GATEWAY": {
+    "endpointConfig": {
+      "data": {
+        "event": {
+          "connections": [
+            {
+              "name": "OPS_DASHBOARD_WS",
+              "description": "Browser/ops dashboard over WebSocket",
+              "type": "WEBSOCKET",
+              "options": {
+                "security": {
+                  "verifyPeer": false
+                }
+              },
+              "additionalOptions": {
+                "retention": {
+                  "maxEventRetentionTimeInMin": 30,
+                  "maxNumEvents": 5000,
+                  "throttle": 200
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

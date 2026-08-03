@@ -1,0 +1,3 @@
+{
+  "content": "-----BEGIN CERTIFICATE-----\nREPLACE_WITH_EMQX_OR_BROKER_CA_PEM\n-----END CERTIFICATE-----\n"
+}

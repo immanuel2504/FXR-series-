@@ -1,0 +1,24 @@
+{
+  "type": "CUSTOM",
+  "antennas": [1],
+  "transmitPower": [30],
+  "filter": {
+    "value": "E280",
+    "match": "prefix",
+    "operation": "include"
+  },
+  "selects": [
+    {
+      "target": "SL",
+      "action": "ASSERTSL_NOTHING",
+      "membank": "EPC",
+      "pointer": 32,
+      "length": 16,
+      "mask": "E280"
+    }
+  ],
+  "inventoryProtocol": {
+    "mode": "GEN2"
+  },
+  "tagMetaData": ["ANTENNA", "RSSI"]
+}

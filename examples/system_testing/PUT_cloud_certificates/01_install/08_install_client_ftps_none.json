@@ -1,0 +1,7 @@
+{
+  "name": "DOCK01_CLIENT_FTPS",
+  "type": "client",
+  "url": "ftps://files.example.com/certs/dock01-client.pfx",
+  "authenticationType": "NONE",
+  "pfxPassword": "CHANGE_ME_PFX_PASSWORD"
+}

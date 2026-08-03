@@ -1,0 +1,38 @@
+{
+  "READER-GATEWAY": {
+    "endpointConfig": {
+      "data": {
+        "event": {
+          "connections": [
+            {
+              "name": "MQTT_WS",
+              "description": "MQTT over WebSocket",
+              "type": "mqtt",
+              "options": {
+                "enableSecurity": false,
+                "endpoint": {
+                  "hostName": "broker.emqx.io",
+                  "port": 8083,
+                  "protocol": "ws"
+                },
+                "additional": {
+                  "cleanSession": true,
+                  "clientId": "fxr90-reader",
+                  "debug": false,
+                  "keepAlive": 60,
+                  "qos": 0,
+                  "reconnectDelay": 1,
+                  "reconnectDelayMax": 5
+                },
+                "publishTopic": [
+                  "/devices/fxr90-reader/events/data"
+                ],
+                "subscribeTopic": []
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

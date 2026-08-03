@@ -1,0 +1,20 @@
+{
+  "type": "CUSTOM",
+  "antennas": [1],
+  "transmitPower": 27,
+  "filter": {
+    "value": "1111",
+    "match": "suffix",
+    "operation": "include"
+  },
+  "query": {
+    "sel": "ALL",
+    "session": "S1",
+    "tagPopulation": 50,
+    "target": "A"
+  },
+  "inventoryProtocol": {
+    "mode": "GEN2"
+  },
+  "tagMetaData": ["ANTENNA", "RSSI"]
+}

@@ -1,0 +1,34 @@
+{
+  "endpointConfig": {
+    "management": {
+      "commandResponse": {
+        "enableLocalRest": true,
+        "connections": [
+          {
+            "name": "FLEET_MCMD",
+            "description": "NOC can send management commands; local REST still allowed",
+            "type": "mqtt",
+            "options": {
+              "enableSecurity": false,
+              "endpoint": {
+                "hostName": "10.0.0.50",
+                "port": 1883,
+                "protocol": "tcp"
+              },
+              "additional": {
+                "cleanSession": true,
+                "clientId": "fxr90-dock01-mcmd",
+                "keepAlive": 60,
+                "qos": 0,
+                "reconnectDelay": 1,
+                "reconnectDelayMax": 30
+              },
+              "publishTopic": ["fleet/dock01/mrsp"],
+              "subscribeTopic": ["fleet/dock01/mcmd"]
+            }
+          }
+        ]
+      }
+    }
+  }
+}

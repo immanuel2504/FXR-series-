@@ -1,0 +1,57 @@
+{
+  "GPIO-LED": {
+    "LEDDefaults": {
+      "1": "GREEN"
+    },
+    "RADIO_START": [
+      {
+        "type": "LED",
+        "led": 1,
+        "color": "AMBER"
+      }
+    ],
+    "RADIO_STOP": [
+      {
+        "type": "LED",
+        "led": 1,
+        "color": "GREEN"
+      }
+    ]
+  },
+  "READER-GATEWAY": {
+    "endpointConfig": {
+      "data": {
+        "event": {
+          "connections": [
+            {
+              "name": "SITE_MQTT",
+              "description": "Day-1 site MQTT for tag events",
+              "type": "mqtt",
+              "options": {
+                "enableSecurity": false,
+                "endpoint": {
+                  "hostName": "10.0.0.50",
+                  "port": 1883,
+                  "protocol": "tcp"
+                },
+                "additional": {
+                  "cleanSession": true,
+                  "clientId": "fxr90-dock-01",
+                  "debug": false,
+                  "keepAlive": 60,
+                  "qos": 0,
+                  "reconnectDelay": 1,
+                  "reconnectDelayMax": 30
+                },
+                "publishTopic": [
+                  "site/dock01/tags"
+                ],
+                "subscribeTopic": []
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "GPIO-LED": {
+    "GPODefaults": {
+      "1": "LOW"
+    },
+    "LEDDefaults": {
+      "1": "GREEN"
+    },
+    "CLOUD_DISCONNECT": [
+      {
+        "type": "GPO",
+        "pin": 1,
+        "state": "HIGH",
+        "blink": {
+          "ON": 500,
+          "OFF": 500,
+          "DURATION": 0
+        }
+      },
+      {
+        "type": "LED",
+        "led": 1,
+        "color": "RED"
+      }
+    ],
+    "CLOUD_CONNECT": [
+      {
+        "type": "GPO",
+        "pin": 1,
+        "state": "LOW"
+      },
+      {
+        "type": "LED",
+        "led": 1,
+        "color": "GREEN"
+      }
+    ]
+  }
+}

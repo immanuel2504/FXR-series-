@@ -1,0 +1,60 @@
+{
+  "READER-GATEWAY": {
+    "managementEventConfig": {
+      "errors": {
+        "antenna": true,
+        "radio": true,
+        "radio_control": true,
+        "reader_gateway": true,
+        "database": true,
+        "cpu": {
+          "threshold": 90,
+          "reportIntervalInSec": 1800
+        },
+        "flash": {
+          "threshold": 90,
+          "reportIntervalInSec": 1800
+        },
+        "ram": {
+          "threshold": 90,
+          "reportIntervalInSec": 1800
+        }
+      },
+      "warnings": {
+        "ntp": true,
+        "radio_api": true,
+        "radio_control": true,
+        "reader_gateway": true,
+        "cpu": {
+          "threshold": 80,
+          "reportIntervalInSec": 1800
+        },
+        "flash": {
+          "threshold": 80,
+          "reportIntervalInSec": 1800
+        },
+        "ram": {
+          "threshold": 80,
+          "reportIntervalInSec": 1800
+        },
+        "temperature": {
+          "ambient": 75,
+          "pa": 105
+        }
+      },
+      "gpiEvents": true,
+      "userappEvents": true,
+      "heartbeat": {
+        "interval": 60,
+        "fields": {
+          "system": [
+            "CPU",
+            "RAM",
+            "TEMPERATURE",
+            "UPTIME"
+          ]
+        }
+      }
+    }
+  }
+}

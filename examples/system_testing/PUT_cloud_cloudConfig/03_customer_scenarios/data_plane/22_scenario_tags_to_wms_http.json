@@ -1,0 +1,23 @@
+{
+  "endpointConfig": {
+    "data": {
+      "event": {
+        "connections": [
+          {
+            "name": "WMS_TAGS",
+            "description": "POST tag events to WMS",
+            "type": "httpPost",
+            "options": {
+              "URL": "https://wms.example.com/api/rfid/tags",
+              "security": {
+                "authenticationType": "BEARER",
+                "verifyHost": true,
+                "verifyPeer": true
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

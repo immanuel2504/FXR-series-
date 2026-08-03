@@ -1,0 +1,21 @@
+{
+  "GPIO-LED": {
+    "LEDDefaults": {
+      "1": "GREEN"
+    },
+    "CLOUD_CONNECT": [
+      {
+        "type": "LED",
+        "led": 1,
+        "color": "GREEN"
+      }
+    ],
+    "CLOUD_DISCONNECT": [
+      {
+        "type": "LED",
+        "led": 1,
+        "color": "RED"
+      }
+    ]
+  }
+}

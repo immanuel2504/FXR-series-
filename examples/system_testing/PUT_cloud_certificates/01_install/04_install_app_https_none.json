@@ -1,0 +1,7 @@
+{
+  "name": "DOCK01_APP",
+  "type": "app",
+  "url": "https://files.example.com/certs/dock01-app.pfx",
+  "authenticationType": "NONE",
+  "pfxPassword": "CHANGE_ME_PFX_PASSWORD"
+}

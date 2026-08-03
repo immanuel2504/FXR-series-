@@ -1,0 +1,9 @@
+{
+  "endpointConfig": {
+    "management": {
+      "event": {
+        "connections": []
+      }
+    }
+  }
+}

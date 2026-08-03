@@ -1,0 +1,12 @@
+{
+  "type": "SIMPLE",
+  "antennas": [1, 2],
+  "transmitPower": 27,
+  "component": "RC",
+  "linkProfile": 3,
+  "payload": "status",
+  "inventoryProtocol": {
+    "mode": "GEN2"
+  },
+  "tagMetaData": ["ANTENNA", "RSSI"]
+}

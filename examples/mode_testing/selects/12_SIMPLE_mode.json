@@ -1,0 +1,25 @@
+{
+  "type": "SIMPLE",
+  "antennas": [1],
+  "transmitPower": [30],
+  "selects": [
+    {
+      "target": "SL",
+      "action": "ASSERTSL_NOTHING",
+      "membank": "EPC",
+      "pointer": 32,
+      "length": 16,
+      "mask": "E280"
+    }
+  ],
+  "query": {
+    "sel": "SL",
+    "session": "S1",
+    "tagPopulation": 50,
+    "target": "A"
+  },
+  "inventoryProtocol": {
+    "mode": "GEN2"
+  },
+  "tagMetaData": ["ANTENNA", "RSSI"]
+}

@@ -1,0 +1,28 @@
+{
+  "READER-GATEWAY": {
+    "endpointConfig": {
+      "data": {
+        "event": {
+          "connections": [
+            {
+              "name": "tag_data_tcp_ip",
+              "description": "tag_data_tcp_ip_conn",
+              "type": "tcpip-server",
+              "options": {
+                "enableSecurity": false,
+                "tcpipport": "8081"
+              },
+              "additionalOptions": {
+                "retention": {
+                  "maxEventRetentionTimeInMin": 500,
+                  "maxNumEvents": 150000,
+                  "throttle": 100
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "type": "CUSTOM",
+  "antennas": [1, 2],
+  "transmitPower": [30, 30],
+  "selects": [
+    [
+      {
+        "target": "SL",
+        "action": "ASSERTSL_NOTHING",
+        "membank": "EPC",
+        "pointer": 32,
+        "length": 16,
+        "mask": "E280"
+      }
+    ],
+    [
+      {
+        "target": "SL",
+        "action": "ASSERTSL_NOTHING",
+        "membank": "EPC",
+        "pointer": 32,
+        "length": 16,
+        "mask": "3000"
+      }
+    ]
+  ],
+  "query": {
+    "sel": "SL",
+    "session": "S1",
+    "tagPopulation": 50,
+    "target": "A"
+  },
+  "inventoryProtocol": {
+    "mode": "GEN2"
+  },
+  "tagMetaData": ["ANTENNA", "RSSI"]
+}

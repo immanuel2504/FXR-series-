@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>FXR90 WebSocket Tag Dashboard</title>
+  <style>
+    :root {
+      --bg: #0f1419;
+      --panel: #1a2332;
+      --text: #e7eef8;
+      --muted: #9aa8b8;
+      --accent: #2f9e6b;
+      --danger: #c44;
+      --border: #2c3a4d;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Tahoma, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      padding: 24px;
+    }
+    h1 { margin: 0 0 8px; font-size: 1.4rem; font-weight: 600; }
+    .sub { color: var(--muted); margin-bottom: 20px; font-size: 0.95rem; }
+    .panel {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 16px;
+      margin-bottom: 16px;
+    }
+    label { display: block; font-size: 0.85rem; color: var(--muted); margin-bottom: 6px; }
+    .row { display: flex; flex-wrap: wrap; gap: 12px; align-items: end; }
+    .field { flex: 1; min-width: 160px; }
+    input, select, button {
+      font: inherit;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      padding: 10px 12px;
+      background: #101826;
+      color: var(--text);
+      width: 100%;
+    }
+    button {
+      cursor: pointer;
+      width: auto;
+      min-width: 120px;
+      background: var(--accent);
+      border-color: transparent;
+      color: #fff;
+      font-weight: 600;
+    }
+    button.secondary { background: #31425a; }
+    button.danger { background: var(--danger); }
+    button:disabled { opacity: 0.5; cursor: not-allowed; }
+    #status {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.9rem;
+    }
+    .dot {
+      width: 10px; height: 10px; border-radius: 50%;
+      background: #666;
+    }
+    .dot.ok { background: #3ecf8e; }
+    .dot.bad { background: #e55; }
+    .dot.wait { background: #e6b800; }
+    #log {
+      height: 420px;
+      overflow: auto;
+      font-family: Consolas, "Courier New", monospace;
+      font-size: 0.85rem;
+      white-space: pre-wrap;
+      word-break: break-word;
+      background: #0b1018;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 12px;
+    }
+    .hint { color: var(--muted); font-size: 0.85rem; line-height: 1.45; margin-top: 10px; }
+    .hint code {
+      background: #101826;
+      padding: 1px 6px;
+      border-radius: 4px;
+    }
+    .meta { color: var(--muted); font-size: 0.85rem; margin-top: 8px; }
+  </style>
+</head>
+<body>
+  <h1>FXR90 WebSocket Tag Dashboard</h1>
+  <p class="sub">Simple browser client for reader <code>type: WEBSOCKET</code> data events.</p>
+
+  <div class="panel">
+    <div class="row">
+      <div class="field">
+        <label for="host">Reader IP / hostname</label>
+        <input id="host" placeholder="192.168.1.40" />
+      </div>
+      <div class="field" style="max-width: 140px;">
+        <label for="scheme">Scheme</label>
+        <select id="scheme">
+          <option value="wss" selected>wss (443)</option>
+          <option value="ws">ws (80)</option>
+        </select>
+      </div>
+      <div class="field" style="max-width: 140px;">
+        <label for="path">Path</label>
+        <input id="path" value="/ws" />
+      </div>
+      <button id="connectBtn" type="button">Connect</button>
+      <button id="disconnectBtn" class="danger" type="button" disabled>Disconnect</button>
+      <button id="clearBtn" class="secondary" type="button">Clear</button>
+    </div>
+    <p class="meta">
+      URL: <code id="urlPreview">wss://&lt;READER_IP&gt;/ws</code>
+      &nbsp;|&nbsp;
+      <span id="status"><span class="dot" id="dot"></span><span id="statusText">Disconnected</span></span>
+      &nbsp;|&nbsp; Messages: <span id="count">0</span>
+    </p>
+    <p class="hint">
+      1) Apply <code>04_data_websocket.json</code> with <code>PUT /cloud/cloudConfig</code><br />
+      2) If using <code>wss</code>, first open <code>https://READER_IP/</code> in Chrome and accept the certificate warning<br />
+      3) Connect here, then <code>PUT /cloud/start</code> and present a tag<br />
+      4) If <code>wss</code> fails, try scheme <code>ws</code>
+    </p>
+  </div>
+
+  <div class="panel">
+    <label>Live tag / event log</label>
+    <div id="log"></div>
+  </div>
+
+  <script>
+    const hostEl = document.getElementById("host");
+    const schemeEl = document.getElementById("scheme");
+    const pathEl = document.getElementById("path");
+    const connectBtn = document.getElementById("connectBtn");
+    const disconnectBtn = document.getElementById("disconnectBtn");
+    const clearBtn = document.getElementById("clearBtn");
+    const logEl = document.getElementById("log");
+    const urlPreview = document.getElementById("urlPreview");
+    const statusText = document.getElementById("statusText");
+    const dot = document.getElementById("dot");
+    const countEl = document.getElementById("count");
+
+    let ws = null;
+    let count = 0;
+
+    function buildUrl() {
+      const host = hostEl.value.trim();
+      let path = pathEl.value.trim() || "/ws";
+      if (!path.startsWith("/")) path = "/" + path;
+      return host ? `${schemeEl.value}://${host}${path}` : `${schemeEl.value}://<READER_IP>${path}`;
+    }
+
+    function refreshUrl() {
+      urlPreview.textContent = buildUrl();
+    }
+
+    function setStatus(state, text) {
+      statusText.textContent = text;
+      dot.className = "dot " + state;
+    }
+
+    function appendLog(line) {
+      const ts = new Date().toLocaleTimeString();
+      logEl.textContent += `[${ts}] ${line}\n`;
+      logEl.scrollTop = logEl.scrollHeight;
+    }
+
+    function setConnectedUi(connected) {
+      connectBtn.disabled = connected;
+      disconnectBtn.disabled = !connected;
+      hostEl.disabled = connected;
+      schemeEl.disabled = connected;
+      pathEl.disabled = connected;
+    }
+
+    function connect() {
+      const host = hostEl.value.trim();
+      if (!host) {
+        alert("Enter reader IP / hostname");
+        return;
+      }
+
+      if (ws) {
+        ws.close();
+        ws = null;
+      }
+
+      const url = buildUrl();
+      setStatus("wait", "Connecting...");
+      appendLog("Connecting to " + url);
+
+      try {
+        ws = new WebSocket(url);
+      } catch (err) {
+        setStatus("bad", "Failed");
+        appendLog("Create error: " + err);
+        return;
+      }
+
+      ws.onopen = () => {
+        setConnectedUi(true);
+        setStatus("ok", "Connected");
+        appendLog("Opened. Waiting for tag events...");
+      };
+
+      ws.onmessage = (ev) => {
+        count += 1;
+        countEl.textContent = String(count);
+        appendLog(typeof ev.data === "string" ? ev.data : "[binary message]");
+      };
+
+      ws.onerror = () => {
+        setStatus("bad", "Error");
+        appendLog("WebSocket error (check IP, scheme, cert, and that WEBSOCKET is configured).");
+      };
+
+      ws.onclose = (ev) => {
+        setConnectedUi(false);
+        setStatus("bad", "Disconnected");
+        appendLog("Closed. code=" + ev.code + (ev.reason ? " reason=" + ev.reason : ""));
+        ws = null;
+      };
+    }
+
+    function disconnect() {
+      if (ws) ws.close();
+    }
+
+    hostEl.addEventListener("input", refreshUrl);
+    schemeEl.addEventListener("change", refreshUrl);
+    pathEl.addEventListener("input", refreshUrl);
+    connectBtn.addEventListener("click", connect);
+    disconnectBtn.addEventListener("click", disconnect);
+    clearBtn.addEventListener("click", () => {
+      logEl.textContent = "";
+      count = 0;
+      countEl.textContent = "0";
+    });
+
+    refreshUrl();
+  </script>
+</body>
+</html>

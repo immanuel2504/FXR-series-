@@ -1,0 +1,81 @@
+# Certificate scenarios
+
+Shared story: Dock 1 needs TLS before secure MQTT/AWS/Azure.
+
+---
+
+### `01_install/01_install_client_https_none.json`
+
+**Setup:** IT put `dock01-client.pfx` on an internal HTTPS file server with no login.
+
+**Problem:** Reader has no client cert for mutual TLS to the broker.
+
+**What they send:** install with `type: client`, `authenticationType: NONE`.
+
+**What happens:** Reader downloads PFX from URL, installs as named cert. Then cloudConfig/config can reference it.
+
+**In one line:** install client PFX from open HTTPS URL.
+
+---
+
+### `01_install/02_install_client_https_basic.json`
+
+**Setup:** PFX is on a protected HTTPS share (username/password).
+
+**Problem:** Install fails without BASIC download credentials.
+
+**What they send:** `authenticationType: BASIC` + `options.username/password`.
+
+**In one line:** install client PFX from password-protected download server.
+
+---
+
+### `01_install/03_install_server_https_none.json`
+
+**Setup:** Need a `server` type cert in the reader store (trust/server use per site design).
+
+**What they send:** `type: server` + PFX URL.
+
+**In one line:** install server-type certificate from URL.
+
+---
+
+### `01_install/04_install_app_https_none.json`
+
+**Setup:** App-specific certificate required by site policy.
+
+**What they send:** `type: app` + PFX URL.
+
+**In one line:** install app-type certificate from URL.
+
+---
+
+### Refresh (`02_refresh/`)
+
+**Setup:** Cert already installed; renewed PFX is at the same source.
+
+**What they send:** `PUT /cloud/certificates/{certname}` with `{ "type": "..." }`.
+
+**In one line:** re-apply/refresh an already-installed certificate.
+
+---
+
+### Delete (`03_delete/`)
+
+**Setup:** Old client/app cert no longer used.
+
+**What they send:** `DELETE /cloud/certificates/{certname}?type=client` (or `app`).
+
+**Note:** `server` type **cannot** be deleted via API.
+
+**In one line:** remove unused client/app certificate.
+
+---
+
+### CA install (`04_ca_install/`)
+
+**Setup:** Broker uses a private CA; reader must trust that CA.
+
+**What they send:** `PUT /cloud/caCertificates/{caname}` with PEM `content`.
+
+**In one line:** install CA root as PEM (different from PFX install).

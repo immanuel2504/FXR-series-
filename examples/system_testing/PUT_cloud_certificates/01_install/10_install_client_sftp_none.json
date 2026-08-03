@@ -1,0 +1,7 @@
+{
+  "name": "DOCK01_CLIENT_SFTP",
+  "type": "client",
+  "url": "sftp://files.example.com/certs/dock01-client.pfx",
+  "authenticationType": "NONE",
+  "pfxPassword": "CHANGE_ME_PFX_PASSWORD"
+}
