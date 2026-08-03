@@ -1,0 +1,47 @@
+# PUT /cloud/mode — Final Example List (approved)
+
+## A. Mode examples (4)
+
+| # | Name | Focus |
+|---|---|---|
+| 1 | `simple_basic` | SIMPLE baseline |
+| 2 | `inventory_with_interval` | INVENTORY + `modeSpecificSettings.interval` |
+| 3 | `portal_gpi_trigger` | PORTAL + `startTrigger` / `stopInterval` |
+| 4 | `conveyor_basic` | CONVEYOR baseline |
+
+## B. Separate field examples (10)
+
+| # | Name | Field |
+|---|---|---|
+| 5 | `with_query` | `query` |
+| 6 | `with_filter` | `filter` |
+| 7 | `with_selects` | `selects` |
+| 8 | `with_accesses` | `accesses` |
+| 9 | `with_reportFilter` | `reportFilter` |
+| 10 | `with_tagMetaData` | `tagMetaData` |
+| 11 | `with_radioStartConditions` | `radioStartConditions` |
+| 12 | `with_radioStopConditions` | `radioStopConditions` |
+| 13 | `with_inventoryProtocol` | `inventoryProtocol` |
+| 14 | `with_delayBetweenAntennaCycles` | `delayBetweenAntennaCycles` |
+
+## C. Small combo (1)
+
+| # | Name | Fields |
+|---|---|---|
+| 15 | `with_selects_and_delayAfterSelects` | `selects` + `delayAfterSelects` |
+
+## D. Responses / errors (3)
+
+| # | Name | Status |
+|---|---|---|
+| R1 | `success` | 200 |
+| E1 | `invalid_mode_constraint` | 422 |
+| E2 | `unauthorized` | 401 |
+
+## Skip
+
+- `rssiFilter` (FX9600 only — not for FXR90)
+
+## Total
+
+**15 request examples + 3 response/error examples**
