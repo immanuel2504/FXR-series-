@@ -1,0 +1,11 @@
+{
+  "name": "DOCK01_CLIENT_USE_INSTALLED",
+  "type": "client",
+  "url": "https://files.internal.example.com/certs/dock01-client.pfx",
+  "authenticationType": "NONE",
+  "verifyPeer": true,
+  "verifyHost": true,
+  "installedCertificateType": "client",
+  "installedCertificateName": "DOWNLOAD_MTLS_CLIENT",
+  "pfxPassword": "CHANGE_ME_PFX_PASSWORD"
+}

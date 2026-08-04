@@ -1,0 +1,24 @@
+{
+  "name": "DOCK01_CLIENT_ALL_OPTIONS",
+  "type": "client",
+  "url": "https://files.internal.example.com/certs/dock01-client.pfx",
+  "transfer_protocol": "HTTPS",
+  "authenticationType": "BASIC",
+  "options": {
+    "username": "CHANGE_ME_USER",
+    "password": "CHANGE_ME_PASSWORD"
+  },
+  "verifyPeer": true,
+  "verifyHost": true,
+  "CACertificateFileLocation": "/data/site-root-ca.pem",
+  "publicKeyFileLocation": "/data/download-client.crt",
+  "privateKeyFileLocation": "/data/download-client.key",
+  "headers": {
+    "Authorization": "Bearer CHANGE_ME_JWT_TOKEN"
+  },
+  "retry": {
+    "count": 3,
+    "delayInSec": 10
+  },
+  "pfxPassword": "CHANGE_ME_PFX_PASSWORD"
+}

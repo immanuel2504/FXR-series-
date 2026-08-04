@@ -50,6 +50,52 @@ Shared story: Dock 1 needs TLS before secure MQTT/AWS/Azure.
 
 ---
 
+### `01_install/17_install_client_https_transfer_protocol.json`
+
+**Setup:** Site standard requires the transfer protocol to be stated explicitly instead of inferred from the URL.
+
+**What they send:** normal install plus `transfer_protocol: HTTPS`.
+
+**In one line:** install with the download protocol declared explicitly.
+
+---
+
+### `01_install/18_install_client_https_verify_peer_host.json`
+
+**Setup:** Security policy says the reader must validate the file server's TLS certificate before downloading anything.
+
+**What they send:** `verifyPeer: true` + `verifyHost: true`.
+
+**What happens:** Download fails if the file server certificate is untrusted or its hostname does not match.
+
+**In one line:** install with strict TLS validation of the download server.
+
+---
+
+### `01_install/19_install_client_https_private_ca_download.json`
+
+**Setup:** The internal file server's TLS certificate is issued by the site's own CA, not a public one.
+
+**Problem:** With `verifyPeer: true` the download fails because the reader does not trust that CA by default.
+
+**What they send:** `CACertificateFileLocation` pointing to the site CA already on the reader.
+
+**In one line:** install from a file server secured by a private CA.
+
+---
+
+### `01_install/20_install_client_https_verify_disabled.json`
+
+**Setup:** Lab / staging file server reachable only by IP with a self-signed certificate.
+
+**What they send:** `verifyPeer: false` + `verifyHost: false`.
+
+**Note:** Staging only — do not use on production readers.
+
+**In one line:** install from an untrusted download server with TLS checks off.
+
+---
+
 ### Refresh (`02_refresh/`)
 
 **Setup:** Cert already installed; renewed PFX is at the same source.

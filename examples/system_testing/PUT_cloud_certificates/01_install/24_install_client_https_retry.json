@@ -1,0 +1,11 @@
+{
+  "name": "DOCK01_CLIENT_RETRY",
+  "type": "client",
+  "url": "https://files.example.com/certs/dock01-client.pfx",
+  "authenticationType": "NONE",
+  "retry": {
+    "count": 3,
+    "delayInSec": 10
+  },
+  "pfxPassword": "CHANGE_ME_PFX_PASSWORD"
+}

@@ -1,0 +1,46 @@
+# Lab download servers for aws-iot-device.pfx
+# Reader can use HTTPS, FTPS, or SFTP URLs from these services.
+#
+# Start:  .\start_lab_servers.ps1
+# Stop:   .\stop_lab_servers.ps1
+
+services:
+  https:
+    image: nginx:alpine
+    container_name: fxr-lab-https
+    ports:
+      - "8443:443"
+    volumes:
+      - ../certs:/usr/share/nginx/html:ro
+      - ./nginx/default.conf:/etc/nginx/conf.d/default.conf:ro
+      - ./tls:/etc/nginx/tls:ro
+    restart: unless-stopped
+
+  sftp:
+    image: atmoz/sftp:alpine
+    container_name: fxr-lab-sftp
+    ports:
+      - "2222:22"
+    volumes:
+      - ../certs:/home/lab/certs:ro
+    command: lab:labpass:1001
+    restart: unless-stopped
+
+  ftps:
+    image: stilliard/pure-ftpd:hardened
+    container_name: fxr-lab-ftps
+    ports:
+      - "21:21"
+      - "30000-30009:30000-30009"
+    environment:
+      # Set to your PC LAN IP in start_lab_servers.ps1 via override, or edit here
+      PUBLICHOST: "127.0.0.1"
+      FTP_USER_NAME: lab
+      FTP_USER_PASS: labpass
+      FTP_USER_HOME: /home/lab
+      FTP_USER_UID: 1001
+      ADDED_FLAGS: "--tls=2"
+      TLS_CN: "fxr-lab-ftps"
+    volumes:
+      - ../certs:/home/lab:ro
+    restart: unless-stopped

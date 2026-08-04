@@ -1,0 +1,12 @@
+# Lab HTTPS file server (serve_https.py)
+# Python 3.10+ recommended (tested with 3.11)
+#
+# No pip packages required — uses the standard library only:
+#   http.server, ssl, pathlib, argparse, os
+#
+# System tools (not installed via pip):
+#   - Python 3: https://www.python.org/downloads/
+#   - OpenSSL (Git for Windows includes it): https://git-scm.com/download/win
+#
+# Install (optional — nothing to install):
+#   py -3 -m pip install -r requirements.txt

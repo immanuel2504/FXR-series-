@@ -1,0 +1,43 @@
+{
+  "endpointConfig": {
+    "data": {
+      "event": {
+        "connections": [
+          {
+            "name": "AWS_8883",
+            "description": "AWS — Method-1: PEM/key files on reader (from FXR90-rest-api.yaml example)",
+            "type": "mqtt-AWS",
+            "options": {
+              "enableSecurity": true,
+              "endpoint": {
+                "hostName": "test-ats.iot.us-east-1.amazonaws.com",
+                "port": 8883,
+                "protocol": "ssl"
+              },
+              "additional": {
+                "cleanSession": true,
+                "clientId": "FXR90F009C9aws",
+                "debug": false,
+                "keepAlive": 20,
+                "qos": 0,
+                "reconnectDelay": 1,
+                "reconnectDelayMax": 5
+              },
+              "publishTopic": ["datacollection_aws/FXR90F009C9"],
+              "subscribeTopic": [],
+              "security": {
+                "CACertificateFileLocation": "/data/AmazonRootCA1.pem",
+                "publicKeyFileLocation": "/data/aws-pub.crt",
+                "privateKeyFileLocation": "/data/aws-pvt.key",
+                "keyAlgorithm": "RS256",
+                "keyFormat": "PEM",
+                "verifyHostName": true,
+                "verifyPeer": true
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

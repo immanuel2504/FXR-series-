@@ -1,0 +1,9 @@
+{
+  "name": "DOCK01_CLIENT_VERIFY_OFF",
+  "type": "client",
+  "url": "https://10.0.0.50/certs/dock01-client.pfx",
+  "authenticationType": "NONE",
+  "verifyPeer": false,
+  "verifyHost": false,
+  "pfxPassword": "CHANGE_ME_PFX_PASSWORD"
+}

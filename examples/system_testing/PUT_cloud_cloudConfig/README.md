@@ -39,7 +39,8 @@ PUT_cloud_cloudConfig/
 ```
 
 Install cert + configure endpoint: [HOW_TO_INSTALL_CERTIFICATE_AND_CONFIGURE_ENDPOINT.md](./HOW_TO_INSTALL_CERTIFICATE_AND_CONFIGURE_ENDPOINT.md)  
-TLS with installed cert (detail): [HOW_TO_USE_INSTALLED_CERTIFICATE.md](./HOW_TO_USE_INSTALLED_CERTIFICATE.md)
+TLS with installed cert (detail): [HOW_TO_USE_INSTALLED_CERTIFICATE.md](./HOW_TO_USE_INSTALLED_CERTIFICATE.md)  
+Push tag data over TCP: [`../TCP_simple_setup/SIMPLE_TCP_SETUP.md`](../TCP_simple_setup/SIMPLE_TCP_SETUP.md)
 
 ## Start here
 

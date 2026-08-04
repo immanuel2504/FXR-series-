@@ -95,7 +95,7 @@ Host `device.pfx` on HTTPS/FTPS/SFTP where the **reader** can download it.
 
 ## C) Wire cloud connection (after certs exist)
 
-Swagger AWS/Azure samples often use **file paths** under `/data/...`.  
+Swagger AWS/Azure samples use **file paths** under `/data/apps/`.  
 If your site copies PEM/KEY files onto the reader (USB/SCP/admin tool), point `security` at those paths:
 
 ### AWS data example (`mqtt-AWS`)
@@ -127,7 +127,7 @@ Then: `PUT /cloud/cloudConfig` → `PUT /cloud/start` → check cloud console fo
 2. Download device cert + key (+ CA)
 3. Install CA      → PUT /cloud/caCertificates/{caname}
 4. Install client  → PUT /cloud/certificates  (PFX URL)
-   OR copy PEM/KEY files to /data/... on reader
+   OR copy PEM/KEY files to /data/apps/ on reader
 5. PUT cloudConfig with mqtt-AWS or mqtt-Azure security paths/names
 6. GET /cloud/certificates  (and caCertificates) to confirm
 7. Start reader / watch cloud connection

@@ -1,0 +1,42 @@
+{
+  "endpointConfig": {
+    "data": {
+      "event": {
+        "connections": [
+          {
+            "name": "DATA_TCP_SECURE",
+            "description": "REST cloudConfig form of Zebra Method-1/2 (local certs on reader)",
+            "type": "tcpip-server",
+            "options": {
+              "enableSecurity": true,
+              "tcpipport": "8081",
+              "additional": {
+                "keepAlive": 7200,
+                "keepAliveCount": 10,
+                "keepAliveInterval": 60
+              },
+              "security": {
+                "verifyPeer": true,
+                "CACertificateFileLocation": "/data/apps/mycert.pem",
+                "installedCertificateName": "Server",
+                "installedCertificateType": "server",
+                "useLocalCerts": true
+              }
+            },
+            "additionalOptions": {
+              "batching": {
+                "maxPayloadSizePerReport": 0,
+                "reportingInterval": 0
+              },
+              "retention": {
+                "maxEventRetentionTimeInMin": 500,
+                "maxNumEvents": 150000,
+                "throttle": 500
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

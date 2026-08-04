@@ -1,0 +1,11 @@
+{
+  "name": "DOCK01_CLIENT_BEARER",
+  "type": "client",
+  "url": "https://artifacts.example.com/certs/dock01-client.pfx",
+  "authenticationType": "NONE",
+  "headers": {
+    "Authorization": "Bearer CHANGE_ME_JWT_TOKEN",
+    "X-Api-Key": "CHANGE_ME_API_KEY"
+  },
+  "pfxPassword": "CHANGE_ME_PFX_PASSWORD"
+}

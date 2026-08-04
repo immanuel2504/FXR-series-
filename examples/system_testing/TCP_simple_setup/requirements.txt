@@ -1,0 +1,10 @@
+# TCP simple lab tools (tcp_client_test.py, tcp_dashboard.py)
+# Python 3.10+ recommended
+#
+# No pip packages required — uses the standard library only:
+#   tcp_client_test.py: argparse, socket, sys, time
+#   tcp_dashboard.py:   the above plus http.server, json, queue,
+#                       random, threading, webbrowser
+#
+# Install (optional — nothing to install):
+#   py -3 -m pip install -r requirements.txt

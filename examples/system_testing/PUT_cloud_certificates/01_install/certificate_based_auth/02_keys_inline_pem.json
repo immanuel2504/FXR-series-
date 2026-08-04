@@ -1,0 +1,12 @@
+{
+  "name": "DOCK01_CLIENT_MTLS_INLINE",
+  "type": "client",
+  "url": "https://files.internal.example.com/certs/dock01-client.pfx",
+  "authenticationType": "NONE",
+  "verifyPeer": true,
+  "verifyHost": true,
+  "CACertificateFileContent": "-----BEGIN CERTIFICATE-----\nCHANGE_ME_CA_BASE64\n-----END CERTIFICATE-----\n",
+  "publicKeyFileContent": "-----BEGIN CERTIFICATE-----\nCHANGE_ME_CLIENT_CERT_BASE64\n-----END CERTIFICATE-----\n",
+  "privateKeyFileContent": "-----BEGIN PRIVATE KEY-----\nCHANGE_ME_CLIENT_KEY_BASE64\n-----END PRIVATE KEY-----\n",
+  "pfxPassword": "CHANGE_ME_PFX_PASSWORD"
+}

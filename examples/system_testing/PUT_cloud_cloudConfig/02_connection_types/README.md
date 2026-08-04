@@ -16,6 +16,18 @@ All files update **only** `endpointConfig.data.event`.
 
 Only one WEBSOCKET or tcpip-server at a time.
 
+## TCP tag data (reader listens)
+
+Full lab pack: [`../../TCP_simple_setup/SIMPLE_TCP_SETUP.md`](../../TCP_simple_setup/SIMPLE_TCP_SETUP.md)
+
+```powershell
+# 1) PUT TCP_simple_setup\config\01_data_tcpip_server.json  →  /cloud/cloudConfig
+# 2) Run client:
+cd ..\..\TCP_simple_setup
+.\run_tcp_client.ps1 -ReaderIp <READER_IP> -Port 8081
+# 3) PUT /cloud/start → present a tag
+```
+
 ## WebSocket test (browser only)
 
 Full steps: [WEBSOCKET_HOW_TO_USE.md](./WEBSOCKET_HOW_TO_USE.md)

@@ -1,0 +1,12 @@
+{
+  "name": "DOCK01_CLIENT_MTLS_FILES",
+  "type": "client",
+  "url": "https://files.internal.example.com/certs/dock01-client.pfx",
+  "authenticationType": "NONE",
+  "verifyPeer": true,
+  "verifyHost": true,
+  "CACertificateFileLocation": "/data/site-root-ca.pem",
+  "publicKeyFileLocation": "/data/download-client.crt",
+  "privateKeyFileLocation": "/data/download-client.key",
+  "pfxPassword": "CHANGE_ME_PFX_PASSWORD"
+}

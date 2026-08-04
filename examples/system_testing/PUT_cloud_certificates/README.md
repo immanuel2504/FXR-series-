@@ -8,6 +8,7 @@ PUT_cloud_certificates/
 ├── COLLECT_AND_KEEP.md
 ├── SCENARIOS.md
 ├── 01_install/          PUT /cloud/certificates
+│   └── certificate_based_auth/   download server requires a client certificate
 ├── 02_refresh/          PUT /cloud/certificates/{certname}
 ├── 03_delete/           DELETE /cloud/certificates/{certname}?type=
 ├── 04_ca_install/       PUT /cloud/caCertificates/{caname}
@@ -34,6 +35,11 @@ PUT_cloud_certificates/
 - `pfxPassword`: if the PFX is password-protected
 - Same `name` replaces the existing certificate
 
+Optional download-transport fields (see [`01_install/README.md`](./01_install/README.md)):
+`transfer_protocol`, `verifyPeer`, `verifyHost`, `CACertificateFileLocation`, `CACertificateFileContent`,
+`publicKeyFileLocation`, `publicKeyFileContent`, `privateKeyFileLocation`, `privateKeyFileContent`,
+`installedCertificateType`, `installedCertificateName`, `headers`, `retry`.
+
 ## Suggested test order
 
 1. Host a `.pfx` where the **reader** can download it  
@@ -43,7 +49,8 @@ PUT_cloud_certificates/
 
 ## AWS / Azure
 
-Step-by-step: [HOW_TO_AWS_AZURE.md](./HOW_TO_AWS_AZURE.md)
+- Simple lab path (copy PEM/key files, no PFX server): [`../AWS_simple_setup/SIMPLE_AWS_SETUP.md`](../AWS_simple_setup/SIMPLE_AWS_SETUP.md)
+- Full / advanced path (CA + PFX install APIs): [HOW_TO_AWS_AZURE.md](./HOW_TO_AWS_AZURE.md)
 
 | Cloud | Install examples | Then configure |
 |---|---|---|
