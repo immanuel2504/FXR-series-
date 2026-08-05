@@ -17,8 +17,6 @@ Thumbs.db
 # Secrets
 .env
 .env.*
-*.pem
-*.key
 *.pfx
 *.p12
 credentials.json

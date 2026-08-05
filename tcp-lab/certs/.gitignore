@@ -1,3 +1,0 @@
-# Generated cert material stays local (do not push secrets or lab certs)
-*
-!.gitignore
