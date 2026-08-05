@@ -17,8 +17,10 @@ YOUR PC (TLS client)                 READER (TLS server)
 ────────────────────                 ───────────────────
 connect to READER_IP:8081  ───────→  tcpip-server + enableSecurity
 trust reader via CA                  presents server certificate
+may present client cert              may verify client (needs client Root CA)
 ```
 
+**Zebra:** for Secure TCP, the **Root CA of the tcpip client** must be imported into the reader when the reader verifies the peer (`verifyPeer: true`). That CA is what signed the **PC/client** certificate — not the reader’s own server CA.
 ---
 
 ## Three ways to get certs on the reader (Zebra)
@@ -47,21 +49,19 @@ You need:
 | Piece | Role |
 |---|---|
 | **Server certificate** on reader | What the reader presents over TLS (often type `server`) |
-| **CA PEM** on reader | CA used with `CACertificateFileLocation` / peer checks |
+| **Client Root CA** on reader | Root CA that signed the **tcpip client** cert — import when `verifyPeer: true` |
+| **Reader CA / server cert** on PC | So the PC client trusts the reader |
 
 **Easiest lab options**
 
-- **A.** Use the reader’s existing self-signed **server** cert  
-  - Zebra note: use `installedCertificateType: "server"` (name often `Server`)  
-  - Put the CA that matches that server cert at `/data/apps/tcp-ca.pem` (or export/trust that self-signed cert on your PC client)
-- **B.** Install your own server PFX via `PUT /cloud/certificates` (`type: server`) + put your CA at `/data/apps/tcp-ca.pem`
+- **A.** Server-only trust (PC verifies reader; reader does not verify client): installed `server` cert; `verifyPeer: false`; PC trusts reader cert/CA
+- **B.** Mutual TLS: install server cert on reader **and** put **client Root CA** at e.g. `/data/apps/client-root-ca.pem` with `verifyPeer: true`
 
-Copy CA example:
+Copy client Root CA example (reader side):
 
 ```text
-/data/apps/tcp-ca.pem
+/data/apps/client-root-ca.pem
 ```
-
 ### 2) Confirm installed cert name (if using Method 2 / installed cert)
 
 ```text
@@ -131,20 +131,19 @@ Present a tag → events should appear on the TLS client.
 
 ```text
 1. Nonsecure TCP works
-2. Put CA at /data/apps/tcp-ca.pem
+2. Server cert on reader; if verifyPeer: put CLIENT Root CA on reader
 3. Know server cert name (Server or installed name)
-4. PUT config/02_data_tcpip_server_secure.json
-5. Connect TLS client (trust CA)
+4. PUT secure cloudConfig
+5. Connect TLS client (PC trusts reader; client may present its cert)
 6. PUT /cloud/start → present tag
 ```
-
 ---
 
 ## Troubleshooting
 
 | Problem | Check |
 |---|---|
-| Handshake fails | CA path, server cert name/type, `verifyPeer`, PC trusts reader cert |
+| Handshake fails | Client Root CA on reader (if `verifyPeer`), server cert name/type, PC trusts reader cert |
 | Connection refused | cloudConfig applied, port correct, only one tcpip-server |
 | Works nonsecure, fails secure | Client still using plain TCP — must use TLS |
 | Wrong cert | `GET /cloud/certificates` name/type must match JSON exactly |
@@ -155,14 +154,13 @@ Present a tag → events should appear on the TLS client.
 
 ```text
 Nonsecure TCP OK: yes / no
-CA on reader path: /data/apps/____________________
+Client Root CA on reader (if verifyPeer): /data/apps/____________________
 installedCertificateName: ____________________
 installedCertificateType: server / client / app
 PUT secure cloudConfig OK: yes / no
 TLS client connected: yes / no
 Tag events over TLS: yes / no
 ```
-
 ---
 
 ## Related

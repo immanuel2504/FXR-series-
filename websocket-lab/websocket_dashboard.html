@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>FXR WebSocket tag events</title>
+<style>
+  :root {
+    --bg: #0f1115; --panel: #171a21; --line: #262b36;
+    --text: #e6e9ef; --muted: #8b93a5; --accent: #4ade80; --warn: #f87171; --wait: #fbbf24;
+    --key: #7dd3fc; --str: #a5e6a5; --num: #fbbf24; --bool: #c4b5fd;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font: 15px/1.5 "Segoe UI", system-ui, sans-serif;
+  }
+  header {
+    display: flex; align-items: center; justify-content: space-between;
+    gap: 16px; padding: 18px 28px; border-bottom: 1px solid var(--line);
+  }
+  h1 { margin: 0; font-size: 18px; font-weight: 600; letter-spacing: .2px; }
+  .pill {
+    display: inline-flex; align-items: center; gap: 8px;
+    padding: 6px 14px; border-radius: 999px; font-size: 13px;
+    background: var(--panel); border: 1px solid var(--line); color: var(--muted);
+  }
+  .pill::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--warn); }
+  .pill.online { color: var(--accent); }
+  .pill.online::before { background: var(--accent); box-shadow: 0 0 8px var(--accent); }
+  .pill.busy { color: var(--wait); }
+  .pill.busy::before { background: var(--wait); }
+
+  .conn { display: flex; gap: 12px; align-items: flex-end; flex-wrap: wrap; padding: 18px 28px; }
+  .field { display: flex; flex-direction: column; gap: 5px; }
+  .field label { font-size: 12px; text-transform: uppercase; letter-spacing: .8px; color: var(--muted); }
+  input, select {
+    font: inherit; padding: 9px 12px; border-radius: 8px;
+    background: #0b0e13; color: var(--text); border: 1px solid var(--line);
+  }
+  #host { min-width: 200px; }
+  #path { width: 110px; }
+  button {
+    font: inherit; padding: 9px 18px; border-radius: 8px; cursor: pointer;
+    background: var(--panel); color: var(--text); border: 1px solid var(--line);
+  }
+  button:hover:not(:disabled) { border-color: var(--muted); }
+  button:disabled { opacity: .45; cursor: not-allowed; }
+  button.primary { border-color: var(--accent); color: var(--accent); }
+  button.on { border-color: var(--wait); color: var(--wait); }
+
+  .bar { display: flex; align-items: center; gap: 22px; padding: 0 28px 14px; flex-wrap: wrap; }
+  .stat span { display: block; font-size: 26px; font-weight: 600; line-height: 1.1; }
+  .stat label { font-size: 12px; text-transform: uppercase; letter-spacing: .8px; color: var(--muted); }
+  .url { color: var(--muted); font: 13px Consolas, "Courier New", monospace; }
+  #msg { padding: 0 28px 12px; color: var(--muted); font-size: 13px; min-height: 20px; }
+
+  #feed { padding: 0 28px 40px; }
+  .ev { border: 1px solid var(--line); border-radius: 10px; margin-bottom: 12px; overflow: hidden; }
+  .ev-head {
+    display: flex; gap: 14px; padding: 7px 14px; background: var(--panel);
+    font-size: 12px; color: var(--muted); font-variant-numeric: tabular-nums;
+  }
+  .ev-head .bad { color: var(--warn); }
+  .ev.note .ev-head { color: var(--wait); }
+  pre {
+    margin: 0; padding: 14px; overflow-x: auto;
+    font: 13px/1.55 Consolas, "Courier New", monospace; white-space: pre-wrap; word-break: break-word;
+  }
+  .key { color: var(--key); } .str { color: var(--str); }
+  .num { color: var(--num); } .bool { color: var(--bool); } .nul { color: var(--muted); }
+  #empty { color: var(--muted); padding: 40px 28px; }
+  .hint { padding: 0 28px 28px; color: var(--muted); font-size: 13px; line-height: 1.7; }
+  .hint code { background: var(--panel); padding: 1px 6px; border-radius: 4px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>FXR WebSocket tag events</h1>
+  <div id="status" class="pill">Disconnected</div>
+</header>
+
+<div class="conn">
+  <div class="field">
+    <label for="host">Reader IP</label>
+    <input id="host" placeholder="192.168.1.40" autocomplete="off" />
+  </div>
+  <div class="field">
+    <label for="scheme">Scheme</label>
+    <select id="scheme">
+      <option value="wss" selected>wss (443)</option>
+      <option value="ws">ws (80)</option>
+    </select>
+  </div>
+  <div class="field">
+    <label for="path">Path</label>
+    <input id="path" value="/ws" autocomplete="off" />
+  </div>
+  <button id="connect" class="primary" type="button">Connect</button>
+  <button id="disconnect" type="button" disabled>Disconnect</button>
+  <button id="pause" type="button">Pause</button>
+  <button id="clear" type="button">Clear</button>
+</div>
+
+<div class="bar">
+  <div class="stat"><span id="total">0</span><label>Events received</label></div>
+  <div class="url" id="url">wss://&lt;READER_IP&gt;/ws</div>
+</div>
+
+<div id="msg"></div>
+<div id="feed"></div>
+<p id="empty">Not connected. Enter the reader IP and press Connect.</p>
+
+<p class="hint">
+  1) Apply <code>config/01_data_websocket.json</code> with <code>PUT /cloud/cloudConfig</code><br />
+  2) For <code>wss</code>, open <code>https://READER_IP/</code> once in this browser and accept the certificate warning<br />
+  3) Connect here, then <code>PUT /cloud/start</code> and present a tag<br />
+  4) Plain (no TLS in browser): scheme <code>ws</code> · Secure browser link: scheme <code>wss</code>
+</p>
+
+<script>
+const MAX_SHOWN = 200;
+const feed = document.getElementById('feed');
+const el = {
+  host: document.getElementById('host'),
+  scheme: document.getElementById('scheme'),
+  path: document.getElementById('path'),
+  connect: document.getElementById('connect'),
+  disconnect: document.getElementById('disconnect'),
+  pause: document.getElementById('pause'),
+  clear: document.getElementById('clear'),
+  status: document.getElementById('status'),
+  total: document.getElementById('total'),
+  url: document.getElementById('url'),
+  msg: document.getElementById('msg'),
+  empty: document.getElementById('empty'),
+};
+
+let socket = null;
+let paused = false;
+let count = 0;
+
+const esc = s => s.replace(/[&<>]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' }[c]));
+
+function highlight(text) {
+  return esc(text).replace(
+    /("(?:\\u[\da-fA-F]{4}|\\[^u]|[^\\"])*"\s*:?|\btrue\b|\bfalse\b|\bnull\b|-?\d+(?:\.\d+)?(?:[eE][+-]?\d+)?)/g,
+    m => {
+      let cls = 'num';
+      if (m[0] === '"') cls = m.trim().endsWith(':') ? 'key' : 'str';
+      else if (m === 'null') cls = 'nul';
+      else if (m === 'true' || m === 'false') cls = 'bool';
+      return '<span class="' + cls + '">' + m + '</span>';
+    }
+  );
+}
+
+function buildUrl() {
+  const host = el.host.value.trim();
+  let path = el.path.value.trim() || '/ws';
+  if (!path.startsWith('/')) path = '/' + path;
+  return el.scheme.value + '://' + (host || '<READER_IP>') + path;
+}
+
+function refreshUrl() { el.url.textContent = buildUrl(); }
+
+function setStatus(state, text) {
+  el.status.textContent = text;
+  el.status.classList.toggle('online', state === 'ok');
+  el.status.classList.toggle('busy', state === 'wait');
+}
+
+function card(inner, headExtra, isNote) {
+  const div = document.createElement('div');
+  div.className = 'ev' + (isNote ? ' note' : '');
+  const time = new Date().toLocaleTimeString();
+  div.innerHTML = '<div class="ev-head"><span>#' + count + '</span><span>' + time + '</span>' +
+                  (headExtra || '') + '</div><pre>' + inner + '</pre>';
+  return div;
+}
+
+function show(node) {
+  el.empty.style.display = 'none';
+  feed.prepend(node);
+  while (feed.childElementCount > MAX_SHOWN) feed.lastElementChild.remove();
+}
+
+function note(text) {
+  el.msg.textContent = text;
+}
+
+function addMessage(raw) {
+  count += 1;
+  el.total.textContent = String(count);
+  if (paused) return;
+  let body, flag = '';
+  try {
+    body = highlight(JSON.stringify(JSON.parse(raw), null, 2));
+  } catch {
+    body = esc(raw);
+    flag = '<span class="bad">not JSON</span>';
+  }
+  show(card(body, flag, false));
+}
+
+function connect() {
+  const host = el.host.value.trim();
+  if (!host) { note('Enter the reader IP first.'); el.host.focus(); return; }
+  if (socket) { socket.close(); socket = null; }
+
+  const url = buildUrl();
+  localStorage.setItem('fxr_ws_host', host);
+  localStorage.setItem('fxr_ws_scheme', el.scheme.value);
+  setStatus('wait', 'Connecting...');
+  note('Connecting to ' + url);
+
+  try {
+    socket = new WebSocket(url);
+  } catch (err) {
+    setStatus('bad', 'Failed');
+    note('Could not create socket: ' + err);
+    return;
+  }
+
+  socket.onopen = () => {
+    setStatus('ok', 'Connected');
+    note('Connected to ' + url + ' - now PUT /cloud/start and present a tag.');
+    el.connect.disabled = true;
+    el.disconnect.disabled = false;
+    el.host.disabled = el.scheme.disabled = el.path.disabled = true;
+    el.empty.style.display = feed.childElementCount ? 'none' : 'block';
+    el.empty.textContent = 'Connected. Waiting for tag events...';
+  };
+
+  socket.onmessage = ev => {
+    if (typeof ev.data === 'string') addMessage(ev.data);
+    else ev.data.text().then(addMessage);
+  };
+
+  socket.onerror = () => {
+    setStatus('bad', 'Error');
+    note('WebSocket error. Check the IP, try scheme ws, confirm WEBSOCKET is applied, ' +
+         'and for wss accept the certificate at https://' + el.host.value.trim() + '/ first.');
+  };
+
+  socket.onclose = ev => {
+    setStatus('bad', 'Disconnected');
+    note('Closed. code=' + ev.code + (ev.reason ? ' reason=' + ev.reason : ''));
+    el.connect.disabled = false;
+    el.disconnect.disabled = true;
+    el.host.disabled = el.scheme.disabled = el.path.disabled = false;
+    socket = null;
+  };
+}
+
+el.connect.onclick = connect;
+el.disconnect.onclick = () => { if (socket) socket.close(); };
+el.pause.onclick = () => {
+  paused = !paused;
+  el.pause.textContent = paused ? 'Resume' : 'Pause';
+  el.pause.classList.toggle('on', paused);
+  note(paused ? 'Paused. Events still counted but not shown.' : '');
+};
+el.clear.onclick = () => {
+  feed.innerHTML = '';
+  count = 0;
+  el.total.textContent = '0';
+  el.empty.style.display = 'block';
+};
+
+['input', 'change'].forEach(e => {
+  el.host.addEventListener(e, refreshUrl);
+  el.scheme.addEventListener(e, refreshUrl);
+  el.path.addEventListener(e, refreshUrl);
+});
+el.host.addEventListener('keydown', e => { if (e.key === 'Enter') connect(); });
+
+el.host.value = localStorage.getItem('fxr_ws_host') || '';
+el.scheme.value = localStorage.getItem('fxr_ws_scheme') || 'wss';
+refreshUrl();
+</script>
+</body>
+</html>
