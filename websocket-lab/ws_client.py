@@ -2,17 +2,11 @@
 """
 WebSocket client for testing FXR90 data.event type = WEBSOCKET.
 
-Zebra IoT Connector pattern:
-  Reader acts as WebSocket server.
-  Client connects to:  wss://<READER_IP>/ws   (HTTPS/443)
-                   or:  ws://<READER_IP>/ws    (HTTP/80)
+Prefer the explicit lab scripts:
+  ws_client_verify_peer_false.py  -> config/01_data_websocket.json
+  ws_client_verify_peer_true.py   -> config/02_data_websocket_verify_peer.json
 
-Flow:
-  1. PUT config/01_data_websocket.json  ->  PUT /cloud/cloudConfig
-  2. pip install -r requirements.txt
-  3. Run this script
-  4. PUT /cloud/start
-  5. Present a tag — events print here
+This file is the same as verify_peer_false (no client certificate).
 
 Example:
   py -3 ws_client.py --host 192.168.1.40
