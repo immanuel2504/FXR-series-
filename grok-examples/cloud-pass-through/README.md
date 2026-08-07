@@ -6,12 +6,23 @@ _Source priority: Grok audit workbook_
 
 2 example(s) exported from the spec, 2 proposed (Grok gaps).
 
+
+## Method folders
+
+Examples are split by HTTP method:
+
+```
+cloud-pass-through/
+  GET/     # GET request/response examples
+  PUT/     # PUT request/response examples
+  DELETE/  # when present
+```
 | File | Method | Direction | Example name | Origin | Valid | Summary |
 |---|---|---|---|---|---|---|
-| `PUT.request.set_passthru.json` | PUT | request | `set_passthru` | in-spec | yes |  |
-| `PUT.request.status.json` | PUT | request | `status` | in-spec | yes |  |
-| `PUT.request.set_passthru_version.PROPOSED.json` | PUT | request | `set_passthru_version` | proposed | yes | Extra RC payload (Grok Nice Multi Already OK polish) |
-| `PUT.response.200.rc_status.PROPOSED.json` | PUT | response 200 | `rc_status` | proposed | yes | Raw RC reply |
+| `PUT/request.set_passthru.json` | PUT | request | `set_passthru` | in-spec | yes |  |
+| `PUT/request.status.json` | PUT | request | `status` | in-spec | yes |  |
+| `PUT/request.set_passthru_version.PROPOSED.json` | PUT | request | `set_passthru_version` | proposed | yes | Extra RC payload (Grok Nice Multi Already OK polish) |
+| `PUT/response.200.rc_status.PROPOSED.json` | PUT | response 200 | `rc_status` | proposed | yes | Raw RC reply |
 
 ## Trying these against a reader
 
@@ -22,7 +33,7 @@ TOKEN=$(curl -sk -u admin:PASSWORD https://$READER/cloud/localRestLogin | jq -r 
 curl -sk -X PUT "https://$READER/cloud/pass-through" \
   -H "Authorization: Bearer $TOKEN" \
   -H "Content-Type: application/json" \
-  -d @PUT.request.set_passthru.json
+  -d @PUT/request.set_passthru.json
 
 ```
 

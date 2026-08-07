@@ -7,11 +7,22 @@ _Source priority: Grok audit workbook_
 
 2 example(s) exported from the spec, 1 proposed (Grok gaps).
 
+
+## Method folders
+
+Examples are split by HTTP method:
+
+```
+cloud-cablelosscompensation/
+  GET/     # GET request/response examples
+  PUT/     # PUT request/response examples
+  DELETE/  # when present
+```
 | File | Method | Direction | Example name | Origin | Valid | Summary |
 |---|---|---|---|---|---|---|
-| `GET.response.200.inline.json` | GET | response 200 | `inline` | in-spec | yes |  |
-| `PUT.request.set_cableLossCompensation.json` | PUT | request | `set_cableLossCompensation` | in-spec | yes |  |
-| `PUT.request.set_cableLoss_single_port.PROPOSED.json` | PUT | request | `set_cableLoss_single_port` | proposed | yes | One port only (Grok Nice-to-Have) |
+| `GET/response.200.inline.json` | GET | response 200 | `inline` | in-spec | yes |  |
+| `PUT/request.set_cableLossCompensation.json` | PUT | request | `set_cableLossCompensation` | in-spec | yes |  |
+| `PUT/request.set_cableLoss_single_port.PROPOSED.json` | PUT | request | `set_cableLoss_single_port` | proposed | yes | One port only (Grok Nice-to-Have) |
 
 ## Trying these against a reader
 
@@ -25,7 +36,7 @@ curl -sk -X GET "https://$READER/cloud/cableLossCompensation" \
 curl -sk -X PUT "https://$READER/cloud/cableLossCompensation" \
   -H "Authorization: Bearer $TOKEN" \
   -H "Content-Type: application/json" \
-  -d @PUT.request.set_cableLossCompensation.json
+  -d @PUT/request.set_cableLossCompensation.json
 
 ```
 

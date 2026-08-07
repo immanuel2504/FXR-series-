@@ -1,6 +1,6 @@
 [
   {
-    "file": "PUT.request.set_revertbackOS.json",
+    "file": "PUT/request.set_revertbackOS.json",
     "method": "PUT",
     "direction": "request",
     "example_name": "set_revertbackOS",

@@ -1,6 +1,6 @@
 [
   {
-    "file": "GET.response.200.get_CACertificates.json",
+    "file": "GET/response.200.get_CACertificates.json",
     "method": "GET",
     "direction": "response 200",
     "example_name": "get_CACertificates",

@@ -4,12 +4,23 @@
 
 1 example(s) exported from the spec, 3 proposed.
 
+
+## Method folders
+
+Examples are split by HTTP method:
+
+```
+cloud-os/
+  GET/     # GET request/response examples
+  PUT/     # PUT request/response examples
+  DELETE/  # when present
+```
 | File | Method | Direction | Example name | Origin | Valid | Summary |
 |---|---|---|---|---|---|---|
-| `PUT.request.set_os.json` | PUT | request | `set_os` | in-spec | yes |  |
-| `PUT.request.set_os_basic_auth.PROPOSED.json` | PUT | request | `set_os_basic_auth` | proposed | yes | HTTPS download behind BASIC auth |
-| `PUT.request.set_os_scp.PROPOSED.json` | PUT | request | `set_os_scp` | proposed | yes | SCP transfer from a staging host |
-| `PUT.request.set_os_https_pinned_ca.PROPOSED.json` | PUT | request | `set_os_https_pinned_ca` | proposed | yes | HTTPS with peer verification against an installed CA, plus retry |
+| `PUT/request.set_os.json` | PUT | request | `set_os` | in-spec | yes |  |
+| `PUT/request.set_os_basic_auth.PROPOSED.json` | PUT | request | `set_os_basic_auth` | proposed | yes | HTTPS download behind BASIC auth |
+| `PUT/request.set_os_scp.PROPOSED.json` | PUT | request | `set_os_scp` | proposed | yes | SCP transfer from a staging host |
+| `PUT/request.set_os_https_pinned_ca.PROPOSED.json` | PUT | request | `set_os_https_pinned_ca` | proposed | yes | HTTPS with peer verification against an installed CA, plus retry |
 
 ## Trying these against a reader
 
@@ -20,7 +31,7 @@ TOKEN=$(curl -sk -u admin:PASSWORD https://$READER/cloud/localRestLogin | jq -r 
 curl -sk -X PUT "https://$READER/cloud/os" \
   -H "Authorization: Bearer $TOKEN" \
   -H "Content-Type: application/json" \
-  -d @PUT.request.set_os.json
+  -d @PUT/request.set_os.json
 
 ```
 

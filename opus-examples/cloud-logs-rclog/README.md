@@ -4,9 +4,20 @@
 
 0 example(s) exported from the spec, 1 proposed.
 
+
+## Method folders
+
+Examples are split by HTTP method:
+
+```
+cloud-logs-rclog/
+  GET/     # GET request/response examples
+  PUT/     # PUT request/response examples
+  DELETE/  # when present
+```
 | File | Method | Direction | Example name | Origin | Valid | Summary |
 |---|---|---|---|---|---|---|
-| `GET.response.200.download.PROPOSED.json` | GET | response 200 | `download` | proposed | yes | Base64 radio-control info log |
+| `GET/response.200.download.PROPOSED.json` | GET | response 200 | `download` | proposed | yes | Base64 radio-control info log |
 
 ## Trying these against a reader
 

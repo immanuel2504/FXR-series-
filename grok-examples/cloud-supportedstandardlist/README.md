@@ -6,9 +6,20 @@ _Source priority: Grok audit workbook_
 
 1 example(s) exported from the spec, 1 proposed (Grok gaps).
 
+
+## Method folders
+
+Examples are split by HTTP method:
+
+```
+cloud-supportedstandardlist/
+  GET/     # GET request/response examples
+  PUT/     # PUT request/response examples
+  DELETE/  # when present
+```
 | File | Method | Direction | Example name | Origin | Valid | Summary |
 |---|---|---|---|---|---|---|
-| `GET.response.200.inline.json` | GET | response 200 | `inline` | in-spec | yes |  |
+| `GET/response.200.inline.json` | GET | response 200 | `inline` | in-spec | yes |  |
 | `parameters.PROPOSED.json` | - | parameters | `-` | proposed | yes | Suggested path/query parameter examples |
 
 ## Trying these against a reader

@@ -1,6 +1,6 @@
 [
   {
-    "file": "PUT.request.set_autostartUserapp.json",
+    "file": "PUT/request.set_autostartUserapp.json",
     "method": "PUT",
     "direction": "request",
     "example_name": "set_autostartUserapp",
@@ -10,7 +10,7 @@
     "errors": []
   },
   {
-    "file": "PUT.request.set_autostartUserapp-false.json",
+    "file": "PUT/request.set_autostartUserapp-false.json",
     "method": "PUT",
     "direction": "request",
     "example_name": "set_autostartUserapp-false",

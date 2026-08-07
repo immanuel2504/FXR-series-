@@ -1,6 +1,6 @@
 [
   {
-    "file": "PUT.request.set_os.json",
+    "file": "PUT/request.set_os.json",
     "method": "PUT",
     "direction": "request",
     "example_name": "set_os",
@@ -10,7 +10,7 @@
     "errors": []
   },
   {
-    "file": "PUT.request.set_os_basic_auth.PROPOSED.json",
+    "file": "PUT/request.set_os_basic_auth.PROPOSED.json",
     "method": "PUT",
     "direction": "request",
     "example_name": "set_os_basic_auth",
@@ -20,7 +20,7 @@
     "errors": []
   },
   {
-    "file": "PUT.request.set_os_scp.PROPOSED.json",
+    "file": "PUT/request.set_os_scp.PROPOSED.json",
     "method": "PUT",
     "direction": "request",
     "example_name": "set_os_scp",
@@ -30,7 +30,7 @@
     "errors": []
   },
   {
-    "file": "PUT.request.set_os_https_pinned_ca.PROPOSED.json",
+    "file": "PUT/request.set_os_https_pinned_ca.PROPOSED.json",
     "method": "PUT",
     "direction": "request",
     "example_name": "set_os_https_pinned_ca",

@@ -6,10 +6,21 @@ _Source priority: Grok audit workbook_
 
 2 example(s) exported from the spec, 0 proposed (Grok gaps).
 
+
+## Method folders
+
+Examples are split by HTTP method:
+
+```
+cloud-updatepassword/
+  GET/     # GET request/response examples
+  PUT/     # PUT request/response examples
+  DELETE/  # when present
+```
 | File | Method | Direction | Example name | Origin | Valid | Summary |
 |---|---|---|---|---|---|---|
-| `PUT.request.set_password.json` | PUT | request | `set_password` | in-spec | yes |  |
-| `PUT.request.set_password_rfidadm.json` | PUT | request | `set_password_rfidadm` | in-spec | yes |  |
+| `PUT/request.set_password.json` | PUT | request | `set_password` | in-spec | yes |  |
+| `PUT/request.set_password_rfidadm.json` | PUT | request | `set_password_rfidadm` | in-spec | yes |  |
 
 ## Trying these against a reader
 
@@ -20,7 +31,7 @@ TOKEN=$(curl -sk -u admin:PASSWORD https://$READER/cloud/localRestLogin | jq -r 
 curl -sk -X PUT "https://$READER/cloud/updatePassword" \
   -H "Authorization: Bearer $TOKEN" \
   -H "Content-Type: application/json" \
-  -d @PUT.request.set_password.json
+  -d @PUT/request.set_password.json
 
 ```
 

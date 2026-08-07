@@ -4,10 +4,21 @@
 
 0 example(s) exported from the spec, 2 proposed.
 
+
+## Method folders
+
+Examples are split by HTTP method:
+
+```
+cloud-readerlocation/
+  GET/     # GET request/response examples
+  PUT/     # PUT request/response examples
+  DELETE/  # when present
+```
 | File | Method | Direction | Example name | Origin | Valid | Summary |
 |---|---|---|---|---|---|---|
-| `GET.response.200.fix_acquired.PROPOSED.json` | GET | response 200 | `fix_acquired` | proposed | yes | GPS fix available - latitude and longitude are strings |
-| `GET.response.200.no_fix.PROPOSED.json` | GET | response 200 | `no_fix` | proposed | yes | No satellites locked yet |
+| `GET/response.200.fix_acquired.PROPOSED.json` | GET | response 200 | `fix_acquired` | proposed | yes | GPS fix available - latitude and longitude are strings |
+| `GET/response.200.no_fix.PROPOSED.json` | GET | response 200 | `no_fix` | proposed | yes | No satellites locked yet |
 
 ## Trying these against a reader
 

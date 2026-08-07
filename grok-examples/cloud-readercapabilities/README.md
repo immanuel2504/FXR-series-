@@ -6,9 +6,20 @@ _Source priority: Grok audit workbook_
 
 1 example(s) exported from the spec, 0 proposed (Grok gaps).
 
+
+## Method folders
+
+Examples are split by HTTP method:
+
+```
+cloud-readercapabilities/
+  GET/     # GET request/response examples
+  PUT/     # PUT request/response examples
+  DELETE/  # when present
+```
 | File | Method | Direction | Example name | Origin | Valid | Summary |
 |---|---|---|---|---|---|---|
-| `GET.response.200.inline.json` | GET | response 200 | `inline` | in-spec | yes |  |
+| `GET/response.200.inline.json` | GET | response 200 | `inline` | in-spec | yes |  |
 
 ## Trying these against a reader
 

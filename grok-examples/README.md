@@ -11,18 +11,21 @@ Priorities come from `docs-examples-audit/FXR90-REST-API-Examples-Audit-Grok.xls
 
 ## Layout
 
-Same grammar as `opus-examples/`:
+One folder per endpoint path. Inside each endpoint, **GET and PUT are separate subfolders**:
 
 ```
 grok-examples/
-  cloud-mode/
+  cloud-app-led/
     README.md
     _manifest.json
-    PUT.request.set_mode.json                 # in-spec
-    PUT.request.set_mode_PORTAL.PROPOSED.json  # Grok gap
+    GET/
+      response.200.default_state.PROPOSED.json
+    PUT/
+      request.set_appled.json
+      request.set_appled_off.PROPOSED.json
 ```
 
-`METHOD.direction[.code].example_name[.PROPOSED].json`
+Filename grammar inside a method folder: `direction[.code].example_name[.PROPOSED].json`.
 
 ## How this differs from opus-examples
 

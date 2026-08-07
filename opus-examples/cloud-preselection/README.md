@@ -5,13 +5,24 @@
 
 1 example(s) exported from the spec, 4 proposed.
 
+
+## Method folders
+
+Examples are split by HTTP method:
+
+```
+cloud-preselection/
+  GET/     # GET request/response examples
+  PUT/     # PUT request/response examples
+  DELETE/  # when present
+```
 | File | Method | Direction | Example name | Origin | Valid | Summary |
 |---|---|---|---|---|---|---|
-| `GET.response.200.enabled.PROPOSED.json` | GET | response 200 | `enabled` | proposed | yes | rxSawFilter active |
-| `GET.response.200.disabled.PROPOSED.json` | GET | response 200 | `disabled` | proposed | yes | rxSawFilter bypassed |
-| `PUT.request.set_preSelection.json` | PUT | request | `set_preSelection` | in-spec | yes |  |
-| `PUT.request.enable_preSelection.PROPOSED.json` | PUT | request | `enable_preSelection` | proposed | yes | Enable rxSawFilter |
-| `PUT.request.disable_preSelection.PROPOSED.json` | PUT | request | `disable_preSelection` | proposed | yes | Disable rxSawFilter |
+| `GET/response.200.enabled.PROPOSED.json` | GET | response 200 | `enabled` | proposed | yes | rxSawFilter active |
+| `GET/response.200.disabled.PROPOSED.json` | GET | response 200 | `disabled` | proposed | yes | rxSawFilter bypassed |
+| `PUT/request.set_preSelection.json` | PUT | request | `set_preSelection` | in-spec | yes |  |
+| `PUT/request.enable_preSelection.PROPOSED.json` | PUT | request | `enable_preSelection` | proposed | yes | Enable rxSawFilter |
+| `PUT/request.disable_preSelection.PROPOSED.json` | PUT | request | `disable_preSelection` | proposed | yes | Disable rxSawFilter |
 
 ## Trying these against a reader
 
@@ -25,7 +36,7 @@ curl -sk -X GET "https://$READER/cloud/preSelection" \
 curl -sk -X PUT "https://$READER/cloud/preSelection" \
   -H "Authorization: Bearer $TOKEN" \
   -H "Content-Type: application/json" \
-  -d @PUT.request.set_preSelection.json
+  -d @PUT/request.set_preSelection.json
 
 ```
 

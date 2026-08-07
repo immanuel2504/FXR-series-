@@ -9,21 +9,21 @@ Generated 2026-08-07 from `FXR90-rest-api.yaml`.
 
 ## Layout
 
-One folder per endpoint path. Both methods on a path share a folder, so filenames carry
-the method:
+One folder per endpoint path. Inside each endpoint, **GET and PUT are separate subfolders**:
 
 ```
 opus-examples/
-  cloud-mode/
-    README.md                                  what is here and what to fix
-    _manifest.json                             machine-readable index
-    GET.response.200.inline.json               exported from the spec
-    PUT.request.set_mode.json                  exported from the spec
-    PUT.request.set_mode_PORTAL.PROPOSED.json  new - paste into the YAML
+  cloud-app-led/
+    README.md
+    _manifest.json
+    GET/
+      response.200.default_state.PROPOSED.json
+    PUT/
+      request.set_appled.json
+      request.set_appled_off.PROPOSED.json
 ```
 
-Filename grammar: `METHOD.direction[.code].example_name[.PROPOSED].json`.
-Files ending in `.PROPOSED.json` are new; everything else is already in the document.
+Filename grammar inside a method folder: `direction[.code].example_name[.PROPOSED].json`.
 
 ## Workflow
 

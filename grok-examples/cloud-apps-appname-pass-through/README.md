@@ -6,12 +6,23 @@ _Source priority: Grok audit workbook_
 
 1 example(s) exported from the spec, 4 proposed (Grok gaps).
 
+
+## Method folders
+
+Examples are split by HTTP method:
+
+```
+cloud-apps-appname-pass-through/
+  GET/     # GET request/response examples
+  PUT/     # PUT request/response examples
+  DELETE/  # when present
+```
 | File | Method | Direction | Example name | Origin | Valid | Summary |
 |---|---|---|---|---|---|---|
-| `PUT.request.set_reqToUserapp.json` | PUT | request | `set_reqToUserapp` | in-spec | yes |  |
-| `PUT.request.set_reqToUserapp_command.PROPOSED.json` | PUT | request | `set_reqToUserapp_command` | proposed | yes | Command message variant (Grok Medium #12) |
-| `PUT.request.set_reqToUserapp_reload.PROPOSED.json` | PUT | request | `set_reqToUserapp_reload` | proposed | yes | Alternate userapp payload |
-| `PUT.response.200.app_reply.PROPOSED.json` | PUT | response 200 | `app_reply` | proposed | yes | App-defined response shape |
+| `PUT/request.set_reqToUserapp.json` | PUT | request | `set_reqToUserapp` | in-spec | yes |  |
+| `PUT/request.set_reqToUserapp_command.PROPOSED.json` | PUT | request | `set_reqToUserapp_command` | proposed | yes | Command message variant (Grok Medium #12) |
+| `PUT/request.set_reqToUserapp_reload.PROPOSED.json` | PUT | request | `set_reqToUserapp_reload` | proposed | yes | Alternate userapp payload |
+| `PUT/response.200.app_reply.PROPOSED.json` | PUT | response 200 | `app_reply` | proposed | yes | App-defined response shape |
 | `parameters.PROPOSED.json` | - | parameters | `-` | proposed | yes | Suggested path/query parameter examples |
 
 ## Trying these against a reader
@@ -23,7 +34,7 @@ TOKEN=$(curl -sk -u admin:PASSWORD https://$READER/cloud/localRestLogin | jq -r 
 curl -sk -X PUT "https://$READER/cloud/apps/mylogger/pass-through" \
   -H "Authorization: Bearer $TOKEN" \
   -H "Content-Type: application/json" \
-  -d @PUT.request.set_reqToUserapp.json
+  -d @PUT/request.set_reqToUserapp.json
 
 ```
 

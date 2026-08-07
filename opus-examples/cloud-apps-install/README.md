@@ -4,11 +4,22 @@
 
 1 example(s) exported from the spec, 2 proposed.
 
+
+## Method folders
+
+Examples are split by HTTP method:
+
+```
+cloud-apps-install/
+  GET/     # GET request/response examples
+  PUT/     # PUT request/response examples
+  DELETE/  # when present
+```
 | File | Method | Direction | Example name | Origin | Valid | Summary |
 |---|---|---|---|---|---|---|
-| `PUT.request.set_installUserapp.json` | PUT | request | `set_installUserapp` | in-spec | yes |  |
-| `PUT.request.set_installUserapp_no_auth.PROPOSED.json` | PUT | request | `set_installUserapp_no_auth` | proposed | yes | Open HTTPS host, no credentials |
-| `PUT.request.set_installUserapp_pinned_ca.PROPOSED.json` | PUT | request | `set_installUserapp_pinned_ca` | proposed | yes | HTTPS with TLS peer verification and retry |
+| `PUT/request.set_installUserapp.json` | PUT | request | `set_installUserapp` | in-spec | yes |  |
+| `PUT/request.set_installUserapp_no_auth.PROPOSED.json` | PUT | request | `set_installUserapp_no_auth` | proposed | yes | Open HTTPS host, no credentials |
+| `PUT/request.set_installUserapp_pinned_ca.PROPOSED.json` | PUT | request | `set_installUserapp_pinned_ca` | proposed | yes | HTTPS with TLS peer verification and retry |
 
 ## Trying these against a reader
 
@@ -19,7 +30,7 @@ TOKEN=$(curl -sk -u admin:PASSWORD https://$READER/cloud/localRestLogin | jq -r 
 curl -sk -X PUT "https://$READER/cloud/apps/install" \
   -H "Authorization: Bearer $TOKEN" \
   -H "Content-Type: application/json" \
-  -d @PUT.request.set_installUserapp.json
+  -d @PUT/request.set_installUserapp.json
 
 ```
 

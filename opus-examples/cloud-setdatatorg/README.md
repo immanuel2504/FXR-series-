@@ -6,9 +6,20 @@
 
 > **Note.** The empty `{}` request example is correct: SetDataToRGRequest defines no properties. Keep it and document that the body is intentionally empty.
 
+
+## Method folders
+
+Examples are split by HTTP method:
+
+```
+cloud-setdatatorg/
+  GET/     # GET request/response examples
+  PUT/     # PUT request/response examples
+  DELETE/  # when present
+```
 | File | Method | Direction | Example name | Origin | Valid | Summary |
 |---|---|---|---|---|---|---|
-| `PUT.request.set_dataToRG.json` | PUT | request | `set_dataToRG` | in-spec | yes |  |
+| `PUT/request.set_dataToRG.json` | PUT | request | `set_dataToRG` | in-spec | yes |  |
 
 ## Trying these against a reader
 
@@ -19,7 +30,7 @@ TOKEN=$(curl -sk -u admin:PASSWORD https://$READER/cloud/localRestLogin | jq -r 
 curl -sk -X PUT "https://$READER/cloud/setdataToRG" \
   -H "Authorization: Bearer $TOKEN" \
   -H "Content-Type: application/json" \
-  -d @PUT.request.set_dataToRG.json
+  -d @PUT/request.set_dataToRG.json
 
 ```
 

@@ -1,6 +1,6 @@
 [
   {
-    "file": "GET.request.default_configured_only.json",
+    "file": "GET/request.default_configured_only.json",
     "method": "GET",
     "direction": "request",
     "example_name": "default_configured_only",
@@ -10,7 +10,7 @@
     "errors": []
   },
   {
-    "file": "GET.request.verbose_full.json",
+    "file": "GET/request.verbose_full.json",
     "method": "GET",
     "direction": "request",
     "example_name": "verbose_full",
@@ -20,7 +20,7 @@
     "errors": []
   },
   {
-    "file": "GET.response.200.inline.json",
+    "file": "GET/response.200.inline.json",
     "method": "GET",
     "direction": "response 200",
     "example_name": "inline",
@@ -30,7 +30,7 @@
     "errors": []
   },
   {
-    "file": "PUT.request.set_mode.json",
+    "file": "PUT/request.set_mode.json",
     "method": "PUT",
     "direction": "request",
     "example_name": "set_mode",
@@ -40,7 +40,7 @@
     "errors": []
   },
   {
-    "file": "PUT.request.set_mode_default_FXR90.json",
+    "file": "PUT/request.set_mode_default_FXR90.json",
     "method": "PUT",
     "direction": "request",
     "example_name": "set_mode_default_FXR90",
@@ -50,7 +50,7 @@
     "errors": []
   },
   {
-    "file": "PUT.request.set_mode_TAG_FOCUS.json",
+    "file": "PUT/request.set_mode_TAG_FOCUS.json",
     "method": "PUT",
     "direction": "request",
     "example_name": "set_mode_TAG_FOCUS",
@@ -60,7 +60,7 @@
     "errors": []
   },
   {
-    "file": "PUT.request.set_mode_INVENTORY.PROPOSED.json",
+    "file": "PUT/request.set_mode_INVENTORY.PROPOSED.json",
     "method": "PUT",
     "direction": "request",
     "example_name": "set_mode_INVENTORY",
@@ -70,7 +70,7 @@
     "errors": []
   },
   {
-    "file": "PUT.request.set_mode_PORTAL.PROPOSED.json",
+    "file": "PUT/request.set_mode_PORTAL.PROPOSED.json",
     "method": "PUT",
     "direction": "request",
     "example_name": "set_mode_PORTAL",
@@ -80,7 +80,7 @@
     "errors": []
   },
   {
-    "file": "PUT.request.set_mode_CONVEYOR.PROPOSED.json",
+    "file": "PUT/request.set_mode_CONVEYOR.PROPOSED.json",
     "method": "PUT",
     "direction": "request",
     "example_name": "set_mode_CONVEYOR",
@@ -90,7 +90,7 @@
     "errors": []
   },
   {
-    "file": "PUT.request.set_mode_SIMPLE_minimal.PROPOSED.json",
+    "file": "PUT/request.set_mode_SIMPLE_minimal.PROPOSED.json",
     "method": "PUT",
     "direction": "request",
     "example_name": "set_mode_SIMPLE_minimal",

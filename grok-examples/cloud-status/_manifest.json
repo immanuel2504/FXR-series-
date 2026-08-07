@@ -1,6 +1,6 @@
 [
   {
-    "file": "GET.response.200.inline.json",
+    "file": "GET/response.200.inline.json",
     "method": "GET",
     "direction": "response 200",
     "example_name": "inline",
@@ -10,7 +10,7 @@
     "errors": []
   },
   {
-    "file": "GET.response.200.running.PROPOSED.json",
+    "file": "GET/response.200.running.PROPOSED.json",
     "method": "GET",
     "direction": "response 200",
     "example_name": "running",

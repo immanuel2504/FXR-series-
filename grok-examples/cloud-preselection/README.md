@@ -9,13 +9,24 @@ _Source priority: Grok audit workbook_
 
 > **Note.** Grok suggested GET `{preSelection: true}`. GET enum is `enabled`/`disabled` (string). PUT uses boolean. Proposed files follow the schema.
 
+
+## Method folders
+
+Examples are split by HTTP method:
+
+```
+cloud-preselection/
+  GET/     # GET request/response examples
+  PUT/     # PUT request/response examples
+  DELETE/  # when present
+```
 | File | Method | Direction | Example name | Origin | Valid | Summary |
 |---|---|---|---|---|---|---|
-| `GET.response.200.enabled.PROPOSED.json` | GET | response 200 | `enabled` | proposed | yes | Grok suggested boolean true; GET schema enum is enabled/disabled |
-| `GET.response.200.disabled.PROPOSED.json` | GET | response 200 | `disabled` | proposed | yes | rxSawFilter bypassed |
-| `PUT.request.set_preSelection.json` | PUT | request | `set_preSelection` | in-spec | yes |  |
-| `PUT.request.enable_preSelection.PROPOSED.json` | PUT | request | `enable_preSelection` | proposed | yes | Enable (Grok Nice-to-Have boolean pair) |
-| `PUT.request.disable_preSelection.PROPOSED.json` | PUT | request | `disable_preSelection` | proposed | yes | Disable |
+| `GET/response.200.enabled.PROPOSED.json` | GET | response 200 | `enabled` | proposed | yes | Grok suggested boolean true; GET schema enum is enabled/disabled |
+| `GET/response.200.disabled.PROPOSED.json` | GET | response 200 | `disabled` | proposed | yes | rxSawFilter bypassed |
+| `PUT/request.set_preSelection.json` | PUT | request | `set_preSelection` | in-spec | yes |  |
+| `PUT/request.enable_preSelection.PROPOSED.json` | PUT | request | `enable_preSelection` | proposed | yes | Enable (Grok Nice-to-Have boolean pair) |
+| `PUT/request.disable_preSelection.PROPOSED.json` | PUT | request | `disable_preSelection` | proposed | yes | Disable |
 
 ## Trying these against a reader
 
@@ -29,7 +40,7 @@ curl -sk -X GET "https://$READER/cloud/preSelection" \
 curl -sk -X PUT "https://$READER/cloud/preSelection" \
   -H "Authorization: Bearer $TOKEN" \
   -H "Content-Type: application/json" \
-  -d @PUT.request.set_preSelection.json
+  -d @PUT/request.set_preSelection.json
 
 ```
 

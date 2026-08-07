@@ -7,10 +7,21 @@ _Source priority: Grok audit workbook_
 
 1 example(s) exported from the spec, 2 proposed (Grok gaps).
 
+
+## Method folders
+
+Examples are split by HTTP method:
+
+```
+cloud-cacertificates-caname/
+  GET/     # GET request/response examples
+  PUT/     # PUT request/response examples
+  DELETE/  # when present
+```
 | File | Method | Direction | Example name | Origin | Valid | Summary |
 |---|---|---|---|---|---|---|
-| `PUT.request.set_InstallCACertificate.json` | PUT | request | `set_InstallCACertificate` | in-spec | yes |  |
-| `PUT.request.set_InstallCACertificate_named.PROPOSED.json` | PUT | request | `set_InstallCACertificate_named` | proposed | yes | MQTT-style body includes name; REST uses path {caname} (Grok Nice-to-Have) |
+| `PUT/request.set_InstallCACertificate.json` | PUT | request | `set_InstallCACertificate` | in-spec | yes |  |
+| `PUT/request.set_InstallCACertificate_named.PROPOSED.json` | PUT | request | `set_InstallCACertificate_named` | proposed | yes | MQTT-style body includes name; REST uses path {caname} (Grok Nice-to-Have) |
 | `parameters.PROPOSED.json` | - | parameters | `-` | proposed | yes | Suggested path/query parameter examples |
 
 ## Trying these against a reader
@@ -22,7 +33,7 @@ TOKEN=$(curl -sk -u admin:PASSWORD https://$READER/cloud/localRestLogin | jq -r 
 curl -sk -X PUT "https://$READER/cloud/caCertificates/AmazonRootCA1" \
   -H "Authorization: Bearer $TOKEN" \
   -H "Content-Type: application/json" \
-  -d @PUT.request.set_InstallCACertificate.json
+  -d @PUT/request.set_InstallCACertificate.json
 
 curl -sk -X DELETE "https://$READER/cloud/caCertificates/AmazonRootCA1" \
   -H "Authorization: Bearer $TOKEN"

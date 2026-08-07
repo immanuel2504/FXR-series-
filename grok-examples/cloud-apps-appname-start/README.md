@@ -6,10 +6,21 @@ _Source priority: Grok audit workbook_
 
 1 example(s) exported from the spec, 2 proposed (Grok gaps).
 
+
+## Method folders
+
+Examples are split by HTTP method:
+
+```
+cloud-apps-appname-start/
+  GET/     # GET request/response examples
+  PUT/     # PUT request/response examples
+  DELETE/  # when present
+```
 | File | Method | Direction | Example name | Origin | Valid | Summary |
 |---|---|---|---|---|---|---|
-| `PUT.request.set_startUserapp.json` | PUT | request | `set_startUserapp` | in-spec | yes |  |
-| `PUT.response.200.success.PROPOSED.json` | PUT | response 200 | `success` | proposed | yes | Empty string on success (Grok Low #15) |
+| `PUT/request.set_startUserapp.json` | PUT | request | `set_startUserapp` | in-spec | yes |  |
+| `PUT/response.200.success.PROPOSED.json` | PUT | response 200 | `success` | proposed | yes | Empty string on success (Grok Low #15) |
 | `parameters.PROPOSED.json` | - | parameters | `-` | proposed | yes | Suggested path/query parameter examples |
 
 ## Trying these against a reader
@@ -21,7 +32,7 @@ TOKEN=$(curl -sk -u admin:PASSWORD https://$READER/cloud/localRestLogin | jq -r 
 curl -sk -X PUT "https://$READER/cloud/apps/mylogger/start" \
   -H "Authorization: Bearer $TOKEN" \
   -H "Content-Type: application/json" \
-  -d @PUT.request.set_startUserapp.json
+  -d @PUT/request.set_startUserapp.json
 
 ```
 

@@ -1,6 +1,6 @@
 [
   {
-    "file": "GET.response.200.india.PROPOSED.json",
+    "file": "GET/response.200.india.PROPOSED.json",
     "method": "GET",
     "direction": "response 200",
     "example_name": "india",
@@ -10,7 +10,7 @@
     "errors": []
   },
   {
-    "file": "GET.response.200.utc.PROPOSED.json",
+    "file": "GET/response.200.utc.PROPOSED.json",
     "method": "GET",
     "direction": "response 200",
     "example_name": "utc",
@@ -20,7 +20,7 @@
     "errors": []
   },
   {
-    "file": "PUT.request.set_timeZone.json",
+    "file": "PUT/request.set_timeZone.json",
     "method": "PUT",
     "direction": "request",
     "example_name": "set_timeZone",
@@ -30,7 +30,7 @@
     "errors": []
   },
   {
-    "file": "PUT.request.set_timeZone_utc.PROPOSED.json",
+    "file": "PUT/request.set_timeZone_utc.PROPOSED.json",
     "method": "PUT",
     "direction": "request",
     "example_name": "set_timeZone_utc",
@@ -40,7 +40,7 @@
     "errors": []
   },
   {
-    "file": "PUT.request.set_timeZone_kolkata_short.PROPOSED.json",
+    "file": "PUT/request.set_timeZone_kolkata_short.PROPOSED.json",
     "method": "PUT",
     "direction": "request",
     "example_name": "set_timeZone_kolkata_short",

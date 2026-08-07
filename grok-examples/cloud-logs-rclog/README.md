@@ -6,9 +6,20 @@ _Source priority: Grok audit workbook_
 
 0 example(s) exported from the spec, 1 proposed (Grok gaps).
 
+
+## Method folders
+
+Examples are split by HTTP method:
+
+```
+cloud-logs-rclog/
+  GET/     # GET request/response examples
+  PUT/     # PUT request/response examples
+  DELETE/  # when present
+```
 | File | Method | Direction | Example name | Origin | Valid | Summary |
 |---|---|---|---|---|---|---|
-| `GET.response.200.download.PROPOSED.json` | GET | response 200 | `download` | proposed | yes | RcLog download |
+| `GET/response.200.download.PROPOSED.json` | GET | response 200 | `download` | proposed | yes | RcLog download |
 
 ## Trying these against a reader
 

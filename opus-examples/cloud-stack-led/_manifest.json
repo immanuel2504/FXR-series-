@@ -1,6 +1,6 @@
 [
   {
-    "file": "GET.response.200.solid_green.PROPOSED.json",
+    "file": "GET/response.200.solid_green.PROPOSED.json",
     "method": "GET",
     "direction": "response 200",
     "example_name": "solid_green",
@@ -10,7 +10,7 @@
     "errors": []
   },
   {
-    "file": "GET.response.200.flashing_red_with_countdown.PROPOSED.json",
+    "file": "GET/response.200.flashing_red_with_countdown.PROPOSED.json",
     "method": "GET",
     "direction": "response 200",
     "example_name": "flashing_red_with_countdown",
@@ -20,7 +20,7 @@
     "errors": []
   },
   {
-    "file": "PUT.request.red_high_alert.json",
+    "file": "PUT/request.red_high_alert.json",
     "method": "PUT",
     "direction": "request",
     "example_name": "red_high_alert",
@@ -30,7 +30,7 @@
     "errors": []
   },
   {
-    "file": "PUT.request.green_solid.json",
+    "file": "PUT/request.green_solid.json",
     "method": "PUT",
     "direction": "request",
     "example_name": "green_solid",

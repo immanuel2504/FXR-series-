@@ -1,6 +1,6 @@
 [
   {
-    "file": "GET.response.200.installed.PROPOSED.json",
+    "file": "GET/response.200.installed.PROPOSED.json",
     "method": "GET",
     "direction": "response 200",
     "example_name": "installed",
@@ -10,7 +10,7 @@
     "errors": []
   },
   {
-    "file": "GET.response.200.none_installed.PROPOSED.json",
+    "file": "GET/response.200.none_installed.PROPOSED.json",
     "method": "GET",
     "direction": "response 200",
     "example_name": "none_installed",
@@ -20,7 +20,7 @@
     "errors": []
   },
   {
-    "file": "PUT.request.set_updateCertificate.json",
+    "file": "PUT/request.set_updateCertificate.json",
     "method": "PUT",
     "direction": "request",
     "example_name": "set_updateCertificate",
@@ -30,7 +30,7 @@
     "errors": []
   },
   {
-    "file": "PUT.request.set_updateCertificate_client.PROPOSED.json",
+    "file": "PUT/request.set_updateCertificate_client.PROPOSED.json",
     "method": "PUT",
     "direction": "request",
     "example_name": "set_updateCertificate_client",
@@ -40,7 +40,7 @@
     "errors": []
   },
   {
-    "file": "PUT.request.set_updateCertificate_app.PROPOSED.json",
+    "file": "PUT/request.set_updateCertificate_app.PROPOSED.json",
     "method": "PUT",
     "direction": "request",
     "example_name": "set_updateCertificate_app",
@@ -50,7 +50,7 @@
     "errors": []
   },
   {
-    "file": "PUT.request.set_updateCertificate_inline_pem.PROPOSED.json",
+    "file": "PUT/request.set_updateCertificate_inline_pem.PROPOSED.json",
     "method": "PUT",
     "direction": "request",
     "example_name": "set_updateCertificate_inline_pem",

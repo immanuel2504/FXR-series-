@@ -1,6 +1,6 @@
 [
   {
-    "file": "PUT.request.set_passthru.json",
+    "file": "PUT/request.set_passthru.json",
     "method": "PUT",
     "direction": "request",
     "example_name": "set_passthru",
@@ -10,7 +10,7 @@
     "errors": []
   },
   {
-    "file": "PUT.request.status.json",
+    "file": "PUT/request.status.json",
     "method": "PUT",
     "direction": "request",
     "example_name": "status",
@@ -20,7 +20,7 @@
     "errors": []
   },
   {
-    "file": "PUT.response.200.rc_status.PROPOSED.json",
+    "file": "PUT/response.200.rc_status.PROPOSED.json",
     "method": "PUT",
     "direction": "response 200",
     "example_name": "rc_status",

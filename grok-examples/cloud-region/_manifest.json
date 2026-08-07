@@ -1,6 +1,6 @@
 [
   {
-    "file": "GET.response.200.multiple_values.json",
+    "file": "GET/response.200.multiple_values.json",
     "method": "GET",
     "direction": "response 200",
     "example_name": "multiple_values",
@@ -10,7 +10,7 @@
     "errors": []
   },
   {
-    "file": "GET.response.200.india.PROPOSED.json",
+    "file": "GET/response.200.india.PROPOSED.json",
     "method": "GET",
     "direction": "response 200",
     "example_name": "india",
@@ -20,7 +20,7 @@
     "errors": []
   },
   {
-    "file": "PUT.request.set_region.json",
+    "file": "PUT/request.set_region.json",
     "method": "PUT",
     "direction": "request",
     "example_name": "set_region",
@@ -30,7 +30,7 @@
     "errors": []
   },
   {
-    "file": "PUT.request.set_region_india.PROPOSED.json",
+    "file": "PUT/request.set_region_india.PROPOSED.json",
     "method": "PUT",
     "direction": "request",
     "example_name": "set_region_india",
@@ -40,7 +40,7 @@
     "errors": []
   },
   {
-    "file": "PUT.request.set_region_usa.PROPOSED.json",
+    "file": "PUT/request.set_region_usa.PROPOSED.json",
     "method": "PUT",
     "direction": "request",
     "example_name": "set_region_usa",

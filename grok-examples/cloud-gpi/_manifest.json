@@ -1,6 +1,6 @@
 [
   {
-    "file": "GET.response.200.all_low.PROPOSED.json",
+    "file": "GET/response.200.all_low.PROPOSED.json",
     "method": "GET",
     "direction": "response 200",
     "example_name": "all_low",
@@ -10,7 +10,7 @@
     "errors": []
   },
   {
-    "file": "GET.response.200.port_3_asserted.PROPOSED.json",
+    "file": "GET/response.200.port_3_asserted.PROPOSED.json",
     "method": "GET",
     "direction": "response 200",
     "example_name": "port_3_asserted",

@@ -1,6 +1,6 @@
 [
   {
-    "file": "PUT.request.set_reqToUserapp.json",
+    "file": "PUT/request.set_reqToUserapp.json",
     "method": "PUT",
     "direction": "request",
     "example_name": "set_reqToUserapp",
@@ -10,7 +10,7 @@
     "errors": []
   },
   {
-    "file": "PUT.request.set_reqToUserapp_command.PROPOSED.json",
+    "file": "PUT/request.set_reqToUserapp_command.PROPOSED.json",
     "method": "PUT",
     "direction": "request",
     "example_name": "set_reqToUserapp_command",

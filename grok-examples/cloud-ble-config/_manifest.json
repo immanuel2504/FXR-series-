@@ -1,6 +1,6 @@
 [
   {
-    "file": "PUT.request.enable_ble.json",
+    "file": "PUT/request.enable_ble.json",
     "method": "PUT",
     "direction": "request",
     "example_name": "enable_ble",
@@ -10,7 +10,7 @@
     "errors": []
   },
   {
-    "file": "PUT.request.enable_with_interval.json",
+    "file": "PUT/request.enable_with_interval.json",
     "method": "PUT",
     "direction": "request",
     "example_name": "enable_with_interval",
@@ -20,7 +20,7 @@
     "errors": []
   },
   {
-    "file": "PUT.request.enable_with_rssi_filter.json",
+    "file": "PUT/request.enable_with_rssi_filter.json",
     "method": "PUT",
     "direction": "request",
     "example_name": "enable_with_rssi_filter",
@@ -30,7 +30,7 @@
     "errors": []
   },
   {
-    "file": "PUT.request.enable_with_protocols.json",
+    "file": "PUT/request.enable_with_protocols.json",
     "method": "PUT",
     "direction": "request",
     "example_name": "enable_with_protocols",
@@ -40,7 +40,7 @@
     "errors": []
   },
   {
-    "file": "PUT.request.disable_ble.json",
+    "file": "PUT/request.disable_ble.json",
     "method": "PUT",
     "direction": "request",
     "example_name": "disable_ble",
@@ -50,7 +50,7 @@
     "errors": []
   },
   {
-    "file": "GET.response.200.inline.json",
+    "file": "GET/response.200.inline.json",
     "method": "GET",
     "direction": "response 200",
     "example_name": "inline",
@@ -60,7 +60,7 @@
     "errors": []
   },
   {
-    "file": "GET.response.200.disabled.PROPOSED.json",
+    "file": "GET/response.200.disabled.PROPOSED.json",
     "method": "GET",
     "direction": "response 200",
     "example_name": "disabled",

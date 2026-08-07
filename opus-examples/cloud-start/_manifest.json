@@ -1,6 +1,6 @@
 [
   {
-    "file": "PUT.request.start_Inventory.json",
+    "file": "PUT/request.start_Inventory.json",
     "method": "PUT",
     "direction": "request",
     "example_name": "start_Inventory",
@@ -10,7 +10,7 @@
     "errors": []
   },
   {
-    "file": "PUT.request.start_Inventory_with_AutoStart.json",
+    "file": "PUT/request.start_Inventory_with_AutoStart.json",
     "method": "PUT",
     "direction": "request",
     "example_name": "start_Inventory with AutoStart",
@@ -20,7 +20,7 @@
     "errors": []
   },
   {
-    "file": "PUT.request.start_Inventory_with_ImpinjGen2X.json",
+    "file": "PUT/request.start_Inventory_with_ImpinjGen2X.json",
     "method": "PUT",
     "direction": "request",
     "example_name": "start_Inventory with ImpinjGen2X",
@@ -30,7 +30,7 @@
     "errors": []
   },
   {
-    "file": "PUT.request.start_BLE_only.json",
+    "file": "PUT/request.start_BLE_only.json",
     "method": "PUT",
     "direction": "request",
     "example_name": "start_BLE_only",
@@ -40,7 +40,7 @@
     "errors": []
   },
   {
-    "file": "PUT.request.start_RFID_only.json",
+    "file": "PUT/request.start_RFID_only.json",
     "method": "PUT",
     "direction": "request",
     "example_name": "start_RFID_only",
@@ -50,7 +50,7 @@
     "errors": []
   },
   {
-    "file": "PUT.request.start_BLE_and_RFID.json",
+    "file": "PUT/request.start_BLE_and_RFID.json",
     "method": "PUT",
     "direction": "request",
     "example_name": "start_BLE_and_RFID",

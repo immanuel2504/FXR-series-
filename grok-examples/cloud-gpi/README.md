@@ -6,10 +6,21 @@ _Source priority: Grok audit workbook_
 
 0 example(s) exported from the spec, 2 proposed (Grok gaps).
 
+
+## Method folders
+
+Examples are split by HTTP method:
+
+```
+cloud-gpi/
+  GET/     # GET request/response examples
+  PUT/     # PUT request/response examples
+  DELETE/  # when present
+```
 | File | Method | Direction | Example name | Origin | Valid | Summary |
 |---|---|---|---|---|---|---|
-| `GET.response.200.all_low.PROPOSED.json` | GET | response 200 | `all_low` | proposed | yes | No input asserted (Grok Single Missing / Nice-to-Have) |
-| `GET.response.200.port_3_asserted.PROPOSED.json` | GET | response 200 | `port_3_asserted` | proposed | yes | GPI 3 HIGH |
+| `GET/response.200.all_low.PROPOSED.json` | GET | response 200 | `all_low` | proposed | yes | No input asserted (Grok Single Missing / Nice-to-Have) |
+| `GET/response.200.port_3_asserted.PROPOSED.json` | GET | response 200 | `port_3_asserted` | proposed | yes | GPI 3 HIGH |
 
 ## Trying these against a reader
 

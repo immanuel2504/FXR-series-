@@ -1,6 +1,6 @@
 [
   {
-    "file": "GET.response.200.fix_acquired.PROPOSED.json",
+    "file": "GET/response.200.fix_acquired.PROPOSED.json",
     "method": "GET",
     "direction": "response 200",
     "example_name": "fix_acquired",
@@ -10,7 +10,7 @@
     "errors": []
   },
   {
-    "file": "GET.response.200.no_fix.PROPOSED.json",
+    "file": "GET/response.200.no_fix.PROPOSED.json",
     "method": "GET",
     "direction": "response 200",
     "example_name": "no_fix",

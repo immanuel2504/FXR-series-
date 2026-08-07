@@ -1,6 +1,6 @@
 [
   {
-    "file": "GET.response.200.all_low.PROPOSED.json",
+    "file": "GET/response.200.all_low.PROPOSED.json",
     "method": "GET",
     "direction": "response 200",
     "example_name": "all_low",
@@ -10,7 +10,7 @@
     "errors": []
   },
   {
-    "file": "GET.response.200.port_3_high.PROPOSED.json",
+    "file": "GET/response.200.port_3_high.PROPOSED.json",
     "method": "GET",
     "direction": "response 200",
     "example_name": "port_3_high",
@@ -20,7 +20,7 @@
     "errors": []
   },
   {
-    "file": "PUT.request.set_gpo.json",
+    "file": "PUT/request.set_gpo.json",
     "method": "PUT",
     "direction": "request",
     "example_name": "set_gpo",
@@ -30,7 +30,7 @@
     "errors": []
   },
   {
-    "file": "PUT.request.set_gpo_port1_high.PROPOSED.json",
+    "file": "PUT/request.set_gpo_port1_high.PROPOSED.json",
     "method": "PUT",
     "direction": "request",
     "example_name": "set_gpo_port1_high",
@@ -40,7 +40,7 @@
     "errors": []
   },
   {
-    "file": "PUT.request.set_gpo_port3_low.PROPOSED.json",
+    "file": "PUT/request.set_gpo_port3_low.PROPOSED.json",
     "method": "PUT",
     "direction": "request",
     "example_name": "set_gpo_port3_low",

@@ -1,6 +1,6 @@
 [
   {
-    "file": "PUT.request.set_installUserapp.json",
+    "file": "PUT/request.set_installUserapp.json",
     "method": "PUT",
     "direction": "request",
     "example_name": "set_installUserapp",
@@ -10,7 +10,7 @@
     "errors": []
   },
   {
-    "file": "PUT.request.set_installUserapp_no_auth.PROPOSED.json",
+    "file": "PUT/request.set_installUserapp_no_auth.PROPOSED.json",
     "method": "PUT",
     "direction": "request",
     "example_name": "set_installUserapp_no_auth",
@@ -20,7 +20,7 @@
     "errors": []
   },
   {
-    "file": "PUT.request.set_installUserapp_pinned_ca.PROPOSED.json",
+    "file": "PUT/request.set_installUserapp_pinned_ca.PROPOSED.json",
     "method": "PUT",
     "direction": "request",
     "example_name": "set_installUserapp_pinned_ca",

@@ -8,9 +8,20 @@ _Source priority: Grok audit workbook_
 
 > **Note.** Grok audit asked to clarify empty body. SetRevertbackosRequest defines no properties — `{}` is intentional. Add a summary in the YAML rather than inventing fields.
 
+
+## Method folders
+
+Examples are split by HTTP method:
+
+```
+cloud-revertbackos/
+  GET/     # GET request/response examples
+  PUT/     # PUT request/response examples
+  DELETE/  # when present
+```
 | File | Method | Direction | Example name | Origin | Valid | Summary |
 |---|---|---|---|---|---|---|
-| `PUT.request.set_revertbackOS.json` | PUT | request | `set_revertbackOS` | in-spec | yes |  |
+| `PUT/request.set_revertbackOS.json` | PUT | request | `set_revertbackOS` | in-spec | yes |  |
 
 ## Trying these against a reader
 
@@ -21,7 +32,7 @@ TOKEN=$(curl -sk -u admin:PASSWORD https://$READER/cloud/localRestLogin | jq -r 
 curl -sk -X PUT "https://$READER/cloud/revertbackOS" \
   -H "Authorization: Bearer $TOKEN" \
   -H "Content-Type: application/json" \
-  -d @PUT.request.set_revertbackOS.json
+  -d @PUT/request.set_revertbackOS.json
 
 ```
 

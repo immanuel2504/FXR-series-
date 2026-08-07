@@ -6,9 +6,20 @@
 
 > **Note.** The empty `{}` request example is correct: SetRevertbackosRequest defines no properties. Add a summary saying the body is intentionally empty rather than replacing it.
 
+
+## Method folders
+
+Examples are split by HTTP method:
+
+```
+cloud-revertbackos/
+  GET/     # GET request/response examples
+  PUT/     # PUT request/response examples
+  DELETE/  # when present
+```
 | File | Method | Direction | Example name | Origin | Valid | Summary |
 |---|---|---|---|---|---|---|
-| `PUT.request.set_revertbackOS.json` | PUT | request | `set_revertbackOS` | in-spec | yes |  |
+| `PUT/request.set_revertbackOS.json` | PUT | request | `set_revertbackOS` | in-spec | yes |  |
 
 ## Trying these against a reader
 
@@ -19,7 +30,7 @@ TOKEN=$(curl -sk -u admin:PASSWORD https://$READER/cloud/localRestLogin | jq -r 
 curl -sk -X PUT "https://$READER/cloud/revertbackOS" \
   -H "Authorization: Bearer $TOKEN" \
   -H "Content-Type: application/json" \
-  -d @PUT.request.set_revertbackOS.json
+  -d @PUT/request.set_revertbackOS.json
 
 ```
 

@@ -4,9 +4,20 @@
 
 1 example(s) exported from the spec, 0 proposed.
 
+
+## Method folders
+
+Examples are split by HTTP method:
+
+```
+cloud-cloudconfig/
+  GET/     # GET request/response examples
+  PUT/     # PUT request/response examples
+  DELETE/  # when present
+```
 | File | Method | Direction | Example name | Origin | Valid | Summary |
 |---|---|---|---|---|---|---|
-| `PUT.request.set_importCloudConfig.json` | PUT | request | `set_importCloudConfig` | in-spec | yes |  |
+| `PUT/request.set_importCloudConfig.json` | PUT | request | `set_importCloudConfig` | in-spec | yes |  |
 
 ## Trying these against a reader
 
@@ -17,7 +28,7 @@ TOKEN=$(curl -sk -u admin:PASSWORD https://$READER/cloud/localRestLogin | jq -r 
 curl -sk -X PUT "https://$READER/cloud/cloudConfig" \
   -H "Authorization: Bearer $TOKEN" \
   -H "Content-Type: application/json" \
-  -d @PUT.request.set_importCloudConfig.json
+  -d @PUT/request.set_importCloudConfig.json
 
 ```
 

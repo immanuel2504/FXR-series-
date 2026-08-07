@@ -1,6 +1,6 @@
 [
   {
-    "file": "GET.response.200.empty.json",
+    "file": "GET/response.200.empty.json",
     "method": "GET",
     "direction": "response 200",
     "example_name": "empty",
@@ -10,7 +10,7 @@
     "errors": []
   },
   {
-    "file": "GET.response.200.fastID_configured.json",
+    "file": "GET/response.200.fastID_configured.json",
     "method": "GET",
     "direction": "response 200",
     "example_name": "fastID_configured",
@@ -20,7 +20,7 @@
     "errors": []
   },
   {
-    "file": "GET.response.200.tagFocus_configured.json",
+    "file": "GET/response.200.tagFocus_configured.json",
     "method": "GET",
     "direction": "response 200",
     "example_name": "tagFocus_configured",
@@ -30,7 +30,7 @@
     "errors": []
   },
   {
-    "file": "GET.response.200.tagProtect_configured.json",
+    "file": "GET/response.200.tagProtect_configured.json",
     "method": "GET",
     "direction": "response 200",
     "example_name": "tagProtect_configured",
@@ -40,7 +40,7 @@
     "errors": []
   },
   {
-    "file": "GET.response.200.tagQuieting_basic_configured.json",
+    "file": "GET/response.200.tagQuieting_basic_configured.json",
     "method": "GET",
     "direction": "response 200",
     "example_name": "tagQuieting_basic_configured",
@@ -50,7 +50,7 @@
     "errors": []
   },
   {
-    "file": "GET.response.200.tagQuieting_advanced_configured.json",
+    "file": "GET/response.200.tagQuieting_advanced_configured.json",
     "method": "GET",
     "direction": "response 200",
     "example_name": "tagQuieting_advanced_configured",
@@ -60,7 +60,7 @@
     "errors": []
   },
   {
-    "file": "PUT.request.enable_fastID.json",
+    "file": "PUT/request.enable_fastID.json",
     "method": "PUT",
     "direction": "request",
     "example_name": "enable_fastID",
@@ -70,7 +70,7 @@
     "errors": []
   },
   {
-    "file": "PUT.request.disable_fastID.json",
+    "file": "PUT/request.disable_fastID.json",
     "method": "PUT",
     "direction": "request",
     "example_name": "disable_fastID",
@@ -80,7 +80,7 @@
     "errors": []
   },
   {
-    "file": "PUT.request.protect_tag.json",
+    "file": "PUT/request.protect_tag.json",
     "method": "PUT",
     "direction": "request",
     "example_name": "protect_tag",
@@ -90,7 +90,7 @@
     "errors": []
   },
   {
-    "file": "PUT.request.unprotect_tag.json",
+    "file": "PUT/request.unprotect_tag.json",
     "method": "PUT",
     "direction": "request",
     "example_name": "unprotect_tag",
@@ -100,7 +100,7 @@
     "errors": []
   },
   {
-    "file": "PUT.request.enable_protect_read.json",
+    "file": "PUT/request.enable_protect_read.json",
     "method": "PUT",
     "direction": "request",
     "example_name": "enable_protect_read",
@@ -110,7 +110,7 @@
     "errors": []
   },
   {
-    "file": "PUT.request.disable_protect_read.json",
+    "file": "PUT/request.disable_protect_read.json",
     "method": "PUT",
     "direction": "request",
     "example_name": "disable_protect_read",
@@ -120,7 +120,7 @@
     "errors": []
   },
   {
-    "file": "PUT.request.enable_tagFocus.json",
+    "file": "PUT/request.enable_tagFocus.json",
     "method": "PUT",
     "direction": "request",
     "example_name": "enable_tagFocus",
@@ -130,7 +130,7 @@
     "errors": []
   },
   {
-    "file": "PUT.request.disable_tagFocus.json",
+    "file": "PUT/request.disable_tagFocus.json",
     "method": "PUT",
     "direction": "request",
     "example_name": "disable_tagFocus",
@@ -140,7 +140,7 @@
     "errors": []
   },
   {
-    "file": "PUT.request.quiet_tags.json",
+    "file": "PUT/request.quiet_tags.json",
     "method": "PUT",
     "direction": "request",
     "example_name": "quiet_tags",
@@ -150,7 +150,7 @@
     "errors": []
   },
   {
-    "file": "PUT.request.unquiet_tags.json",
+    "file": "PUT/request.unquiet_tags.json",
     "method": "PUT",
     "direction": "request",
     "example_name": "unquiet_tags",
@@ -160,7 +160,7 @@
     "errors": []
   },
   {
-    "file": "PUT.request.advanced_quiet_tags.json",
+    "file": "PUT/request.advanced_quiet_tags.json",
     "method": "PUT",
     "direction": "request",
     "example_name": "advanced_quiet_tags",
@@ -170,7 +170,7 @@
     "errors": []
   },
   {
-    "file": "PUT.request.advanced_unquiet_tags.json",
+    "file": "PUT/request.advanced_unquiet_tags.json",
     "method": "PUT",
     "direction": "request",
     "example_name": "advanced_unquiet_tags",

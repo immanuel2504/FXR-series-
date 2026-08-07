@@ -7,12 +7,23 @@
 
 > **Note.** timeZone is a strict enum of GMT-offset strings such as '(GMT+05:30) Chennai, Kolkata, Mumbai, New Delhi'. IANA names like 'Asia/Kolkata' are invalid.
 
+
+## Method folders
+
+Examples are split by HTTP method:
+
+```
+cloud-timezone/
+  GET/     # GET request/response examples
+  PUT/     # PUT request/response examples
+  DELETE/  # when present
+```
 | File | Method | Direction | Example name | Origin | Valid | Summary |
 |---|---|---|---|---|---|---|
-| `GET.response.200.india.PROPOSED.json` | GET | response 200 | `india` | proposed | yes | IST - value must match the timeZone enum exactly |
-| `GET.response.200.utc.PROPOSED.json` | GET | response 200 | `utc` | proposed | yes | UTC |
-| `PUT.request.set_timeZone.json` | PUT | request | `set_timeZone` | in-spec | yes |  |
-| `PUT.request.set_timeZone_utc.PROPOSED.json` | PUT | request | `set_timeZone_utc` | proposed | yes | UTC - value must match the timeZone enum exactly |
+| `GET/response.200.india.PROPOSED.json` | GET | response 200 | `india` | proposed | yes | IST - value must match the timeZone enum exactly |
+| `GET/response.200.utc.PROPOSED.json` | GET | response 200 | `utc` | proposed | yes | UTC |
+| `PUT/request.set_timeZone.json` | PUT | request | `set_timeZone` | in-spec | yes |  |
+| `PUT/request.set_timeZone_utc.PROPOSED.json` | PUT | request | `set_timeZone_utc` | proposed | yes | UTC - value must match the timeZone enum exactly |
 
 ## Trying these against a reader
 
@@ -26,7 +37,7 @@ curl -sk -X GET "https://$READER/cloud/timeZone" \
 curl -sk -X PUT "https://$READER/cloud/timeZone" \
   -H "Authorization: Bearer $TOKEN" \
   -H "Content-Type: application/json" \
-  -d @PUT.request.set_timeZone.json
+  -d @PUT/request.set_timeZone.json
 
 ```
 

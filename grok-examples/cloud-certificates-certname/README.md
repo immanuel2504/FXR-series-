@@ -7,10 +7,21 @@ _Source priority: Grok audit workbook_
 
 1 example(s) exported from the spec, 2 proposed (Grok gaps).
 
+
+## Method folders
+
+Examples are split by HTTP method:
+
+```
+cloud-certificates-certname/
+  GET/     # GET request/response examples
+  PUT/     # PUT request/response examples
+  DELETE/  # when present
+```
 | File | Method | Direction | Example name | Origin | Valid | Summary |
 |---|---|---|---|---|---|---|
-| `PUT.request.set_refreshCertificate_server.json` | PUT | request | `set_refreshCertificate_server` | in-spec | yes |  |
-| `PUT.request.set_refreshCertificate_client.PROPOSED.json` | PUT | request | `set_refreshCertificate_client` | proposed | yes | Refresh client cert (Grok Nice-to-Have) |
+| `PUT/request.set_refreshCertificate_server.json` | PUT | request | `set_refreshCertificate_server` | in-spec | yes |  |
+| `PUT/request.set_refreshCertificate_client.PROPOSED.json` | PUT | request | `set_refreshCertificate_client` | proposed | yes | Refresh client cert (Grok Nice-to-Have) |
 | `parameters.PROPOSED.json` | - | parameters | `-` | proposed | yes | Suggested path/query parameter examples |
 
 ## Trying these against a reader
@@ -22,7 +33,7 @@ TOKEN=$(curl -sk -u admin:PASSWORD https://$READER/cloud/localRestLogin | jq -r 
 curl -sk -X PUT "https://$READER/cloud/certificates/reader-server-cert?type=client" \
   -H "Authorization: Bearer $TOKEN" \
   -H "Content-Type: application/json" \
-  -d @PUT.request.set_refreshCertificate_server.json
+  -d @PUT/request.set_refreshCertificate_server.json
 
 curl -sk -X DELETE "https://$READER/cloud/certificates/reader-server-cert?type=client" \
   -H "Authorization: Bearer $TOKEN"

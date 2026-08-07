@@ -1,6 +1,6 @@
 [
   {
-    "file": "GET.response.200.inline.json",
+    "file": "GET/response.200.inline.json",
     "method": "GET",
     "direction": "response 200",
     "example_name": "inline",
@@ -10,7 +10,7 @@
     "errors": []
   },
   {
-    "file": "PUT.request.set_logs.json",
+    "file": "PUT/request.set_logs.json",
     "method": "PUT",
     "direction": "request",
     "example_name": "set_logs",
@@ -20,7 +20,7 @@
     "errors": []
   },
   {
-    "file": "PUT.request.set_logs_debug_all.PROPOSED.json",
+    "file": "PUT/request.set_logs_debug_all.PROPOSED.json",
     "method": "PUT",
     "direction": "request",
     "example_name": "set_logs_debug_all",
@@ -30,7 +30,7 @@
     "errors": []
   },
   {
-    "file": "PUT.request.set_logs_back_to_info.PROPOSED.json",
+    "file": "PUT/request.set_logs_back_to_info.PROPOSED.json",
     "method": "PUT",
     "direction": "request",
     "example_name": "set_logs_back_to_info",

@@ -1,6 +1,6 @@
 [
   {
-    "file": "GET.response.200.profiles_present.PROPOSED.json",
+    "file": "GET/response.200.profiles_present.PROPOSED.json",
     "method": "GET",
     "direction": "response 200",
     "example_name": "profiles_present",
@@ -10,7 +10,7 @@
     "errors": []
   },
   {
-    "file": "GET.response.200.no_profiles.PROPOSED.json",
+    "file": "GET/response.200.no_profiles.PROPOSED.json",
     "method": "GET",
     "direction": "response 200",
     "example_name": "no_profiles",
@@ -20,7 +20,7 @@
     "errors": []
   },
   {
-    "file": "PUT.request.set_eSimConfig_enable.json",
+    "file": "PUT/request.set_eSimConfig_enable.json",
     "method": "PUT",
     "direction": "request",
     "example_name": "set_eSimConfig_enable",
@@ -30,7 +30,7 @@
     "errors": []
   },
   {
-    "file": "PUT.request.set_eSimConfig_add.json",
+    "file": "PUT/request.set_eSimConfig_add.json",
     "method": "PUT",
     "direction": "request",
     "example_name": "set_eSimConfig_add",
@@ -40,7 +40,7 @@
     "errors": []
   },
   {
-    "file": "PUT.request.set_eSimConfig_delete.json",
+    "file": "PUT/request.set_eSimConfig_delete.json",
     "method": "PUT",
     "direction": "request",
     "example_name": "set_eSimConfig_delete",

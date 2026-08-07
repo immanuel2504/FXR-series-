@@ -24,9 +24,8 @@ if not SPEC.exists():
 
 doc = yaml.safe_load(SPEC.read_text(encoding="utf-8"))
 METHODS = ("get", "put", "post", "delete", "patch")
+METHOD_DIRS = {m.upper() for m in METHODS}
 
-# Defects that live in the spec itself, not in these files. Reported as KNOWN
-# rather than FAIL so a real regression stays visible.
 KNOWN = (
     "IPV6.prefix: expected string, got int",
     "$.GPIO-LED: expected string, got dict",
@@ -161,14 +160,34 @@ for folder in sorted(p for p in PACK.iterdir() if p.is_dir()):
         print(f"?  {folder.name}: no matching endpoint in the spec")
         continue
 
-    for jf in sorted(folder.glob("*.json")):
-        if jf.name == "_manifest.json" or jf.name.startswith("parameters"):
+    # New layout: METHOD/request.*.json and METHOD/response.*.json
+    # Also accept legacy flat METHOD.request.*.json for backward compatibility
+    json_files = []
+    for md in folder.iterdir():
+        if md.is_dir() and md.name in METHOD_DIRS:
+            for jf in md.glob("*.json"):
+                if jf.name.startswith("parameters"):
+                    continue
+                json_files.append((md.name, jf))
+    for jf in folder.glob("*.json"):
+        if jf.name in ("_manifest.json",) or jf.name.startswith("parameters"):
             continue
-        parts = jf.stem.split(".")
-        if len(parts) < 3:
+        prefix = jf.name.split(".", 1)[0]
+        if prefix in METHOD_DIRS:
+            json_files.append((prefix, jf))
+
+    for method, jf in sorted(json_files, key=lambda x: (x[0], x[1].name)):
+        # Filename after METHOD/ is direction.rest...
+        # e.g. request.set_mode.json or response.200.inline.json
+        # Legacy: GET.request... still has method in name
+        name = jf.name
+        if name.startswith(method + "."):
+            name = name[len(method) + 1 :]
+        parts = name.split(".")
+        if len(parts) < 2:
             continue
-        method, direction = parts[0], parts[1]
-        if method.lower() not in METHODS or direction not in ("request", "response"):
+        direction = parts[0]
+        if direction not in ("request", "response"):
             continue
 
         checked += 1
@@ -176,7 +195,7 @@ for folder in sorted(p for p in PACK.iterdir() if p.is_dir()):
             value = json.loads(jf.read_text(encoding="utf-8"))
         except json.JSONDecodeError as exc:
             failed += 1
-            print(f"FAIL {folder.name}/{jf.name}\n       invalid JSON: {exc}")
+            print(f"FAIL {folder.name}/{jf.relative_to(folder)}\n       invalid JSON: {exc}")
             continue
 
         schema = schema_for(path, method, direction)
@@ -185,14 +204,15 @@ for folder in sorted(p for p in PACK.iterdir() if p.is_dir()):
             continue
 
         errors = validate(value, schema)
+        rel = f"{folder.name}/{jf.relative_to(folder).as_posix()}"
         if not errors:
             passed += 1
         elif any(k in e for e in errors for k in KNOWN):
             known += 1
-            print(f"KNOWN {folder.name}/{jf.name}\n       {errors[0]}  (spec defect, see folder README)")
+            print(f"KNOWN {rel}\n       {errors[0]}  (spec defect, see folder README)")
         else:
             failed += 1
-            print(f"FAIL {folder.name}/{jf.name}")
+            print(f"FAIL {rel}")
             for e in errors[:4]:
                 print(f"       {e}")
 

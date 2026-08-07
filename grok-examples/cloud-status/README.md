@@ -6,10 +6,21 @@ _Source priority: Grok audit workbook_
 
 1 example(s) exported from the spec, 1 proposed (Grok gaps).
 
+
+## Method folders
+
+Examples are split by HTTP method:
+
+```
+cloud-status/
+  GET/     # GET request/response examples
+  PUT/     # PUT request/response examples
+  DELETE/  # when present
+```
 | File | Method | Direction | Example name | Origin | Valid | Summary |
 |---|---|---|---|---|---|---|
-| `GET.response.200.inline.json` | GET | response 200 | `inline` | in-spec | yes |  |
-| `GET.response.200.running.PROPOSED.json` | GET | response 200 | `running` | proposed | yes | Radio active variant (Grok Nice-to-Have idle vs running) |
+| `GET/response.200.inline.json` | GET | response 200 | `inline` | in-spec | yes |  |
+| `GET/response.200.running.PROPOSED.json` | GET | response 200 | `running` | proposed | yes | Radio active variant (Grok Nice-to-Have idle vs running) |
 
 ## Trying these against a reader
 

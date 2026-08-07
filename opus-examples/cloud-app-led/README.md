@@ -5,13 +5,24 @@
 
 1 example(s) exported from the spec, 4 proposed.
 
+
+## Method folders
+
+Examples are split by HTTP method:
+
+```
+cloud-app-led/
+  GET/     # GET request/response examples
+  PUT/     # PUT request/response examples
+  DELETE/  # when present
+```
 | File | Method | Direction | Example name | Origin | Valid | Summary |
 |---|---|---|---|---|---|---|
-| `GET.response.200.default_state.PROPOSED.json` | GET | response 200 | `default_state` | proposed | yes | LED under reader control |
-| `GET.response.200.overridden_state.PROPOSED.json` | GET | response 200 | `overridden_state` | proposed | yes | LED overridden by PUT /cloud/app-led |
-| `PUT.request.set_appled.json` | PUT | request | `set_appled` | in-spec | yes |  |
-| `PUT.request.set_appled_solid_green.PROPOSED.json` | PUT | request | `set_appled_solid_green` | proposed | yes | Solid green, no expiry |
-| `PUT.request.set_appled_off.PROPOSED.json` | PUT | request | `set_appled_off` | proposed | yes | Return the LED to reader control |
+| `GET/response.200.default_state.PROPOSED.json` | GET | response 200 | `default_state` | proposed | yes | LED under reader control |
+| `GET/response.200.overridden_state.PROPOSED.json` | GET | response 200 | `overridden_state` | proposed | yes | LED overridden by PUT /cloud/app-led |
+| `PUT/request.set_appled.json` | PUT | request | `set_appled` | in-spec | yes |  |
+| `PUT/request.set_appled_solid_green.PROPOSED.json` | PUT | request | `set_appled_solid_green` | proposed | yes | Solid green, no expiry |
+| `PUT/request.set_appled_off.PROPOSED.json` | PUT | request | `set_appled_off` | proposed | yes | Return the LED to reader control |
 
 ## Trying these against a reader
 
@@ -25,7 +36,7 @@ curl -sk -X GET "https://$READER/cloud/app-led" \
 curl -sk -X PUT "https://$READER/cloud/app-led" \
   -H "Authorization: Bearer $TOKEN" \
   -H "Content-Type: application/json" \
-  -d @PUT.request.set_appled.json
+  -d @PUT/request.set_appled.json
 
 ```
 

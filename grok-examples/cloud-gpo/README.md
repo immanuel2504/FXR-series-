@@ -7,13 +7,24 @@ _Source priority: Grok audit workbook_
 
 1 example(s) exported from the spec, 4 proposed (Grok gaps).
 
+
+## Method folders
+
+Examples are split by HTTP method:
+
+```
+cloud-gpo/
+  GET/     # GET request/response examples
+  PUT/     # PUT request/response examples
+  DELETE/  # when present
+```
 | File | Method | Direction | Example name | Origin | Valid | Summary |
 |---|---|---|---|---|---|---|
-| `GET.response.200.all_low.PROPOSED.json` | GET | response 200 | `all_low` | proposed | yes | All outputs LOW |
-| `GET.response.200.port_3_high.PROPOSED.json` | GET | response 200 | `port_3_high` | proposed | yes | After PUT gpo port 3 HIGH |
-| `PUT.request.set_gpo.json` | PUT | request | `set_gpo` | in-spec | yes |  |
-| `PUT.request.set_gpo_port1_high.PROPOSED.json` | PUT | request | `set_gpo_port1_high` | proposed | yes | Assert GPO 1 (Grok Medium #9) |
-| `PUT.request.set_gpo_port3_low.PROPOSED.json` | PUT | request | `set_gpo_port3_low` | proposed | yes | De-assert GPO 3 |
+| `GET/response.200.all_low.PROPOSED.json` | GET | response 200 | `all_low` | proposed | yes | All outputs LOW |
+| `GET/response.200.port_3_high.PROPOSED.json` | GET | response 200 | `port_3_high` | proposed | yes | After PUT gpo port 3 HIGH |
+| `PUT/request.set_gpo.json` | PUT | request | `set_gpo` | in-spec | yes |  |
+| `PUT/request.set_gpo_port1_high.PROPOSED.json` | PUT | request | `set_gpo_port1_high` | proposed | yes | Assert GPO 1 (Grok Medium #9) |
+| `PUT/request.set_gpo_port3_low.PROPOSED.json` | PUT | request | `set_gpo_port3_low` | proposed | yes | De-assert GPO 3 |
 
 ## Trying these against a reader
 
@@ -27,7 +38,7 @@ curl -sk -X GET "https://$READER/cloud/gpo" \
 curl -sk -X PUT "https://$READER/cloud/gpo" \
   -H "Authorization: Bearer $TOKEN" \
   -H "Content-Type: application/json" \
-  -d @PUT.request.set_gpo.json
+  -d @PUT/request.set_gpo.json
 
 ```
 

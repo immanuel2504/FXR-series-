@@ -1,6 +1,6 @@
 [
   {
-    "file": "PUT.request.set_dataToRG.json",
+    "file": "PUT/request.set_dataToRG.json",
     "method": "PUT",
     "direction": "request",
     "example_name": "set_dataToRG",

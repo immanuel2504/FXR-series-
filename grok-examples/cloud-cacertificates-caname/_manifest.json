@@ -1,6 +1,6 @@
 [
   {
-    "file": "PUT.request.set_InstallCACertificate.json",
+    "file": "PUT/request.set_InstallCACertificate.json",
     "method": "PUT",
     "direction": "request",
     "example_name": "set_InstallCACertificate",
@@ -10,7 +10,7 @@
     "errors": []
   },
   {
-    "file": "PUT.request.set_InstallCACertificate_named.PROPOSED.json",
+    "file": "PUT/request.set_InstallCACertificate_named.PROPOSED.json",
     "method": "PUT",
     "direction": "request",
     "example_name": "set_InstallCACertificate_named",

@@ -1,6 +1,6 @@
 [
   {
-    "file": "PUT.request.set_importCloudConfig.json",
+    "file": "PUT/request.set_importCloudConfig.json",
     "method": "PUT",
     "direction": "request",
     "example_name": "set_importCloudConfig",
@@ -10,7 +10,7 @@
     "errors": []
   },
   {
-    "file": "PUT.request.set_importCloudConfig_mqtt.PROPOSED.json",
+    "file": "PUT/request.set_importCloudConfig_mqtt.PROPOSED.json",
     "method": "PUT",
     "direction": "request",
     "example_name": "set_importCloudConfig_mqtt",
@@ -20,7 +20,7 @@
     "errors": []
   },
   {
-    "file": "PUT.request.set_importCloudConfig_aws.PROPOSED.json",
+    "file": "PUT/request.set_importCloudConfig_aws.PROPOSED.json",
     "method": "PUT",
     "direction": "request",
     "example_name": "set_importCloudConfig_aws",
@@ -30,7 +30,7 @@
     "errors": []
   },
   {
-    "file": "PUT.request.set_importCloudConfig_azure.PROPOSED.json",
+    "file": "PUT/request.set_importCloudConfig_azure.PROPOSED.json",
     "method": "PUT",
     "direction": "request",
     "example_name": "set_importCloudConfig_azure",
@@ -40,7 +40,7 @@
     "errors": []
   },
   {
-    "file": "PUT.request.set_importCloudConfig_httpPost.PROPOSED.json",
+    "file": "PUT/request.set_importCloudConfig_httpPost.PROPOSED.json",
     "method": "PUT",
     "direction": "request",
     "example_name": "set_importCloudConfig_httpPost",

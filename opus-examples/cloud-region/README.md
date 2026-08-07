@@ -5,12 +5,23 @@
 
 2 example(s) exported from the spec, 2 proposed.
 
+
+## Method folders
+
+Examples are split by HTTP method:
+
+```
+cloud-region/
+  GET/     # GET request/response examples
+  PUT/     # PUT request/response examples
+  DELETE/  # when present
+```
 | File | Method | Direction | Example name | Origin | Valid | Summary |
 |---|---|---|---|---|---|---|
-| `GET.response.200.multiple_values.json` | GET | response 200 | `multiple_values` | in-spec | yes |  |
-| `PUT.request.set_region.json` | PUT | request | `set_region` | in-spec | yes |  |
-| `PUT.request.set_region_india.PROPOSED.json` | PUT | request | `set_region_india` | proposed | yes | India |
-| `PUT.request.set_region_usa.PROPOSED.json` | PUT | request | `set_region_usa` | proposed | yes | United States |
+| `GET/response.200.multiple_values.json` | GET | response 200 | `multiple_values` | in-spec | yes |  |
+| `PUT/request.set_region.json` | PUT | request | `set_region` | in-spec | yes |  |
+| `PUT/request.set_region_india.PROPOSED.json` | PUT | request | `set_region_india` | proposed | yes | India |
+| `PUT/request.set_region_usa.PROPOSED.json` | PUT | request | `set_region_usa` | proposed | yes | United States |
 
 ## Trying these against a reader
 
@@ -24,7 +35,7 @@ curl -sk -X GET "https://$READER/cloud/region" \
 curl -sk -X PUT "https://$READER/cloud/region" \
   -H "Authorization: Bearer $TOKEN" \
   -H "Content-Type: application/json" \
-  -d @PUT.request.set_region.json
+  -d @PUT/request.set_region.json
 
 ```
 

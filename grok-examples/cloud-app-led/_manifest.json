@@ -1,6 +1,6 @@
 [
   {
-    "file": "GET.response.200.default_state.PROPOSED.json",
+    "file": "GET/response.200.default_state.PROPOSED.json",
     "method": "GET",
     "direction": "response 200",
     "example_name": "default_state",
@@ -10,7 +10,7 @@
     "errors": []
   },
   {
-    "file": "GET.response.200.overridden_state.PROPOSED.json",
+    "file": "GET/response.200.overridden_state.PROPOSED.json",
     "method": "GET",
     "direction": "response 200",
     "example_name": "overridden_state",
@@ -20,7 +20,7 @@
     "errors": []
   },
   {
-    "file": "PUT.request.set_appled.json",
+    "file": "PUT/request.set_appled.json",
     "method": "PUT",
     "direction": "request",
     "example_name": "set_appled",
@@ -30,7 +30,7 @@
     "errors": []
   },
   {
-    "file": "PUT.request.set_appled_solid_green.PROPOSED.json",
+    "file": "PUT/request.set_appled_solid_green.PROPOSED.json",
     "method": "PUT",
     "direction": "request",
     "example_name": "set_appled_solid_green",
@@ -40,7 +40,7 @@
     "errors": []
   },
   {
-    "file": "PUT.request.set_appled_off.PROPOSED.json",
+    "file": "PUT/request.set_appled_off.PROPOSED.json",
     "method": "PUT",
     "direction": "request",
     "example_name": "set_appled_off",

@@ -1,6 +1,6 @@
 [
   {
-    "file": "PUT.request.set_refreshCertificate_server.json",
+    "file": "PUT/request.set_refreshCertificate_server.json",
     "method": "PUT",
     "direction": "request",
     "example_name": "set_refreshCertificate_server",

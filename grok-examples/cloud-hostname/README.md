@@ -9,11 +9,22 @@ _Source priority: Grok audit workbook_
 
 > **Note.** Request field is `hostname`; response field is `hostName`.
 
+
+## Method folders
+
+Examples are split by HTTP method:
+
+```
+cloud-hostname/
+  GET/     # GET request/response examples
+  PUT/     # PUT request/response examples
+  DELETE/  # when present
+```
 | File | Method | Direction | Example name | Origin | Valid | Summary |
 |---|---|---|---|---|---|---|
-| `GET.response.200.configured.PROPOSED.json` | GET | response 200 | `configured` | proposed | yes | Current hostname (Grok suggested fxr90-reader-01; aligned to PUT example) |
-| `PUT.request.set_hostName.json` | PUT | request | `set_hostName` | in-spec | yes |  |
-| `PUT.request.set_hostName_lab.PROPOSED.json` | PUT | request | `set_hostName_lab` | proposed | yes | Alternate hostname style (Grok Nice-to-Have) |
+| `GET/response.200.configured.PROPOSED.json` | GET | response 200 | `configured` | proposed | yes | Current hostname (Grok suggested fxr90-reader-01; aligned to PUT example) |
+| `PUT/request.set_hostName.json` | PUT | request | `set_hostName` | in-spec | yes |  |
+| `PUT/request.set_hostName_lab.PROPOSED.json` | PUT | request | `set_hostName_lab` | proposed | yes | Alternate hostname style (Grok Nice-to-Have) |
 
 ## Trying these against a reader
 
@@ -27,7 +38,7 @@ curl -sk -X GET "https://$READER/cloud/hostName" \
 curl -sk -X PUT "https://$READER/cloud/hostName" \
   -H "Authorization: Bearer $TOKEN" \
   -H "Content-Type: application/json" \
-  -d @PUT.request.set_hostName.json
+  -d @PUT/request.set_hostName.json
 
 ```
 

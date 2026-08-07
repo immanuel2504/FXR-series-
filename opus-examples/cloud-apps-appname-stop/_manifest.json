@@ -1,6 +1,6 @@
 [
   {
-    "file": "PUT.request.set_stopUserapp.json",
+    "file": "PUT/request.set_stopUserapp.json",
     "method": "PUT",
     "direction": "request",
     "example_name": "set_stopUserapp",

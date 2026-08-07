@@ -4,6 +4,17 @@
 
 0 example(s) exported from the spec, 0 proposed.
 
+
+## Method folders
+
+Examples are split by HTTP method:
+
+```
+cloud-reboot/
+  GET/     # GET request/response examples
+  PUT/     # PUT request/response examples
+  DELETE/  # when present
+```
 | File | Method | Direction | Example name | Origin | Valid | Summary |
 |---|---|---|---|---|---|---|
 

@@ -1,6 +1,6 @@
 [
   {
-    "file": "GET.response.200.enabled.PROPOSED.json",
+    "file": "GET/response.200.enabled.PROPOSED.json",
     "method": "GET",
     "direction": "response 200",
     "example_name": "enabled",
@@ -10,7 +10,7 @@
     "errors": []
   },
   {
-    "file": "GET.response.200.disabled.PROPOSED.json",
+    "file": "GET/response.200.disabled.PROPOSED.json",
     "method": "GET",
     "direction": "response 200",
     "example_name": "disabled",
@@ -20,7 +20,7 @@
     "errors": []
   },
   {
-    "file": "PUT.request.set_preSelection.json",
+    "file": "PUT/request.set_preSelection.json",
     "method": "PUT",
     "direction": "request",
     "example_name": "set_preSelection",
@@ -30,7 +30,7 @@
     "errors": []
   },
   {
-    "file": "PUT.request.enable_preSelection.PROPOSED.json",
+    "file": "PUT/request.enable_preSelection.PROPOSED.json",
     "method": "PUT",
     "direction": "request",
     "example_name": "enable_preSelection",
@@ -40,7 +40,7 @@
     "errors": []
   },
   {
-    "file": "PUT.request.disable_preSelection.PROPOSED.json",
+    "file": "PUT/request.disable_preSelection.PROPOSED.json",
     "method": "PUT",
     "direction": "request",
     "example_name": "disable_preSelection",

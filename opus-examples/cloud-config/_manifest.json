@@ -1,6 +1,6 @@
 [
   {
-    "file": "GET.response.200.inline.json",
+    "file": "GET/response.200.inline.json",
     "method": "GET",
     "direction": "response 200",
     "example_name": "inline",
@@ -12,7 +12,7 @@
     ]
   },
   {
-    "file": "GET.response.200.gpio_led_not_configured.PROPOSED.json",
+    "file": "GET/response.200.gpio_led_not_configured.PROPOSED.json",
     "method": "GET",
     "direction": "response 200",
     "example_name": "gpio_led_not_configured",
@@ -22,7 +22,7 @@
     "errors": []
   },
   {
-    "file": "PUT.request.set_config_data_mqtt_async.json",
+    "file": "PUT/request.set_config_data_mqtt_async.json",
     "method": "PUT",
     "direction": "request",
     "example_name": "set_config_data_mqtt_async",
@@ -32,7 +32,7 @@
     "errors": []
   },
   {
-    "file": "PUT.request.set_config_data_aws.json",
+    "file": "PUT/request.set_config_data_aws.json",
     "method": "PUT",
     "direction": "request",
     "example_name": "set_config_data_aws",
@@ -42,7 +42,7 @@
     "errors": []
   },
   {
-    "file": "PUT.request.set_config_data_azure_mqtt.json",
+    "file": "PUT/request.set_config_data_azure_mqtt.json",
     "method": "PUT",
     "direction": "request",
     "example_name": "set_config_data_azure_mqtt",
@@ -52,7 +52,7 @@
     "errors": []
   },
   {
-    "file": "PUT.request.set_config_data_clear.json",
+    "file": "PUT/request.set_config_data_clear.json",
     "method": "PUT",
     "direction": "request",
     "example_name": "set_config_data_clear",
@@ -62,7 +62,7 @@
     "errors": []
   },
   {
-    "file": "PUT.request.set_config_data_httpPost.json",
+    "file": "PUT/request.set_config_data_httpPost.json",
     "method": "PUT",
     "direction": "request",
     "example_name": "set_config_data_httpPost",
@@ -72,7 +72,7 @@
     "errors": []
   },
   {
-    "file": "PUT.request.set_config_data_mqtt.json",
+    "file": "PUT/request.set_config_data_mqtt.json",
     "method": "PUT",
     "direction": "request",
     "example_name": "set_config_data_mqtt",
@@ -82,7 +82,7 @@
     "errors": []
   },
   {
-    "file": "PUT.request.set_config_data_tcp_ip.json",
+    "file": "PUT/request.set_config_data_tcp_ip.json",
     "method": "PUT",
     "direction": "request",
     "example_name": "set_config_data_tcp_ip",
@@ -92,7 +92,7 @@
     "errors": []
   },
   {
-    "file": "PUT.request.set_config_data_websocket.json",
+    "file": "PUT/request.set_config_data_websocket.json",
     "method": "PUT",
     "direction": "request",
     "example_name": "set_config_data_websocket",
@@ -102,7 +102,7 @@
     "errors": []
   },
   {
-    "file": "PUT.request.set_config_global_batching.json",
+    "file": "PUT/request.set_config_global_batching.json",
     "method": "PUT",
     "direction": "request",
     "example_name": "set_config_global_batching",
@@ -112,7 +112,7 @@
     "errors": []
   },
   {
-    "file": "PUT.request.set_config_global_retention.json",
+    "file": "PUT/request.set_config_global_retention.json",
     "method": "PUT",
     "direction": "request",
     "example_name": "set_config_global_retention",
@@ -122,7 +122,7 @@
     "errors": []
   },
   {
-    "file": "PUT.request.set_config_management_events.json",
+    "file": "PUT/request.set_config_management_events.json",
     "method": "PUT",
     "direction": "request",
     "example_name": "set_config_management_events",
@@ -132,7 +132,7 @@
     "errors": []
   },
   {
-    "file": "PUT.request.set_config_gpio_led.json",
+    "file": "PUT/request.set_config_gpio_led.json",
     "method": "PUT",
     "direction": "request",
     "example_name": "set_config_gpio_led",

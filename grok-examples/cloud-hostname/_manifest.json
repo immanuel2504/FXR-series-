@@ -1,6 +1,6 @@
 [
   {
-    "file": "GET.response.200.configured.PROPOSED.json",
+    "file": "GET/response.200.configured.PROPOSED.json",
     "method": "GET",
     "direction": "response 200",
     "example_name": "configured",
@@ -10,7 +10,7 @@
     "errors": []
   },
   {
-    "file": "PUT.request.set_hostName.json",
+    "file": "PUT/request.set_hostName.json",
     "method": "PUT",
     "direction": "request",
     "example_name": "set_hostName",
@@ -20,7 +20,7 @@
     "errors": []
   },
   {
-    "file": "PUT.request.set_hostName_lab.PROPOSED.json",
+    "file": "PUT/request.set_hostName_lab.PROPOSED.json",
     "method": "PUT",
     "direction": "request",
     "example_name": "set_hostName_lab",

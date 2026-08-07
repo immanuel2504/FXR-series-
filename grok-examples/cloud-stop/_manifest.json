@@ -1,6 +1,6 @@
 [
   {
-    "file": "PUT.request.stop_RFID_default.json",
+    "file": "PUT/request.stop_RFID_default.json",
     "method": "PUT",
     "direction": "request",
     "example_name": "stop_RFID_default",
@@ -10,7 +10,7 @@
     "errors": []
   },
   {
-    "file": "PUT.request.stop_RFID_explicit.json",
+    "file": "PUT/request.stop_RFID_explicit.json",
     "method": "PUT",
     "direction": "request",
     "example_name": "stop_RFID_explicit",
@@ -20,7 +20,7 @@
     "errors": []
   },
   {
-    "file": "PUT.request.stop_BLE_only.json",
+    "file": "PUT/request.stop_BLE_only.json",
     "method": "PUT",
     "direction": "request",
     "example_name": "stop_BLE_only",
@@ -30,7 +30,7 @@
     "errors": []
   },
   {
-    "file": "PUT.request.stop_BLE_and_RFID.json",
+    "file": "PUT/request.stop_BLE_and_RFID.json",
     "method": "PUT",
     "direction": "request",
     "example_name": "stop_BLE_and_RFID",

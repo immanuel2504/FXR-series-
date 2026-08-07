@@ -7,14 +7,25 @@ _Source priority: Grok audit workbook_
 
 1 example(s) exported from the spec, 5 proposed (Grok gaps).
 
+
+## Method folders
+
+Examples are split by HTTP method:
+
+```
+cloud-certificates/
+  GET/     # GET request/response examples
+  PUT/     # PUT request/response examples
+  DELETE/  # when present
+```
 | File | Method | Direction | Example name | Origin | Valid | Summary |
 |---|---|---|---|---|---|---|
-| `GET.response.200.installed.PROPOSED.json` | GET | response 200 | `installed` | proposed | yes | Installed list (Grok Single Missing / Nice-to-Have) |
-| `GET.response.200.none_installed.PROPOSED.json` | GET | response 200 | `none_installed` | proposed | yes | Empty list |
-| `PUT.request.set_updateCertificate.json` | PUT | request | `set_updateCertificate` | in-spec | yes |  |
-| `PUT.request.set_updateCertificate_client.PROPOSED.json` | PUT | request | `set_updateCertificate_client` | proposed | yes | Client cert for mTLS MQTT (Grok High #5) |
-| `PUT.request.set_updateCertificate_app.PROPOSED.json` | PUT | request | `set_updateCertificate_app` | proposed | yes | App certificate, no download auth |
-| `PUT.request.set_updateCertificate_inline_pem.PROPOSED.json` | PUT | request | `set_updateCertificate_inline_pem` | proposed | yes | Inline CA content |
+| `GET/response.200.installed.PROPOSED.json` | GET | response 200 | `installed` | proposed | yes | Installed list (Grok Single Missing / Nice-to-Have) |
+| `GET/response.200.none_installed.PROPOSED.json` | GET | response 200 | `none_installed` | proposed | yes | Empty list |
+| `PUT/request.set_updateCertificate.json` | PUT | request | `set_updateCertificate` | in-spec | yes |  |
+| `PUT/request.set_updateCertificate_client.PROPOSED.json` | PUT | request | `set_updateCertificate_client` | proposed | yes | Client cert for mTLS MQTT (Grok High #5) |
+| `PUT/request.set_updateCertificate_app.PROPOSED.json` | PUT | request | `set_updateCertificate_app` | proposed | yes | App certificate, no download auth |
+| `PUT/request.set_updateCertificate_inline_pem.PROPOSED.json` | PUT | request | `set_updateCertificate_inline_pem` | proposed | yes | Inline CA content |
 
 ## Trying these against a reader
 
@@ -28,7 +39,7 @@ curl -sk -X GET "https://$READER/cloud/certificates" \
 curl -sk -X PUT "https://$READER/cloud/certificates" \
   -H "Authorization: Bearer $TOKEN" \
   -H "Content-Type: application/json" \
-  -d @PUT.request.set_updateCertificate.json
+  -d @PUT/request.set_updateCertificate.json
 
 ```
 

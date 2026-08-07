@@ -1,6 +1,6 @@
 [
   {
-    "file": "PUT.request.set_startUserapp.json",
+    "file": "PUT/request.set_startUserapp.json",
     "method": "PUT",
     "direction": "request",
     "example_name": "set_startUserapp",

@@ -6,12 +6,23 @@
 
 > **Note.** The empty `{}` example is a meaningful default (stops RFID only). Keep it.
 
+
+## Method folders
+
+Examples are split by HTTP method:
+
+```
+cloud-stop/
+  GET/     # GET request/response examples
+  PUT/     # PUT request/response examples
+  DELETE/  # when present
+```
 | File | Method | Direction | Example name | Origin | Valid | Summary |
 |---|---|---|---|---|---|---|
-| `PUT.request.stop_RFID_default.json` | PUT | request | `stop_RFID_default` | in-spec | yes |  |
-| `PUT.request.stop_RFID_explicit.json` | PUT | request | `stop_RFID_explicit` | in-spec | yes |  |
-| `PUT.request.stop_BLE_only.json` | PUT | request | `stop_BLE_only` | in-spec | yes |  |
-| `PUT.request.stop_BLE_and_RFID.json` | PUT | request | `stop_BLE_and_RFID` | in-spec | yes |  |
+| `PUT/request.stop_RFID_default.json` | PUT | request | `stop_RFID_default` | in-spec | yes |  |
+| `PUT/request.stop_RFID_explicit.json` | PUT | request | `stop_RFID_explicit` | in-spec | yes |  |
+| `PUT/request.stop_BLE_only.json` | PUT | request | `stop_BLE_only` | in-spec | yes |  |
+| `PUT/request.stop_BLE_and_RFID.json` | PUT | request | `stop_BLE_and_RFID` | in-spec | yes |  |
 
 ## Trying these against a reader
 
@@ -22,7 +33,7 @@ TOKEN=$(curl -sk -u admin:PASSWORD https://$READER/cloud/localRestLogin | jq -r 
 curl -sk -X PUT "https://$READER/cloud/stop" \
   -H "Authorization: Bearer $TOKEN" \
   -H "Content-Type: application/json" \
-  -d @PUT.request.stop_RFID_default.json
+  -d @PUT/request.stop_RFID_default.json
 
 ```
 

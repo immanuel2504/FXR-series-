@@ -5,12 +5,23 @@
 
 2 example(s) exported from the spec, 2 proposed.
 
+
+## Method folders
+
+Examples are split by HTTP method:
+
+```
+cloud-logs/
+  GET/     # GET request/response examples
+  PUT/     # PUT request/response examples
+  DELETE/  # when present
+```
 | File | Method | Direction | Example name | Origin | Valid | Summary |
 |---|---|---|---|---|---|---|
-| `GET.response.200.inline.json` | GET | response 200 | `inline` | in-spec | yes |  |
-| `PUT.request.set_logs.json` | PUT | request | `set_logs` | in-spec | yes |  |
-| `PUT.request.set_logs_debug_all.PROPOSED.json` | PUT | request | `set_logs_debug_all` | proposed | yes | DEBUG on both components with packet logging on |
-| `PUT.request.set_logs_back_to_info.PROPOSED.json` | PUT | request | `set_logs_back_to_info` | proposed | yes | Return to INFO and stop packet logging |
+| `GET/response.200.inline.json` | GET | response 200 | `inline` | in-spec | yes |  |
+| `PUT/request.set_logs.json` | PUT | request | `set_logs` | in-spec | yes |  |
+| `PUT/request.set_logs_debug_all.PROPOSED.json` | PUT | request | `set_logs_debug_all` | proposed | yes | DEBUG on both components with packet logging on |
+| `PUT/request.set_logs_back_to_info.PROPOSED.json` | PUT | request | `set_logs_back_to_info` | proposed | yes | Return to INFO and stop packet logging |
 
 ## Trying these against a reader
 
@@ -24,7 +35,7 @@ curl -sk -X GET "https://$READER/cloud/logs" \
 curl -sk -X PUT "https://$READER/cloud/logs" \
   -H "Authorization: Bearer $TOKEN" \
   -H "Content-Type: application/json" \
-  -d @PUT.request.set_logs.json
+  -d @PUT/request.set_logs.json
 
 ```
 

@@ -7,12 +7,23 @@ _Source priority: Grok audit workbook_
 
 2 example(s) exported from the spec, 2 proposed (Grok gaps).
 
+
+## Method folders
+
+Examples are split by HTTP method:
+
+```
+cloud-ntpserver/
+  GET/     # GET request/response examples
+  PUT/     # PUT request/response examples
+  DELETE/  # when present
+```
 | File | Method | Direction | Example name | Origin | Valid | Summary |
 |---|---|---|---|---|---|---|
-| `GET.response.200.configured.PROPOSED.json` | GET | response 200 | `configured` | proposed | yes | Primary NTP (Grok Single Missing #4) |
-| `PUT.request.set_ntpServer.json` | PUT | request | `set_ntpServer` | in-spec | yes |  |
-| `PUT.request.set_ntpServer_legacy.json` | PUT | request | `set_ntpServer_legacy` | in-spec | yes |  |
-| `PUT.request.set_ntpServer_single.PROPOSED.json` | PUT | request | `set_ntpServer_single` | proposed | yes | Primary only (Grok Nice Multi polish) |
+| `GET/response.200.configured.PROPOSED.json` | GET | response 200 | `configured` | proposed | yes | Primary NTP (Grok Single Missing #4) |
+| `PUT/request.set_ntpServer.json` | PUT | request | `set_ntpServer` | in-spec | yes |  |
+| `PUT/request.set_ntpServer_legacy.json` | PUT | request | `set_ntpServer_legacy` | in-spec | yes |  |
+| `PUT/request.set_ntpServer_single.PROPOSED.json` | PUT | request | `set_ntpServer_single` | proposed | yes | Primary only (Grok Nice Multi polish) |
 
 ## Trying these against a reader
 
@@ -26,7 +37,7 @@ curl -sk -X GET "https://$READER/cloud/ntpServer" \
 curl -sk -X PUT "https://$READER/cloud/ntpServer" \
   -H "Authorization: Bearer $TOKEN" \
   -H "Content-Type: application/json" \
-  -d @PUT.request.set_ntpServer.json
+  -d @PUT/request.set_ntpServer.json
 
 ```
 

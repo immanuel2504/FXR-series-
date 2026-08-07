@@ -7,11 +7,22 @@
 
 > **Note.** UpdateNtpServerRequest is a oneOf: `{server, server2}` or the legacy `{server1, server2}`. Both existing examples are needed - do not collapse them.
 
+
+## Method folders
+
+Examples are split by HTTP method:
+
+```
+cloud-ntpserver/
+  GET/     # GET request/response examples
+  PUT/     # PUT request/response examples
+  DELETE/  # when present
+```
 | File | Method | Direction | Example name | Origin | Valid | Summary |
 |---|---|---|---|---|---|---|
-| `GET.response.200.configured.PROPOSED.json` | GET | response 200 | `configured` | proposed | yes | Primary NTP server |
-| `PUT.request.set_ntpServer.json` | PUT | request | `set_ntpServer` | in-spec | yes |  |
-| `PUT.request.set_ntpServer_legacy.json` | PUT | request | `set_ntpServer_legacy` | in-spec | yes |  |
+| `GET/response.200.configured.PROPOSED.json` | GET | response 200 | `configured` | proposed | yes | Primary NTP server |
+| `PUT/request.set_ntpServer.json` | PUT | request | `set_ntpServer` | in-spec | yes |  |
+| `PUT/request.set_ntpServer_legacy.json` | PUT | request | `set_ntpServer_legacy` | in-spec | yes |  |
 
 ## Trying these against a reader
 
@@ -25,7 +36,7 @@ curl -sk -X GET "https://$READER/cloud/ntpServer" \
 curl -sk -X PUT "https://$READER/cloud/ntpServer" \
   -H "Authorization: Bearer $TOKEN" \
   -H "Content-Type: application/json" \
-  -d @PUT.request.set_ntpServer.json
+  -d @PUT/request.set_ntpServer.json
 
 ```
 

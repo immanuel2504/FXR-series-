@@ -1,6 +1,6 @@
 [
   {
-    "file": "PUT.request.set_reqToUserapp.json",
+    "file": "PUT/request.set_reqToUserapp.json",
     "method": "PUT",
     "direction": "request",
     "example_name": "set_reqToUserapp",
@@ -10,7 +10,7 @@
     "errors": []
   },
   {
-    "file": "PUT.request.set_reqToUserapp_command.PROPOSED.json",
+    "file": "PUT/request.set_reqToUserapp_command.PROPOSED.json",
     "method": "PUT",
     "direction": "request",
     "example_name": "set_reqToUserapp_command",
@@ -20,7 +20,7 @@
     "errors": []
   },
   {
-    "file": "PUT.request.set_reqToUserapp_reload.PROPOSED.json",
+    "file": "PUT/request.set_reqToUserapp_reload.PROPOSED.json",
     "method": "PUT",
     "direction": "request",
     "example_name": "set_reqToUserapp_reload",
@@ -30,7 +30,7 @@
     "errors": []
   },
   {
-    "file": "PUT.response.200.app_reply.PROPOSED.json",
+    "file": "PUT/response.200.app_reply.PROPOSED.json",
     "method": "PUT",
     "direction": "response 200",
     "example_name": "app_reply",

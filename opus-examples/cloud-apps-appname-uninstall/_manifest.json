@@ -1,6 +1,6 @@
 [
   {
-    "file": "PUT.request.set_uninstallUserapp.json",
+    "file": "PUT/request.set_uninstallUserapp.json",
     "method": "PUT",
     "direction": "request",
     "example_name": "set_uninstallUserapp",

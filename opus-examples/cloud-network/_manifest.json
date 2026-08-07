@@ -1,6 +1,6 @@
 [
   {
-    "file": "GET.response.200.Ethernet.json",
+    "file": "GET/response.200.Ethernet.json",
     "method": "GET",
     "direction": "response 200",
     "example_name": "Ethernet",
@@ -12,7 +12,7 @@
     ]
   },
   {
-    "file": "GET.response.200.WiFi.json",
+    "file": "GET/response.200.WiFi.json",
     "method": "GET",
     "direction": "response 200",
     "example_name": "WiFi",
@@ -24,7 +24,7 @@
     ]
   },
   {
-    "file": "GET.response.200.Bluetooth.json",
+    "file": "GET/response.200.Bluetooth.json",
     "method": "GET",
     "direction": "response 200",
     "example_name": "Bluetooth",
@@ -34,7 +34,7 @@
     "errors": []
   },
   {
-    "file": "GET.response.200.WAN.json",
+    "file": "GET/response.200.WAN.json",
     "method": "GET",
     "direction": "response 200",
     "example_name": "WAN",
@@ -44,7 +44,7 @@
     "errors": []
   },
   {
-    "file": "GET.response.200.Hotspot.json",
+    "file": "GET/response.200.Hotspot.json",
     "method": "GET",
     "direction": "response 200",
     "example_name": "Hotspot",
@@ -54,7 +54,7 @@
     "errors": []
   },
   {
-    "file": "PUT.request.set_Network_ethernet_dhcp.json",
+    "file": "PUT/request.set_Network_ethernet_dhcp.json",
     "method": "PUT",
     "direction": "request",
     "example_name": "set_Network_ethernet_dhcp",
@@ -64,7 +64,7 @@
     "errors": []
   },
   {
-    "file": "PUT.request.set_Network_ethernet_static.json",
+    "file": "PUT/request.set_Network_ethernet_static.json",
     "method": "PUT",
     "direction": "request",
     "example_name": "set_Network_ethernet_static",
@@ -76,7 +76,7 @@
     ]
   },
   {
-    "file": "PUT.request.set_Network_ethernet_static_8021x_tls.json",
+    "file": "PUT/request.set_Network_ethernet_static_8021x_tls.json",
     "method": "PUT",
     "direction": "request",
     "example_name": "set_Network_ethernet_static_8021x_tls",
@@ -88,7 +88,7 @@
     ]
   },
   {
-    "file": "PUT.request.set_Network_ethernet_dhcp_8021x_tls.json",
+    "file": "PUT/request.set_Network_ethernet_dhcp_8021x_tls.json",
     "method": "PUT",
     "direction": "request",
     "example_name": "set_Network_ethernet_dhcp_8021x_tls",
@@ -98,7 +98,7 @@
     "errors": []
   },
   {
-    "file": "PUT.request.set_Network_ethernet_dhcp_8021x_ttls_mschapv2.json",
+    "file": "PUT/request.set_Network_ethernet_dhcp_8021x_ttls_mschapv2.json",
     "method": "PUT",
     "direction": "request",
     "example_name": "set_Network_ethernet_dhcp_8021x_ttls_mschapv2",
@@ -108,7 +108,7 @@
     "errors": []
   },
   {
-    "file": "PUT.request.set_Network_ethernet_dhcp_8021x_peap_mschapv2.json",
+    "file": "PUT/request.set_Network_ethernet_dhcp_8021x_peap_mschapv2.json",
     "method": "PUT",
     "direction": "request",
     "example_name": "set_Network_ethernet_dhcp_8021x_peap_mschapv2",
@@ -118,7 +118,7 @@
     "errors": []
   },
   {
-    "file": "PUT.request.set_Network_wifi_static.json",
+    "file": "PUT/request.set_Network_wifi_static.json",
     "method": "PUT",
     "direction": "request",
     "example_name": "set_Network_wifi_static",
@@ -130,7 +130,7 @@
     ]
   },
   {
-    "file": "PUT.request.set_Network_wifi_dhcp.json",
+    "file": "PUT/request.set_Network_wifi_dhcp.json",
     "method": "PUT",
     "direction": "request",
     "example_name": "set_Network_wifi_dhcp",
@@ -140,7 +140,7 @@
     "errors": []
   },
   {
-    "file": "PUT.request.set_Network_wifi_security_wpa2_personal.json",
+    "file": "PUT/request.set_Network_wifi_security_wpa2_personal.json",
     "method": "PUT",
     "direction": "request",
     "example_name": "set_Network_wifi_security_wpa2_personal",
@@ -150,7 +150,7 @@
     "errors": []
   },
   {
-    "file": "PUT.request.set_Network_wifi_wpa2_enterprise_tls.json",
+    "file": "PUT/request.set_Network_wifi_wpa2_enterprise_tls.json",
     "method": "PUT",
     "direction": "request",
     "example_name": "set_Network_wifi_wpa2_enterprise_tls",
@@ -160,7 +160,7 @@
     "errors": []
   },
   {
-    "file": "PUT.request.set_Network_wifi_wpa3_enterprise_ttls_mschapv2.json",
+    "file": "PUT/request.set_Network_wifi_wpa3_enterprise_ttls_mschapv2.json",
     "method": "PUT",
     "direction": "request",
     "example_name": "set_Network_wifi_wpa3_enterprise_ttls_mschapv2",
@@ -170,7 +170,7 @@
     "errors": []
   },
   {
-    "file": "PUT.request.set_Network_wifi_wpa2_enterprise_peap_tls.json",
+    "file": "PUT/request.set_Network_wifi_wpa2_enterprise_peap_tls.json",
     "method": "PUT",
     "direction": "request",
     "example_name": "set_Network_wifi_wpa2_enterprise_peap_tls",
@@ -180,7 +180,7 @@
     "errors": []
   },
   {
-    "file": "PUT.request.set_Network_wifi_wpa2_enterprise_ttls_tls.json",
+    "file": "PUT/request.set_Network_wifi_wpa2_enterprise_ttls_tls.json",
     "method": "PUT",
     "direction": "request",
     "example_name": "set_Network_wifi_wpa2_enterprise_ttls_tls",
@@ -190,7 +190,7 @@
     "errors": []
   },
   {
-    "file": "PUT.request.set_Network_wifi_wpa3_enterprise_peap_mschapv2.json",
+    "file": "PUT/request.set_Network_wifi_wpa3_enterprise_peap_mschapv2.json",
     "method": "PUT",
     "direction": "request",
     "example_name": "set_Network_wifi_wpa3_enterprise_peap_mschapv2",
@@ -200,7 +200,7 @@
     "errors": []
   },
   {
-    "file": "PUT.request.set_Network_bluetooth.json",
+    "file": "PUT/request.set_Network_bluetooth.json",
     "method": "PUT",
     "direction": "request",
     "example_name": "set_Network_bluetooth",
@@ -210,7 +210,7 @@
     "errors": []
   },
   {
-    "file": "PUT.request.set_Network_wan.json",
+    "file": "PUT/request.set_Network_wan.json",
     "method": "PUT",
     "direction": "request",
     "example_name": "set_Network_wan",
@@ -220,7 +220,7 @@
     "errors": []
   },
   {
-    "file": "PUT.request.set_Network_hotspot.json",
+    "file": "PUT/request.set_Network_hotspot.json",
     "method": "PUT",
     "direction": "request",
     "example_name": "set_Network_hotspot",

@@ -6,10 +6,21 @@ _Source priority: Grok audit workbook_
 
 0 example(s) exported from the spec, 2 proposed (Grok gaps).
 
+
+## Method folders
+
+Examples are split by HTTP method:
+
+```
+cloud-readerlocation/
+  GET/     # GET request/response examples
+  PUT/     # PUT request/response examples
+  DELETE/  # when present
+```
 | File | Method | Direction | Example name | Origin | Valid | Summary |
 |---|---|---|---|---|---|---|
-| `GET.response.200.fix_acquired.PROPOSED.json` | GET | response 200 | `fix_acquired` | proposed | yes | GPS fix — lat/long are strings in the schema |
-| `GET.response.200.no_fix.PROPOSED.json` | GET | response 200 | `no_fix` | proposed | yes | No satellites locked |
+| `GET/response.200.fix_acquired.PROPOSED.json` | GET | response 200 | `fix_acquired` | proposed | yes | GPS fix — lat/long are strings in the schema |
+| `GET/response.200.no_fix.PROPOSED.json` | GET | response 200 | `no_fix` | proposed | yes | No satellites locked |
 
 ## Trying these against a reader
 

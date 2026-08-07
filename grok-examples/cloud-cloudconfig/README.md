@@ -8,13 +8,24 @@ _Source priority: Grok audit workbook_
 
 > **Note.** Grok High priority: only one import sample in the spec. Proposed MQTT / AWS / Azure / httpPost variants mirror PUT /cloud/config connection types under endpointConfig.
 
+
+## Method folders
+
+Examples are split by HTTP method:
+
+```
+cloud-cloudconfig/
+  GET/     # GET request/response examples
+  PUT/     # PUT request/response examples
+  DELETE/  # when present
+```
 | File | Method | Direction | Example name | Origin | Valid | Summary |
 |---|---|---|---|---|---|---|
-| `PUT.request.set_importCloudConfig.json` | PUT | request | `set_importCloudConfig` | in-spec | yes |  |
-| `PUT.request.set_importCloudConfig_mqtt.PROPOSED.json` | PUT | request | `set_importCloudConfig_mqtt` | proposed | yes | MQTT data plane import (Grok: add MQTT/AWS/Azure variants) |
-| `PUT.request.set_importCloudConfig_aws.PROPOSED.json` | PUT | request | `set_importCloudConfig_aws` | proposed | yes | AWS IoT mqtt-AWS data plane |
-| `PUT.request.set_importCloudConfig_azure.PROPOSED.json` | PUT | request | `set_importCloudConfig_azure` | proposed | yes | Azure IoT Hub mqtt-AZURE data plane |
-| `PUT.request.set_importCloudConfig_httpPost.PROPOSED.json` | PUT | request | `set_importCloudConfig_httpPost` | proposed | yes | HTTP POST webhook data plane |
+| `PUT/request.set_importCloudConfig.json` | PUT | request | `set_importCloudConfig` | in-spec | yes |  |
+| `PUT/request.set_importCloudConfig_mqtt.PROPOSED.json` | PUT | request | `set_importCloudConfig_mqtt` | proposed | yes | MQTT data plane import (Grok: add MQTT/AWS/Azure variants) |
+| `PUT/request.set_importCloudConfig_aws.PROPOSED.json` | PUT | request | `set_importCloudConfig_aws` | proposed | yes | AWS IoT mqtt-AWS data plane |
+| `PUT/request.set_importCloudConfig_azure.PROPOSED.json` | PUT | request | `set_importCloudConfig_azure` | proposed | yes | Azure IoT Hub mqtt-AZURE data plane |
+| `PUT/request.set_importCloudConfig_httpPost.PROPOSED.json` | PUT | request | `set_importCloudConfig_httpPost` | proposed | yes | HTTP POST webhook data plane |
 
 ## Trying these against a reader
 
@@ -25,7 +36,7 @@ TOKEN=$(curl -sk -u admin:PASSWORD https://$READER/cloud/localRestLogin | jq -r 
 curl -sk -X PUT "https://$READER/cloud/cloudConfig" \
   -H "Authorization: Bearer $TOKEN" \
   -H "Content-Type: application/json" \
-  -d @PUT.request.set_importCloudConfig.json
+  -d @PUT/request.set_importCloudConfig.json
 
 ```
 

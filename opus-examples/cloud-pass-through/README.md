@@ -4,11 +4,22 @@
 
 2 example(s) exported from the spec, 1 proposed.
 
+
+## Method folders
+
+Examples are split by HTTP method:
+
+```
+cloud-pass-through/
+  GET/     # GET request/response examples
+  PUT/     # PUT request/response examples
+  DELETE/  # when present
+```
 | File | Method | Direction | Example name | Origin | Valid | Summary |
 |---|---|---|---|---|---|---|
-| `PUT.request.set_passthru.json` | PUT | request | `set_passthru` | in-spec | yes |  |
-| `PUT.request.status.json` | PUT | request | `status` | in-spec | yes |  |
-| `PUT.response.200.rc_status.PROPOSED.json` | PUT | response 200 | `rc_status` | proposed | yes | Raw reply for component RC, payload 'status' |
+| `PUT/request.set_passthru.json` | PUT | request | `set_passthru` | in-spec | yes |  |
+| `PUT/request.status.json` | PUT | request | `status` | in-spec | yes |  |
+| `PUT/response.200.rc_status.PROPOSED.json` | PUT | response 200 | `rc_status` | proposed | yes | Raw reply for component RC, payload 'status' |
 
 ## Trying these against a reader
 
@@ -19,7 +30,7 @@ TOKEN=$(curl -sk -u admin:PASSWORD https://$READER/cloud/localRestLogin | jq -r 
 curl -sk -X PUT "https://$READER/cloud/pass-through" \
   -H "Authorization: Bearer $TOKEN" \
   -H "Content-Type: application/json" \
-  -d @PUT.request.set_passthru.json
+  -d @PUT/request.set_passthru.json
 
 ```
 

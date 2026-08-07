@@ -6,9 +6,20 @@ _Source priority: Grok audit workbook_
 
 0 example(s) exported from the spec, 1 proposed (Grok gaps).
 
+
+## Method folders
+
+Examples are split by HTTP method:
+
+```
+cloud-reboot/
+  GET/     # GET request/response examples
+  PUT/     # PUT request/response examples
+  DELETE/  # when present
+```
 | File | Method | Direction | Example name | Origin | Valid | Summary |
 |---|---|---|---|---|---|---|
-| `PUT.response.200.success.PROPOSED.json` | PUT | response 200 | `success` | proposed | yes | Empty string on success (Grok Single Missing #18) |
+| `PUT/response.200.success.PROPOSED.json` | PUT | response 200 | `success` | proposed | yes | Empty string on success (Grok Single Missing #18) |
 
 ## Trying these against a reader
 

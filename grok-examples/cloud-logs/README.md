@@ -7,12 +7,23 @@ _Source priority: Grok audit workbook_
 
 2 example(s) exported from the spec, 2 proposed (Grok gaps).
 
+
+## Method folders
+
+Examples are split by HTTP method:
+
+```
+cloud-logs/
+  GET/     # GET request/response examples
+  PUT/     # PUT request/response examples
+  DELETE/  # when present
+```
 | File | Method | Direction | Example name | Origin | Valid | Summary |
 |---|---|---|---|---|---|---|
-| `GET.response.200.inline.json` | GET | response 200 | `inline` | in-spec | yes |  |
-| `PUT.request.set_logs.json` | PUT | request | `set_logs` | in-spec | yes |  |
-| `PUT.request.set_logs_debug_all.PROPOSED.json` | PUT | request | `set_logs_debug_all` | proposed | yes | DEBUG + packet log on (Grok Medium #11) |
-| `PUT.request.set_logs_back_to_info.PROPOSED.json` | PUT | request | `set_logs_back_to_info` | proposed | yes | INFO + packet log off |
+| `GET/response.200.inline.json` | GET | response 200 | `inline` | in-spec | yes |  |
+| `PUT/request.set_logs.json` | PUT | request | `set_logs` | in-spec | yes |  |
+| `PUT/request.set_logs_debug_all.PROPOSED.json` | PUT | request | `set_logs_debug_all` | proposed | yes | DEBUG + packet log on (Grok Medium #11) |
+| `PUT/request.set_logs_back_to_info.PROPOSED.json` | PUT | request | `set_logs_back_to_info` | proposed | yes | INFO + packet log off |
 
 ## Trying these against a reader
 
@@ -26,7 +37,7 @@ curl -sk -X GET "https://$READER/cloud/logs" \
 curl -sk -X PUT "https://$READER/cloud/logs" \
   -H "Authorization: Bearer $TOKEN" \
   -H "Content-Type: application/json" \
-  -d @PUT.request.set_logs.json
+  -d @PUT/request.set_logs.json
 
 ```
 

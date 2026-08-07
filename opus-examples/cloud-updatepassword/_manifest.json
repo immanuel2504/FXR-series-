@@ -1,6 +1,6 @@
 [
   {
-    "file": "PUT.request.set_password.json",
+    "file": "PUT/request.set_password.json",
     "method": "PUT",
     "direction": "request",
     "example_name": "set_password",
@@ -10,7 +10,7 @@
     "errors": []
   },
   {
-    "file": "PUT.request.set_password_rfidadm.json",
+    "file": "PUT/request.set_password_rfidadm.json",
     "method": "PUT",
     "direction": "request",
     "example_name": "set_password_rfidadm",
