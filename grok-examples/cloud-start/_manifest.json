@@ -1,0 +1,62 @@
+[
+  {
+    "file": "PUT.request.start_Inventory.json",
+    "method": "PUT",
+    "direction": "request",
+    "example_name": "start_Inventory",
+    "origin": "in-spec",
+    "summary": "",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "file": "PUT.request.start_Inventory_with_AutoStart.json",
+    "method": "PUT",
+    "direction": "request",
+    "example_name": "start_Inventory with AutoStart",
+    "origin": "in-spec",
+    "summary": "",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "file": "PUT.request.start_Inventory_with_ImpinjGen2X.json",
+    "method": "PUT",
+    "direction": "request",
+    "example_name": "start_Inventory with ImpinjGen2X",
+    "origin": "in-spec",
+    "summary": "",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "file": "PUT.request.start_BLE_only.json",
+    "method": "PUT",
+    "direction": "request",
+    "example_name": "start_BLE_only",
+    "origin": "in-spec",
+    "summary": "",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "file": "PUT.request.start_RFID_only.json",
+    "method": "PUT",
+    "direction": "request",
+    "example_name": "start_RFID_only",
+    "origin": "in-spec",
+    "summary": "",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "file": "PUT.request.start_BLE_and_RFID.json",
+    "method": "PUT",
+    "direction": "request",
+    "example_name": "start_BLE_and_RFID",
+    "origin": "in-spec",
+    "summary": "",
+    "valid": true,
+    "errors": []
+  }
+]

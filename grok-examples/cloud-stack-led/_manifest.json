@@ -1,0 +1,52 @@
+[
+  {
+    "file": "GET.response.200.solid_green.PROPOSED.json",
+    "method": "GET",
+    "direction": "response 200",
+    "example_name": "solid_green",
+    "origin": "proposed",
+    "summary": "Solid green (Grok Nice-to-Have: flashing vs solid)",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "file": "GET.response.200.flashing_red_with_countdown.PROPOSED.json",
+    "method": "GET",
+    "direction": "response 200",
+    "example_name": "flashing_red_with_countdown",
+    "origin": "proposed",
+    "summary": "Flashing red alert with countdown",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "file": "PUT.request.red_high_alert.json",
+    "method": "PUT",
+    "direction": "request",
+    "example_name": "red_high_alert",
+    "origin": "in-spec",
+    "summary": "Color:Red, Brightness:High, Flashing",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "file": "PUT.request.green_solid.json",
+    "method": "PUT",
+    "direction": "request",
+    "example_name": "green_solid",
+    "origin": "in-spec",
+    "summary": "Color:Green, Brightness:Low(Default), Solid",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "file": "PUT.request.amber_med_flash.PROPOSED.json",
+    "method": "PUT",
+    "direction": "request",
+    "example_name": "amber_med_flash",
+    "origin": "proposed",
+    "summary": "Extra color/brightness (Grok Nice Multi polish)",
+    "valid": true,
+    "errors": []
+  }
+]

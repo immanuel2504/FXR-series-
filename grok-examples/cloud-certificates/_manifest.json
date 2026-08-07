@@ -1,0 +1,62 @@
+[
+  {
+    "file": "GET.response.200.installed.PROPOSED.json",
+    "method": "GET",
+    "direction": "response 200",
+    "example_name": "installed",
+    "origin": "proposed",
+    "summary": "Installed list (Grok Single Missing / Nice-to-Have)",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "file": "GET.response.200.none_installed.PROPOSED.json",
+    "method": "GET",
+    "direction": "response 200",
+    "example_name": "none_installed",
+    "origin": "proposed",
+    "summary": "Empty list",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "file": "PUT.request.set_updateCertificate.json",
+    "method": "PUT",
+    "direction": "request",
+    "example_name": "set_updateCertificate",
+    "origin": "in-spec",
+    "summary": "",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "file": "PUT.request.set_updateCertificate_client.PROPOSED.json",
+    "method": "PUT",
+    "direction": "request",
+    "example_name": "set_updateCertificate_client",
+    "origin": "proposed",
+    "summary": "Client cert for mTLS MQTT (Grok High #5)",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "file": "PUT.request.set_updateCertificate_app.PROPOSED.json",
+    "method": "PUT",
+    "direction": "request",
+    "example_name": "set_updateCertificate_app",
+    "origin": "proposed",
+    "summary": "App certificate, no download auth",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "file": "PUT.request.set_updateCertificate_inline_pem.PROPOSED.json",
+    "method": "PUT",
+    "direction": "request",
+    "example_name": "set_updateCertificate_inline_pem",
+    "origin": "proposed",
+    "summary": "Inline CA content",
+    "valid": true,
+    "errors": []
+  }
+]

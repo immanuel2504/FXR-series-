@@ -1,0 +1,32 @@
+[
+  {
+    "file": "PUT.request.set_stopUserapp.json",
+    "method": "PUT",
+    "direction": "request",
+    "example_name": "set_stopUserapp",
+    "origin": "in-spec",
+    "summary": "",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "file": "PUT.response.200.success.PROPOSED.json",
+    "method": "PUT",
+    "direction": "response 200",
+    "example_name": "success",
+    "origin": "proposed",
+    "summary": "Empty string on success (Grok Low #16)",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "file": "parameters.PROPOSED.json",
+    "method": "-",
+    "direction": "parameters",
+    "example_name": "-",
+    "origin": "proposed",
+    "summary": "Suggested path/query parameter examples",
+    "valid": true,
+    "errors": []
+  }
+]

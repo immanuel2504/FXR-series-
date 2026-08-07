@@ -1,0 +1,52 @@
+[
+  {
+    "file": "GET.response.200.all_low.PROPOSED.json",
+    "method": "GET",
+    "direction": "response 200",
+    "example_name": "all_low",
+    "origin": "proposed",
+    "summary": "All outputs LOW",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "file": "GET.response.200.port_3_high.PROPOSED.json",
+    "method": "GET",
+    "direction": "response 200",
+    "example_name": "port_3_high",
+    "origin": "proposed",
+    "summary": "After PUT gpo port 3 HIGH",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "file": "PUT.request.set_gpo.json",
+    "method": "PUT",
+    "direction": "request",
+    "example_name": "set_gpo",
+    "origin": "in-spec",
+    "summary": "",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "file": "PUT.request.set_gpo_port1_high.PROPOSED.json",
+    "method": "PUT",
+    "direction": "request",
+    "example_name": "set_gpo_port1_high",
+    "origin": "proposed",
+    "summary": "Assert GPO 1 (Grok Medium #9)",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "file": "PUT.request.set_gpo_port3_low.PROPOSED.json",
+    "method": "PUT",
+    "direction": "request",
+    "example_name": "set_gpo_port3_low",
+    "origin": "proposed",
+    "summary": "De-assert GPO 3",
+    "valid": true,
+    "errors": []
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "file": "GET.response.200.inline.json",
+    "method": "GET",
+    "direction": "response 200",
+    "example_name": "inline",
+    "origin": "in-spec",
+    "summary": "",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "file": "GET.response.200.running.PROPOSED.json",
+    "method": "GET",
+    "direction": "response 200",
+    "example_name": "running",
+    "origin": "proposed",
+    "summary": "Radio active variant (Grok Nice-to-Have idle vs running)",
+    "valid": true,
+    "errors": []
+  }
+]

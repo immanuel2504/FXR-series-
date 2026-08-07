@@ -1,0 +1,12 @@
+[
+  {
+    "file": "GET.response.200.success.PROPOSED.json",
+    "method": "GET",
+    "direction": "response 200",
+    "example_name": "success",
+    "origin": "proposed",
+    "summary": "Bearer token issued (Grok Single Missing #1)",
+    "valid": true,
+    "errors": []
+  }
+]

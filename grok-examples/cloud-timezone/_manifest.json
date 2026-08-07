@@ -1,0 +1,52 @@
+[
+  {
+    "file": "GET.response.200.india.PROPOSED.json",
+    "method": "GET",
+    "direction": "response 200",
+    "example_name": "india",
+    "origin": "proposed",
+    "summary": "IST \u2014 Grok suggested Asia/Kolkata but schema requires this enum string",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "file": "GET.response.200.utc.PROPOSED.json",
+    "method": "GET",
+    "direction": "response 200",
+    "example_name": "utc",
+    "origin": "proposed",
+    "summary": "UTC",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "file": "PUT.request.set_timeZone.json",
+    "method": "PUT",
+    "direction": "request",
+    "example_name": "set_timeZone",
+    "origin": "in-spec",
+    "summary": "",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "file": "PUT.request.set_timeZone_utc.PROPOSED.json",
+    "method": "PUT",
+    "direction": "request",
+    "example_name": "set_timeZone_utc",
+    "origin": "proposed",
+    "summary": "UTC \u2014 Grok suggested Asia/Kolkata which is invalid for PUT enum short names too; use enum",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "file": "PUT.request.set_timeZone_kolkata_short.PROPOSED.json",
+    "method": "PUT",
+    "direction": "request",
+    "example_name": "set_timeZone_kolkata_short",
+    "origin": "proposed",
+    "summary": "Short enum form also accepted by PUT schema",
+    "valid": true,
+    "errors": []
+  }
+]

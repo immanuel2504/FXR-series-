@@ -1,0 +1,32 @@
+[
+  {
+    "file": "PUT.request.set_InstallCACertificate.json",
+    "method": "PUT",
+    "direction": "request",
+    "example_name": "set_InstallCACertificate",
+    "origin": "in-spec",
+    "summary": "",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "file": "PUT.request.set_InstallCACertificate_named.PROPOSED.json",
+    "method": "PUT",
+    "direction": "request",
+    "example_name": "set_InstallCACertificate_named",
+    "origin": "proposed",
+    "summary": "MQTT-style body includes name; REST uses path {caname} (Grok Nice-to-Have)",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "file": "parameters.PROPOSED.json",
+    "method": "-",
+    "direction": "parameters",
+    "example_name": "-",
+    "origin": "proposed",
+    "summary": "Suggested path/query parameter examples",
+    "valid": true,
+    "errors": []
+  }
+]

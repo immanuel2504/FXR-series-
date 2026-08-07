@@ -1,0 +1,37 @@
+# `/cloud/readerLocation`
+
+_Source priority: Grok audit workbook_
+
+- **GET** - Gets the GPS coordinates (lat/long) (`getGpsCoordinates`)
+
+0 example(s) exported from the spec, 2 proposed (Grok gaps).
+
+| File | Method | Direction | Example name | Origin | Valid | Summary |
+|---|---|---|---|---|---|---|
+| `GET.response.200.fix_acquired.PROPOSED.json` | GET | response 200 | `fix_acquired` | proposed | yes | GPS fix — lat/long are strings in the schema |
+| `GET.response.200.no_fix.PROPOSED.json` | GET | response 200 | `no_fix` | proposed | yes | No satellites locked |
+
+## Trying these against a reader
+
+```bash
+READER=10.0.0.42
+TOKEN=$(curl -sk -u admin:PASSWORD https://$READER/cloud/localRestLogin | jq -r .message)
+
+curl -sk -X GET "https://$READER/cloud/readerLocation" \
+  -H "Authorization: Bearer $TOKEN"
+
+```
+
+## Folding a file back into the spec
+
+Add under the operation `examples:` map in `FXR90-rest-api.yaml`, drop `.PROPOSED`:
+
+```yaml
+      examples:
+        <example_name>:
+          summary: <summary from the table>
+          value:
+            # contents of the .json file
+```
+
+Then run `python ../validate_pack.py cloud-readerlocation`.

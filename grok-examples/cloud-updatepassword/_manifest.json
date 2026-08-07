@@ -1,0 +1,22 @@
+[
+  {
+    "file": "PUT.request.set_password.json",
+    "method": "PUT",
+    "direction": "request",
+    "example_name": "set_password",
+    "origin": "in-spec",
+    "summary": "",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "file": "PUT.request.set_password_rfidadm.json",
+    "method": "PUT",
+    "direction": "request",
+    "example_name": "set_password_rfidadm",
+    "origin": "in-spec",
+    "summary": "",
+    "valid": true,
+    "errors": []
+  }
+]

@@ -1,0 +1,13 @@
+{
+  "radioPacketLog": true,
+  "components": [
+    {
+      "componentName": "radio_control",
+      "level": "DEBUG"
+    },
+    {
+      "componentName": "reader_gateway",
+      "level": "DEBUG"
+    }
+  ]
+}

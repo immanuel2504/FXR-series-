@@ -1,0 +1,32 @@
+[
+  {
+    "file": "PUT.request.set_installUserapp.json",
+    "method": "PUT",
+    "direction": "request",
+    "example_name": "set_installUserapp",
+    "origin": "in-spec",
+    "summary": "",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "file": "PUT.request.set_installUserapp_no_auth.PROPOSED.json",
+    "method": "PUT",
+    "direction": "request",
+    "example_name": "set_installUserapp_no_auth",
+    "origin": "proposed",
+    "summary": "NONE auth (Grok Medium #7)",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "file": "PUT.request.set_installUserapp_pinned_ca.PROPOSED.json",
+    "method": "PUT",
+    "direction": "request",
+    "example_name": "set_installUserapp_pinned_ca",
+    "origin": "proposed",
+    "summary": "BASIC + TLS pin",
+    "valid": true,
+    "errors": []
+  }
+]

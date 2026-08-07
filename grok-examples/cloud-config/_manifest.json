@@ -1,0 +1,144 @@
+[
+  {
+    "file": "GET.response.200.inline.json",
+    "method": "GET",
+    "direction": "response 200",
+    "example_name": "inline",
+    "origin": "in-spec",
+    "summary": "",
+    "valid": false,
+    "errors": [
+      "$.GPIO-LED: expected string, got dict"
+    ]
+  },
+  {
+    "file": "GET.response.200.gpio_led_not_configured.PROPOSED.json",
+    "method": "GET",
+    "direction": "response 200",
+    "example_name": "gpio_led_not_configured",
+    "origin": "proposed",
+    "summary": "Valid today \u2014 GPIO-LED NOT_CONFIGURED string (in-spec {} is invalid)",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "file": "PUT.request.set_config_data_mqtt_async.json",
+    "method": "PUT",
+    "direction": "request",
+    "example_name": "set_config_data_mqtt_async",
+    "origin": "in-spec",
+    "summary": "",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "file": "PUT.request.set_config_data_aws.json",
+    "method": "PUT",
+    "direction": "request",
+    "example_name": "set_config_data_aws",
+    "origin": "in-spec",
+    "summary": "",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "file": "PUT.request.set_config_data_azure_mqtt.json",
+    "method": "PUT",
+    "direction": "request",
+    "example_name": "set_config_data_azure_mqtt",
+    "origin": "in-spec",
+    "summary": "",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "file": "PUT.request.set_config_data_clear.json",
+    "method": "PUT",
+    "direction": "request",
+    "example_name": "set_config_data_clear",
+    "origin": "in-spec",
+    "summary": "",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "file": "PUT.request.set_config_data_httpPost.json",
+    "method": "PUT",
+    "direction": "request",
+    "example_name": "set_config_data_httpPost",
+    "origin": "in-spec",
+    "summary": "",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "file": "PUT.request.set_config_data_mqtt.json",
+    "method": "PUT",
+    "direction": "request",
+    "example_name": "set_config_data_mqtt",
+    "origin": "in-spec",
+    "summary": "",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "file": "PUT.request.set_config_data_tcp_ip.json",
+    "method": "PUT",
+    "direction": "request",
+    "example_name": "set_config_data_tcp_ip",
+    "origin": "in-spec",
+    "summary": "",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "file": "PUT.request.set_config_data_websocket.json",
+    "method": "PUT",
+    "direction": "request",
+    "example_name": "set_config_data_websocket",
+    "origin": "in-spec",
+    "summary": "",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "file": "PUT.request.set_config_global_batching.json",
+    "method": "PUT",
+    "direction": "request",
+    "example_name": "set_config_global_batching",
+    "origin": "in-spec",
+    "summary": "",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "file": "PUT.request.set_config_global_retention.json",
+    "method": "PUT",
+    "direction": "request",
+    "example_name": "set_config_global_retention",
+    "origin": "in-spec",
+    "summary": "",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "file": "PUT.request.set_config_management_events.json",
+    "method": "PUT",
+    "direction": "request",
+    "example_name": "set_config_management_events",
+    "origin": "in-spec",
+    "summary": "",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "file": "PUT.request.set_config_gpio_led.json",
+    "method": "PUT",
+    "direction": "request",
+    "example_name": "set_config_gpio_led",
+    "origin": "in-spec",
+    "summary": "",
+    "valid": true,
+    "errors": []
+  }
+]

@@ -1,0 +1,12 @@
+[
+  {
+    "file": "PUT.response.200.success.PROPOSED.json",
+    "method": "PUT",
+    "direction": "response 200",
+    "example_name": "success",
+    "origin": "proposed",
+    "summary": "Empty string on success (Grok Single Missing #18)",
+    "valid": true,
+    "errors": []
+  }
+]

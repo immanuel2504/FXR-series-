@@ -1,0 +1,52 @@
+[
+  {
+    "file": "PUT.request.set_importCloudConfig.json",
+    "method": "PUT",
+    "direction": "request",
+    "example_name": "set_importCloudConfig",
+    "origin": "in-spec",
+    "summary": "",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "file": "PUT.request.set_importCloudConfig_mqtt.PROPOSED.json",
+    "method": "PUT",
+    "direction": "request",
+    "example_name": "set_importCloudConfig_mqtt",
+    "origin": "proposed",
+    "summary": "MQTT data plane import (Grok: add MQTT/AWS/Azure variants)",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "file": "PUT.request.set_importCloudConfig_aws.PROPOSED.json",
+    "method": "PUT",
+    "direction": "request",
+    "example_name": "set_importCloudConfig_aws",
+    "origin": "proposed",
+    "summary": "AWS IoT mqtt-AWS data plane",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "file": "PUT.request.set_importCloudConfig_azure.PROPOSED.json",
+    "method": "PUT",
+    "direction": "request",
+    "example_name": "set_importCloudConfig_azure",
+    "origin": "proposed",
+    "summary": "Azure IoT Hub mqtt-AZURE data plane",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "file": "PUT.request.set_importCloudConfig_httpPost.PROPOSED.json",
+    "method": "PUT",
+    "direction": "request",
+    "example_name": "set_importCloudConfig_httpPost",
+    "origin": "proposed",
+    "summary": "HTTP POST webhook data plane",
+    "valid": true,
+    "errors": []
+  }
+]

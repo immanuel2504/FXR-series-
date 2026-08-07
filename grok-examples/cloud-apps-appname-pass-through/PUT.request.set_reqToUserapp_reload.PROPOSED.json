@@ -1,0 +1,6 @@
+{
+  "userapp": "mylogger",
+  "command": {
+    "message": "reload"
+  }
+}

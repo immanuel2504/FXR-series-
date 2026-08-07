@@ -1,0 +1,132 @@
+[
+  {
+    "file": "GET.request.default_configured_only.json",
+    "method": "GET",
+    "direction": "request",
+    "example_name": "default_configured_only",
+    "origin": "in-spec",
+    "summary": "Configured values only (default)",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "file": "GET.request.verbose_full.json",
+    "method": "GET",
+    "direction": "request",
+    "example_name": "verbose_full",
+    "origin": "in-spec",
+    "summary": "Entire configuration including defaults",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "file": "GET.response.200.inline.json",
+    "method": "GET",
+    "direction": "response 200",
+    "example_name": "inline",
+    "origin": "in-spec",
+    "summary": "",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "file": "GET.response.200.SIMPLE.PROPOSED.json",
+    "method": "GET",
+    "direction": "response 200",
+    "example_name": "SIMPLE",
+    "origin": "proposed",
+    "summary": "Grok Present-but-Improve #2 \u2014 SIMPLE response sample",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "file": "GET.response.200.INVENTORY.PROPOSED.json",
+    "method": "GET",
+    "direction": "response 200",
+    "example_name": "INVENTORY",
+    "origin": "proposed",
+    "summary": "INVENTORY response sample",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "file": "GET.response.200.PORTAL.PROPOSED.json",
+    "method": "GET",
+    "direction": "response 200",
+    "example_name": "PORTAL",
+    "origin": "proposed",
+    "summary": "PORTAL response sample",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "file": "PUT.request.set_mode.json",
+    "method": "PUT",
+    "direction": "request",
+    "example_name": "set_mode",
+    "origin": "in-spec",
+    "summary": "",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "file": "PUT.request.set_mode_default_FXR90.json",
+    "method": "PUT",
+    "direction": "request",
+    "example_name": "set_mode_default_FXR90",
+    "origin": "in-spec",
+    "summary": "",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "file": "PUT.request.set_mode_TAG_FOCUS.json",
+    "method": "PUT",
+    "direction": "request",
+    "example_name": "set_mode_TAG_FOCUS",
+    "origin": "in-spec",
+    "summary": "",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "file": "PUT.request.set_mode_INVENTORY.PROPOSED.json",
+    "method": "PUT",
+    "direction": "request",
+    "example_name": "set_mode_INVENTORY",
+    "origin": "proposed",
+    "summary": "INVENTORY \u2014 Grok Present-but-Improve #1 (missing mode type)",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "file": "PUT.request.set_mode_PORTAL.PROPOSED.json",
+    "method": "PUT",
+    "direction": "request",
+    "example_name": "set_mode_PORTAL",
+    "origin": "proposed",
+    "summary": "PORTAL \u2014 dock-door style",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "file": "PUT.request.set_mode_CONVEYOR.PROPOSED.json",
+    "method": "PUT",
+    "direction": "request",
+    "example_name": "set_mode_CONVEYOR",
+    "origin": "proposed",
+    "summary": "CONVEYOR \u2014 fast single-stream",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "file": "PUT.request.set_mode_SIMPLE_minimal.PROPOSED.json",
+    "method": "PUT",
+    "direction": "request",
+    "example_name": "set_mode_SIMPLE_minimal",
+    "origin": "proposed",
+    "summary": "Minimal SIMPLE body",
+    "valid": true,
+    "errors": []
+  }
+]

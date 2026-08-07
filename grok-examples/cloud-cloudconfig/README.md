@@ -1,0 +1,44 @@
+# `/cloud/cloudConfig`
+
+_Source priority: Grok audit workbook_
+
+- **PUT** - Import cloud endpoint configuration (`setImportcloudconfig`)
+
+1 example(s) exported from the spec, 4 proposed (Grok gaps).
+
+> **Note.** Grok High priority: only one import sample in the spec. Proposed MQTT / AWS / Azure / httpPost variants mirror PUT /cloud/config connection types under endpointConfig.
+
+| File | Method | Direction | Example name | Origin | Valid | Summary |
+|---|---|---|---|---|---|---|
+| `PUT.request.set_importCloudConfig.json` | PUT | request | `set_importCloudConfig` | in-spec | yes |  |
+| `PUT.request.set_importCloudConfig_mqtt.PROPOSED.json` | PUT | request | `set_importCloudConfig_mqtt` | proposed | yes | MQTT data plane import (Grok: add MQTT/AWS/Azure variants) |
+| `PUT.request.set_importCloudConfig_aws.PROPOSED.json` | PUT | request | `set_importCloudConfig_aws` | proposed | yes | AWS IoT mqtt-AWS data plane |
+| `PUT.request.set_importCloudConfig_azure.PROPOSED.json` | PUT | request | `set_importCloudConfig_azure` | proposed | yes | Azure IoT Hub mqtt-AZURE data plane |
+| `PUT.request.set_importCloudConfig_httpPost.PROPOSED.json` | PUT | request | `set_importCloudConfig_httpPost` | proposed | yes | HTTP POST webhook data plane |
+
+## Trying these against a reader
+
+```bash
+READER=10.0.0.42
+TOKEN=$(curl -sk -u admin:PASSWORD https://$READER/cloud/localRestLogin | jq -r .message)
+
+curl -sk -X PUT "https://$READER/cloud/cloudConfig" \
+  -H "Authorization: Bearer $TOKEN" \
+  -H "Content-Type: application/json" \
+  -d @PUT.request.set_importCloudConfig.json
+
+```
+
+## Folding a file back into the spec
+
+Add under the operation `examples:` map in `FXR90-rest-api.yaml`, drop `.PROPOSED`:
+
+```yaml
+      examples:
+        <example_name>:
+          summary: <summary from the table>
+          value:
+            # contents of the .json file
+```
+
+Then run `python ../validate_pack.py cloud-cloudconfig`.

@@ -1,0 +1,42 @@
+[
+  {
+    "file": "PUT.request.set_passthru.json",
+    "method": "PUT",
+    "direction": "request",
+    "example_name": "set_passthru",
+    "origin": "in-spec",
+    "summary": "",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "file": "PUT.request.status.json",
+    "method": "PUT",
+    "direction": "request",
+    "example_name": "status",
+    "origin": "in-spec",
+    "summary": "",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "file": "PUT.request.set_passthru_version.PROPOSED.json",
+    "method": "PUT",
+    "direction": "request",
+    "example_name": "set_passthru_version",
+    "origin": "proposed",
+    "summary": "Extra RC payload (Grok Nice Multi Already OK polish)",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "file": "PUT.response.200.rc_status.PROPOSED.json",
+    "method": "PUT",
+    "direction": "response 200",
+    "example_name": "rc_status",
+    "origin": "proposed",
+    "summary": "Raw RC reply",
+    "valid": true,
+    "errors": []
+  }
+]

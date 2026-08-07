@@ -1,0 +1,52 @@
+[
+  {
+    "file": "PUT.request.set_reqToUserapp.json",
+    "method": "PUT",
+    "direction": "request",
+    "example_name": "set_reqToUserapp",
+    "origin": "in-spec",
+    "summary": "",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "file": "PUT.request.set_reqToUserapp_command.PROPOSED.json",
+    "method": "PUT",
+    "direction": "request",
+    "example_name": "set_reqToUserapp_command",
+    "origin": "proposed",
+    "summary": "Command message variant (Grok Medium #12)",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "file": "PUT.request.set_reqToUserapp_reload.PROPOSED.json",
+    "method": "PUT",
+    "direction": "request",
+    "example_name": "set_reqToUserapp_reload",
+    "origin": "proposed",
+    "summary": "Alternate userapp payload",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "file": "PUT.response.200.app_reply.PROPOSED.json",
+    "method": "PUT",
+    "direction": "response 200",
+    "example_name": "app_reply",
+    "origin": "proposed",
+    "summary": "App-defined response shape",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "file": "parameters.PROPOSED.json",
+    "method": "-",
+    "direction": "parameters",
+    "example_name": "-",
+    "origin": "proposed",
+    "summary": "Suggested path/query parameter examples",
+    "valid": true,
+    "errors": []
+  }
+]

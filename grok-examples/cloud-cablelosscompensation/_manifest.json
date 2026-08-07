@@ -1,0 +1,32 @@
+[
+  {
+    "file": "GET.response.200.inline.json",
+    "method": "GET",
+    "direction": "response 200",
+    "example_name": "inline",
+    "origin": "in-spec",
+    "summary": "",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "file": "PUT.request.set_cableLossCompensation.json",
+    "method": "PUT",
+    "direction": "request",
+    "example_name": "set_cableLossCompensation",
+    "origin": "in-spec",
+    "summary": "",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "file": "PUT.request.set_cableLoss_single_port.PROPOSED.json",
+    "method": "PUT",
+    "direction": "request",
+    "example_name": "set_cableLoss_single_port",
+    "origin": "proposed",
+    "summary": "One port only (Grok Nice-to-Have)",
+    "valid": true,
+    "errors": []
+  }
+]

@@ -1,0 +1,52 @@
+[
+  {
+    "file": "GET.response.200.enabled.PROPOSED.json",
+    "method": "GET",
+    "direction": "response 200",
+    "example_name": "enabled",
+    "origin": "proposed",
+    "summary": "Grok suggested boolean true; GET schema enum is enabled/disabled",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "file": "GET.response.200.disabled.PROPOSED.json",
+    "method": "GET",
+    "direction": "response 200",
+    "example_name": "disabled",
+    "origin": "proposed",
+    "summary": "rxSawFilter bypassed",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "file": "PUT.request.set_preSelection.json",
+    "method": "PUT",
+    "direction": "request",
+    "example_name": "set_preSelection",
+    "origin": "in-spec",
+    "summary": "",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "file": "PUT.request.enable_preSelection.PROPOSED.json",
+    "method": "PUT",
+    "direction": "request",
+    "example_name": "enable_preSelection",
+    "origin": "proposed",
+    "summary": "Enable (Grok Nice-to-Have boolean pair)",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "file": "PUT.request.disable_preSelection.PROPOSED.json",
+    "method": "PUT",
+    "direction": "request",
+    "example_name": "disable_preSelection",
+    "origin": "proposed",
+    "summary": "Disable",
+    "valid": true,
+    "errors": []
+  }
+]
