@@ -1,0 +1,22 @@
+[
+  {
+    "file": "GET.response.200.fix_acquired.PROPOSED.json",
+    "method": "GET",
+    "direction": "response 200",
+    "example_name": "fix_acquired",
+    "origin": "proposed",
+    "summary": "GPS fix available - latitude and longitude are strings",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "file": "GET.response.200.no_fix.PROPOSED.json",
+    "method": "GET",
+    "direction": "response 200",
+    "example_name": "no_fix",
+    "origin": "proposed",
+    "summary": "No satellites locked yet",
+    "valid": true,
+    "errors": []
+  }
+]

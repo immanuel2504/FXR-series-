@@ -1,0 +1,62 @@
+[
+  {
+    "file": "PUT.request.enable_ble.json",
+    "method": "PUT",
+    "direction": "request",
+    "example_name": "enable_ble",
+    "origin": "in-spec",
+    "summary": "",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "file": "PUT.request.enable_with_interval.json",
+    "method": "PUT",
+    "direction": "request",
+    "example_name": "enable_with_interval",
+    "origin": "in-spec",
+    "summary": "",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "file": "PUT.request.enable_with_rssi_filter.json",
+    "method": "PUT",
+    "direction": "request",
+    "example_name": "enable_with_rssi_filter",
+    "origin": "in-spec",
+    "summary": "",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "file": "PUT.request.enable_with_protocols.json",
+    "method": "PUT",
+    "direction": "request",
+    "example_name": "enable_with_protocols",
+    "origin": "in-spec",
+    "summary": "",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "file": "PUT.request.disable_ble.json",
+    "method": "PUT",
+    "direction": "request",
+    "example_name": "disable_ble",
+    "origin": "in-spec",
+    "summary": "",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "file": "GET.response.200.inline.json",
+    "method": "GET",
+    "direction": "response 200",
+    "example_name": "inline",
+    "origin": "in-spec",
+    "summary": "",
+    "valid": true,
+    "errors": []
+  }
+]

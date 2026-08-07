@@ -1,0 +1,182 @@
+[
+  {
+    "file": "GET.response.200.empty.json",
+    "method": "GET",
+    "direction": "response 200",
+    "example_name": "empty",
+    "origin": "in-spec",
+    "summary": "",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "file": "GET.response.200.fastID_configured.json",
+    "method": "GET",
+    "direction": "response 200",
+    "example_name": "fastID_configured",
+    "origin": "in-spec",
+    "summary": "",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "file": "GET.response.200.tagFocus_configured.json",
+    "method": "GET",
+    "direction": "response 200",
+    "example_name": "tagFocus_configured",
+    "origin": "in-spec",
+    "summary": "",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "file": "GET.response.200.tagProtect_configured.json",
+    "method": "GET",
+    "direction": "response 200",
+    "example_name": "tagProtect_configured",
+    "origin": "in-spec",
+    "summary": "",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "file": "GET.response.200.tagQuieting_basic_configured.json",
+    "method": "GET",
+    "direction": "response 200",
+    "example_name": "tagQuieting_basic_configured",
+    "origin": "in-spec",
+    "summary": "",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "file": "GET.response.200.tagQuieting_advanced_configured.json",
+    "method": "GET",
+    "direction": "response 200",
+    "example_name": "tagQuieting_advanced_configured",
+    "origin": "in-spec",
+    "summary": "",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "file": "PUT.request.enable_fastID.json",
+    "method": "PUT",
+    "direction": "request",
+    "example_name": "enable_fastID",
+    "origin": "in-spec",
+    "summary": "",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "file": "PUT.request.disable_fastID.json",
+    "method": "PUT",
+    "direction": "request",
+    "example_name": "disable_fastID",
+    "origin": "in-spec",
+    "summary": "",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "file": "PUT.request.protect_tag.json",
+    "method": "PUT",
+    "direction": "request",
+    "example_name": "protect_tag",
+    "origin": "in-spec",
+    "summary": "",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "file": "PUT.request.unprotect_tag.json",
+    "method": "PUT",
+    "direction": "request",
+    "example_name": "unprotect_tag",
+    "origin": "in-spec",
+    "summary": "",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "file": "PUT.request.enable_protect_read.json",
+    "method": "PUT",
+    "direction": "request",
+    "example_name": "enable_protect_read",
+    "origin": "in-spec",
+    "summary": "",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "file": "PUT.request.disable_protect_read.json",
+    "method": "PUT",
+    "direction": "request",
+    "example_name": "disable_protect_read",
+    "origin": "in-spec",
+    "summary": "",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "file": "PUT.request.enable_tagFocus.json",
+    "method": "PUT",
+    "direction": "request",
+    "example_name": "enable_tagFocus",
+    "origin": "in-spec",
+    "summary": "",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "file": "PUT.request.disable_tagFocus.json",
+    "method": "PUT",
+    "direction": "request",
+    "example_name": "disable_tagFocus",
+    "origin": "in-spec",
+    "summary": "",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "file": "PUT.request.quiet_tags.json",
+    "method": "PUT",
+    "direction": "request",
+    "example_name": "quiet_tags",
+    "origin": "in-spec",
+    "summary": "",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "file": "PUT.request.unquiet_tags.json",
+    "method": "PUT",
+    "direction": "request",
+    "example_name": "unquiet_tags",
+    "origin": "in-spec",
+    "summary": "",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "file": "PUT.request.advanced_quiet_tags.json",
+    "method": "PUT",
+    "direction": "request",
+    "example_name": "advanced_quiet_tags",
+    "origin": "in-spec",
+    "summary": "",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "file": "PUT.request.advanced_unquiet_tags.json",
+    "method": "PUT",
+    "direction": "request",
+    "example_name": "advanced_unquiet_tags",
+    "origin": "in-spec",
+    "summary": "",
+    "valid": true,
+    "errors": []
+  }
+]

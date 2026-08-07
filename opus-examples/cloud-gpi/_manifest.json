@@ -1,0 +1,22 @@
+[
+  {
+    "file": "GET.response.200.all_low.PROPOSED.json",
+    "method": "GET",
+    "direction": "response 200",
+    "example_name": "all_low",
+    "origin": "proposed",
+    "summary": "No input asserted",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "file": "GET.response.200.port_3_asserted.PROPOSED.json",
+    "method": "GET",
+    "direction": "response 200",
+    "example_name": "port_3_asserted",
+    "origin": "proposed",
+    "summary": "GPI 3 driven HIGH by an external sensor",
+    "valid": true,
+    "errors": []
+  }
+]

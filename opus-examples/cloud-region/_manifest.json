@@ -1,0 +1,42 @@
+[
+  {
+    "file": "GET.response.200.multiple_values.json",
+    "method": "GET",
+    "direction": "response 200",
+    "example_name": "multiple_values",
+    "origin": "in-spec",
+    "summary": "",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "file": "PUT.request.set_region.json",
+    "method": "PUT",
+    "direction": "request",
+    "example_name": "set_region",
+    "origin": "in-spec",
+    "summary": "",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "file": "PUT.request.set_region_india.PROPOSED.json",
+    "method": "PUT",
+    "direction": "request",
+    "example_name": "set_region_india",
+    "origin": "proposed",
+    "summary": "India",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "file": "PUT.request.set_region_usa.PROPOSED.json",
+    "method": "PUT",
+    "direction": "request",
+    "example_name": "set_region_usa",
+    "origin": "proposed",
+    "summary": "United States",
+    "valid": true,
+    "errors": []
+  }
+]

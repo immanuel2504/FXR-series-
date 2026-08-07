@@ -1,0 +1,32 @@
+[
+  {
+    "file": "PUT.request.set_installUserapp.json",
+    "method": "PUT",
+    "direction": "request",
+    "example_name": "set_installUserapp",
+    "origin": "in-spec",
+    "summary": "",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "file": "PUT.request.set_installUserapp_no_auth.PROPOSED.json",
+    "method": "PUT",
+    "direction": "request",
+    "example_name": "set_installUserapp_no_auth",
+    "origin": "proposed",
+    "summary": "Open HTTPS host, no credentials",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "file": "PUT.request.set_installUserapp_pinned_ca.PROPOSED.json",
+    "method": "PUT",
+    "direction": "request",
+    "example_name": "set_installUserapp_pinned_ca",
+    "origin": "proposed",
+    "summary": "HTTPS with TLS peer verification and retry",
+    "valid": true,
+    "errors": []
+  }
+]

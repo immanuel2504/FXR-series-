@@ -1,0 +1,42 @@
+[
+  {
+    "file": "GET.response.200.inline.json",
+    "method": "GET",
+    "direction": "response 200",
+    "example_name": "inline",
+    "origin": "in-spec",
+    "summary": "",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "file": "PUT.request.set_logs.json",
+    "method": "PUT",
+    "direction": "request",
+    "example_name": "set_logs",
+    "origin": "in-spec",
+    "summary": "",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "file": "PUT.request.set_logs_debug_all.PROPOSED.json",
+    "method": "PUT",
+    "direction": "request",
+    "example_name": "set_logs_debug_all",
+    "origin": "proposed",
+    "summary": "DEBUG on both components with packet logging on",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "file": "PUT.request.set_logs_back_to_info.PROPOSED.json",
+    "method": "PUT",
+    "direction": "request",
+    "example_name": "set_logs_back_to_info",
+    "origin": "proposed",
+    "summary": "Return to INFO and stop packet logging",
+    "valid": true,
+    "errors": []
+  }
+]

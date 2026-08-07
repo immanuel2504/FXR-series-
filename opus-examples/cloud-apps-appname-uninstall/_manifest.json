@@ -1,0 +1,22 @@
+[
+  {
+    "file": "PUT.request.set_uninstallUserapp.json",
+    "method": "PUT",
+    "direction": "request",
+    "example_name": "set_uninstallUserapp",
+    "origin": "in-spec",
+    "summary": "",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "file": "parameters.PROPOSED.json",
+    "method": "-",
+    "direction": "parameters",
+    "example_name": "-",
+    "origin": "proposed",
+    "summary": "Suggested example values for path/query parameters",
+    "valid": true,
+    "errors": []
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "file": "PUT.request.set_reqToUserapp.json",
+    "method": "PUT",
+    "direction": "request",
+    "example_name": "set_reqToUserapp",
+    "origin": "in-spec",
+    "summary": "",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "file": "PUT.request.set_reqToUserapp_command.PROPOSED.json",
+    "method": "PUT",
+    "direction": "request",
+    "example_name": "set_reqToUserapp_command",
+    "origin": "proposed",
+    "summary": "Send a command message to a named app",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "file": "parameters.PROPOSED.json",
+    "method": "-",
+    "direction": "parameters",
+    "example_name": "-",
+    "origin": "proposed",
+    "summary": "Suggested example values for path/query parameters",
+    "valid": true,
+    "errors": []
+  }
+]

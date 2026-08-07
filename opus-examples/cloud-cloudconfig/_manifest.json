@@ -1,0 +1,12 @@
+[
+  {
+    "file": "PUT.request.set_importCloudConfig.json",
+    "method": "PUT",
+    "direction": "request",
+    "example_name": "set_importCloudConfig",
+    "origin": "in-spec",
+    "summary": "",
+    "valid": true,
+    "errors": []
+  }
+]

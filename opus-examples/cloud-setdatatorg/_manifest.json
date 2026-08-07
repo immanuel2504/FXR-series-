@@ -1,0 +1,12 @@
+[
+  {
+    "file": "PUT.request.set_dataToRG.json",
+    "method": "PUT",
+    "direction": "request",
+    "example_name": "set_dataToRG",
+    "origin": "in-spec",
+    "summary": "",
+    "valid": true,
+    "errors": []
+  }
+]

@@ -1,0 +1,46 @@
+# `/cloud/ble-config`
+
+- **PUT** - Set BLE configuration (`setBleConfig`)
+- **GET** - Get BLE configuration (`getBleConfig`)
+
+6 example(s) exported from the spec, 0 proposed.
+
+| File | Method | Direction | Example name | Origin | Valid | Summary |
+|---|---|---|---|---|---|---|
+| `PUT.request.enable_ble.json` | PUT | request | `enable_ble` | in-spec | yes |  |
+| `PUT.request.enable_with_interval.json` | PUT | request | `enable_with_interval` | in-spec | yes |  |
+| `PUT.request.enable_with_rssi_filter.json` | PUT | request | `enable_with_rssi_filter` | in-spec | yes |  |
+| `PUT.request.enable_with_protocols.json` | PUT | request | `enable_with_protocols` | in-spec | yes |  |
+| `PUT.request.disable_ble.json` | PUT | request | `disable_ble` | in-spec | yes |  |
+| `GET.response.200.inline.json` | GET | response 200 | `inline` | in-spec | yes |  |
+
+## Trying these against a reader
+
+```bash
+READER=10.0.0.42
+TOKEN=$(curl -sk -u admin:PASSWORD https://$READER/cloud/localRestLogin | jq -r .message)
+
+curl -sk -X PUT "https://$READER/cloud/ble-config" \
+  -H "Authorization: Bearer $TOKEN" \
+  -H "Content-Type: application/json" \
+  -d @PUT.request.enable_ble.json
+
+curl -sk -X GET "https://$READER/cloud/ble-config" \
+  -H "Authorization: Bearer $TOKEN"
+
+```
+
+## Folding a file back into the spec
+
+Add the payload under the operation's `examples:` map in `FXR90-rest-api.yaml`, using the
+example name from the table above and dropping the `.PROPOSED` marker:
+
+```yaml
+      examples:
+        <example_name>:
+          summary: <summary from the table>
+          value:
+            # contents of the .json file, indented to here
+```
+
+Then re-run `python ../validate_pack.py cloud-ble-config` to confirm it still validates.

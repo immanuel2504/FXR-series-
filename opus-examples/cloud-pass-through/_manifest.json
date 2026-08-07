@@ -1,0 +1,32 @@
+[
+  {
+    "file": "PUT.request.set_passthru.json",
+    "method": "PUT",
+    "direction": "request",
+    "example_name": "set_passthru",
+    "origin": "in-spec",
+    "summary": "",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "file": "PUT.request.status.json",
+    "method": "PUT",
+    "direction": "request",
+    "example_name": "status",
+    "origin": "in-spec",
+    "summary": "",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "file": "PUT.response.200.rc_status.PROPOSED.json",
+    "method": "PUT",
+    "direction": "response 200",
+    "example_name": "rc_status",
+    "origin": "proposed",
+    "summary": "Raw reply for component RC, payload 'status'",
+    "valid": true,
+    "errors": []
+  }
+]

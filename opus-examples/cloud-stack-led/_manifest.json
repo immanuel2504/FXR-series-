@@ -1,0 +1,42 @@
+[
+  {
+    "file": "GET.response.200.solid_green.PROPOSED.json",
+    "method": "GET",
+    "direction": "response 200",
+    "example_name": "solid_green",
+    "origin": "proposed",
+    "summary": "Solid green, no expiry",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "file": "GET.response.200.flashing_red_with_countdown.PROPOSED.json",
+    "method": "GET",
+    "direction": "response 200",
+    "example_name": "flashing_red_with_countdown",
+    "origin": "proposed",
+    "summary": "Flashing red alert with time remaining",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "file": "PUT.request.red_high_alert.json",
+    "method": "PUT",
+    "direction": "request",
+    "example_name": "red_high_alert",
+    "origin": "in-spec",
+    "summary": "Color:Red, Brightness:High, Flashing",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "file": "PUT.request.green_solid.json",
+    "method": "PUT",
+    "direction": "request",
+    "example_name": "green_solid",
+    "origin": "in-spec",
+    "summary": "Color:Green, Brightness:Low(Default), Solid",
+    "valid": true,
+    "errors": []
+  }
+]

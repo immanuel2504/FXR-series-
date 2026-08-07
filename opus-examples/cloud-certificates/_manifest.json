@@ -1,0 +1,62 @@
+[
+  {
+    "file": "GET.response.200.installed.PROPOSED.json",
+    "method": "GET",
+    "direction": "response 200",
+    "example_name": "installed",
+    "origin": "proposed",
+    "summary": "One server and one client certificate installed",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "file": "GET.response.200.none_installed.PROPOSED.json",
+    "method": "GET",
+    "direction": "response 200",
+    "example_name": "none_installed",
+    "origin": "proposed",
+    "summary": "No certificates installed",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "file": "PUT.request.set_updateCertificate.json",
+    "method": "PUT",
+    "direction": "request",
+    "example_name": "set_updateCertificate",
+    "origin": "in-spec",
+    "summary": "",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "file": "PUT.request.set_updateCertificate_client.PROPOSED.json",
+    "method": "PUT",
+    "direction": "request",
+    "example_name": "set_updateCertificate_client",
+    "origin": "proposed",
+    "summary": "Install a client certificate for mutual-TLS MQTT",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "file": "PUT.request.set_updateCertificate_app.PROPOSED.json",
+    "method": "PUT",
+    "direction": "request",
+    "example_name": "set_updateCertificate_app",
+    "origin": "proposed",
+    "summary": "Install an app certificate with no download auth",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "file": "PUT.request.set_updateCertificate_inline_pem.PROPOSED.json",
+    "method": "PUT",
+    "direction": "request",
+    "example_name": "set_updateCertificate_inline_pem",
+    "origin": "proposed",
+    "summary": "Supply CA content inline instead of pointing at a file",
+    "valid": true,
+    "errors": []
+  }
+]

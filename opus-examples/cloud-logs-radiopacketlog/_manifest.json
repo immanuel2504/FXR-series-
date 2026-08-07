@@ -1,0 +1,12 @@
+[
+  {
+    "file": "GET.response.200.download.PROPOSED.json",
+    "method": "GET",
+    "direction": "response 200",
+    "example_name": "download",
+    "origin": "proposed",
+    "summary": "Base64 radio packet capture",
+    "valid": true,
+    "errors": []
+  }
+]

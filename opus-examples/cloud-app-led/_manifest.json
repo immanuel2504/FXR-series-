@@ -1,0 +1,52 @@
+[
+  {
+    "file": "GET.response.200.default_state.PROPOSED.json",
+    "method": "GET",
+    "direction": "response 200",
+    "example_name": "default_state",
+    "origin": "proposed",
+    "summary": "LED under reader control",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "file": "GET.response.200.overridden_state.PROPOSED.json",
+    "method": "GET",
+    "direction": "response 200",
+    "example_name": "overridden_state",
+    "origin": "proposed",
+    "summary": "LED overridden by PUT /cloud/app-led",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "file": "PUT.request.set_appled.json",
+    "method": "PUT",
+    "direction": "request",
+    "example_name": "set_appled",
+    "origin": "in-spec",
+    "summary": "",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "file": "PUT.request.set_appled_solid_green.PROPOSED.json",
+    "method": "PUT",
+    "direction": "request",
+    "example_name": "set_appled_solid_green",
+    "origin": "proposed",
+    "summary": "Solid green, no expiry",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "file": "PUT.request.set_appled_off.PROPOSED.json",
+    "method": "PUT",
+    "direction": "request",
+    "example_name": "set_appled_off",
+    "origin": "proposed",
+    "summary": "Return the LED to reader control",
+    "valid": true,
+    "errors": []
+  }
+]

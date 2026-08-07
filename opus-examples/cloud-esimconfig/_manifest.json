@@ -1,0 +1,52 @@
+[
+  {
+    "file": "GET.response.200.profiles_present.PROPOSED.json",
+    "method": "GET",
+    "direction": "response 200",
+    "example_name": "profiles_present",
+    "origin": "proposed",
+    "summary": "Two profiles, one active - nickname matches PUT /cloud/eSimConfig",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "file": "GET.response.200.no_profiles.PROPOSED.json",
+    "method": "GET",
+    "direction": "response 200",
+    "example_name": "no_profiles",
+    "origin": "proposed",
+    "summary": "eSIM present but no profile downloaded",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "file": "PUT.request.set_eSimConfig_enable.json",
+    "method": "PUT",
+    "direction": "request",
+    "example_name": "set_eSimConfig_enable",
+    "origin": "in-spec",
+    "summary": "",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "file": "PUT.request.set_eSimConfig_add.json",
+    "method": "PUT",
+    "direction": "request",
+    "example_name": "set_eSimConfig_add",
+    "origin": "in-spec",
+    "summary": "",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "file": "PUT.request.set_eSimConfig_delete.json",
+    "method": "PUT",
+    "direction": "request",
+    "example_name": "set_eSimConfig_delete",
+    "origin": "in-spec",
+    "summary": "",
+    "valid": true,
+    "errors": []
+  }
+]

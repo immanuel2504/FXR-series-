@@ -1,0 +1,42 @@
+[
+  {
+    "file": "PUT.request.set_os.json",
+    "method": "PUT",
+    "direction": "request",
+    "example_name": "set_os",
+    "origin": "in-spec",
+    "summary": "",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "file": "PUT.request.set_os_basic_auth.PROPOSED.json",
+    "method": "PUT",
+    "direction": "request",
+    "example_name": "set_os_basic_auth",
+    "origin": "proposed",
+    "summary": "HTTPS download behind BASIC auth",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "file": "PUT.request.set_os_scp.PROPOSED.json",
+    "method": "PUT",
+    "direction": "request",
+    "example_name": "set_os_scp",
+    "origin": "proposed",
+    "summary": "SCP transfer from a staging host",
+    "valid": true,
+    "errors": []
+  },
+  {
+    "file": "PUT.request.set_os_https_pinned_ca.PROPOSED.json",
+    "method": "PUT",
+    "direction": "request",
+    "example_name": "set_os_https_pinned_ca",
+    "origin": "proposed",
+    "summary": "HTTPS with peer verification against an installed CA, plus retry",
+    "valid": true,
+    "errors": []
+  }
+]
